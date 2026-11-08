@@ -56,9 +56,9 @@ La lógica interna es lo que más se va a revisar, así que estas son las reglas
 ```
 Invitación → Puerta del museo → Taquilla (Vera) → Términos → La pregunta del curador → Inés
         ↓
-   VESTÍBULO ──► El rescate ──────────┐
-       ▲     ──► La llamada ──────────┤  (en cualquier orden; al terminar cada una:
-       │     ──► Número desconocido ──┤   «Mensaje enviado: PALABRA» y vuelta al vestíbulo)
+   VESTÍBULO ──► El rescate ──────────┐  (estas dos, en cualquier orden; al terminar cada una:
+       ▲     ──► La llamada ──────────┤   informe, «Mensaje enviado: PALABRA» y vuelta al vestíbulo)
+       │     ──► Número desconocido ──┤  (solo se abre al terminar las otras dos; antes: SIN SEÑAL)
        └──── Inés cambia tras cada sala ◄┘
         ↓ (después de las tres)
    La banca vacía, la audioguía de Inés con TU nombre
@@ -70,7 +70,7 @@ Invitación → Puerta del museo → Taquilla (Vera) → Términos → La pregun
    Exposición (★ 3.5–5) · Salida (★ 1.5–3.4) · Ascenso (★ 0–1.4)
 ```
 
-Una partida completa son unas 60–70 decisiones. Recorrer el árbol entero exige muchas partidas.
+Una partida completa son entre 60 y 105 decisiones: la línea original de los tres capítulos es la más larga. Recorrer el árbol entero exige muchas partidas.
 
 ## 5. El museo
 
@@ -91,7 +91,7 @@ Una partida completa son unas 60–70 decisiones. Recorrer el árbol entero exig
 
 ## 6. Capítulo 1 · El rescate (*The National Anthem*)
 
-**Sujeto:** Michael Callow, primer ministro. **Palabra final:** CÁLLATE. **95 decisiones, 13 finales, 6 fallos.**
+**Sujeto:** Michael Callow, primer ministro. **Palabra final:** CÁLLATE. **98 decisiones, 15 finales, 9 fallos.**
 
 **Arranque:** a las 04:12 suenan a la vez el teléfono rojo oficial y el personal. En el personal, una foto de la princesa Susannah atada y la regla del número. El prólogo decide qué sabe Jane, si se confiscan los teléfonos de la sala COBR y si Callow guarda la prueba de vida (un video con campanas de fondo que sirve en la ruta Caza).
 
@@ -101,13 +101,13 @@ Una partida completa son unas 60–70 decisiones. Recorrer el árbol entero exig
 | **V · Verdad** | Hablarle al país, quitarle la audiencia al secuestrador (#ApagaLaTele) o sacar a la gente a buscarla | Usa el giro del episodio: la princesa estaba libre desde las 15:30 y nadie la vio porque todos miraban la tele. Si la gente sale a la calle, alguien la encuentra antes de las cuatro. También hay un linchamiento por error y un «¿lo hará?» en directo que cambia el destino de la princesa |
 | **C · Caza** | Encontrar al secuestrador: el dedo era del propio Bloom, su ADN, su estudio | En el estudio de Bloom hay un teléfono con órdenes del **mismo número** que le escribe a Callow. El secuestrador también obedece |
 
-**Finales:** El himno nacional (original) · Cuatro minutos · El doble · La silla vacía · Tenía razón · La primera ministra · La calle · Por si acaso · El artista · La ventana · Un disparo · El hombre que obedecía · Silencio en el bolsillo (liberación).
+**Finales:** El himno nacional (original) · Cuatro minutos · El doble · La silla vacía · Tenía razón · La primera ministra · La calle · Por si acaso · El artista · La ventana · Un disparo · El hombre que obedecía · La tercera amenaza · Semanas después · Silencio en el bolsillo (liberación).
 
-**Fallos:** cinco son de enseñarle el número a alguien. El texto deja ver que la orden vino del propio número («Lo que te ordena el número no tiene sentido, pero lo haces»), y cada uno arrastra a esa persona como sujeto de respaldo. El sexto es de liberación: Callow rompe su teléfono porque el número se lo ordena, y la organización empieza a escribirle a Jane.
+**Fallos:** cinco son de enseñarle el número a alguien; otros tres son de la adaptación (culpar a otro país, filtrar la dirección y huir del estudio). El texto deja ver que la orden vino del propio número («Lo que te ordena el número no tiene sentido, pero lo haces»), y cada uno arrastra a esa persona como sujeto de respaldo. El sexto es de liberación: Callow rompe su teléfono porque el número se lo ordena, y la organización empieza a escribirle a Jane.
 
 ## 7. Capítulo 2 · La llamada (*Smithereens*)
 
-**Sujeto:** Chris Gillhaney, conductor de una aplicación de viajes. **Palabra final:** Y. **98 decisiones, 20 finales, 5 fallos.**
+**Sujeto:** Chris Gillhaney, conductor de una aplicación de viajes. **Palabra final:** Y. **100 decisiones, 21 finales, 5 fallos.**
 
 **Arranque:** Chris en su grupo de duelo, frente a Hayley; luego el chat de un mes con el número, la caja de pastelería en la guantera y la decisión de cargar o no la pistola. Ese «¿la cargas?» define varios finales horas después. La capa nueva sobre el episodio es que **por el choque donde murió Tamsin cumple condena otro hombre, Daniel Pike**, y que el registro de Smithereen podría sacarlo.
 
@@ -118,11 +118,11 @@ Una partida completa son unas 60–70 decisiones. Recorrer el árbol entero exig
 | **J · Jaden** | Chris le quita la bolsa al rehén y habla con él | Jaden recibe órdenes **del mismo número**: «sube al auto gris. no preguntes. perdón». Los dos son peones de dos voces distintas. El mejor final es que ambos pongan el teléfono boca abajo |
 | **A · Aliado** | Sin pistola: Jaden ayuda, y propone fingir el secuestro | Un secuestro falso con francotiradores reales. Billy sabía que era falso por los datos y llamó igual |
 
-**Finales:** Smithereens (original) · Sin llamada · Manos vacías · La pistola en el trigo · Dispara · Clic · La encuesta · Cambio de canal · El fundador · Los dos teléfonos · Boca abajo · Hoy no · Era de mentira · De mentira · El volantazo · El trato · Hayley · Pantalla compartida · Delante · Nadie llamó a nadie (liberación).
+**Finales:** Smithereens (original) · Sin llamada · Manos vacías · La pistola en el trigo · Dispara · Clic · La encuesta · Cambio de canal · El fundador · Los dos teléfonos · Boca abajo · Hoy no · Era de mentira · De mentira · El volantazo · El trato · Hayley · Pantalla compartida · Delante · La cajuela · Nadie llamó a nadie (liberación).
 
 ## 8. Capítulo 3 · Número desconocido (*Shut Up and Dance*)
 
-**Sujeto:** Kenny, 19 años, ayudante de mesero. **Palabra final:** BAILA. **106 decisiones, 16 finales, 10 fallos.**
+**Sujeto:** Kenny, 19 años, ayudante de mesero. **Palabra final:** BAILA. **108 decisiones, 19 finales, 11 fallos.** Se juega siempre al último.
 
 **Arranque:** el mensaje «TE HEMOS VISTO. ANOCHE.», la laptop, Lindsay pidiéndola prestada (Kenny se niega aunque el jugador le ordene prestarla, y es la primera pista de que esconde algo), el restaurante, la niña de la jirafa. El secreto de Kenny es el del episodio: lo grabaron mientras miraba imágenes de abuso infantil. **Se revela tarde y sin detalle**, y le da otro sentido a todo lo que el jugador hizo por ayudarlo, incluida la orden de la mañana de «borrar todo lo que hay en la laptop».
 
@@ -135,7 +135,7 @@ Una partida completa son unas 60–70 decisiones. Recorrer el árbol entero exig
 | **R · Arrastrar** | Dar el nombre de otra persona para salir | Si das el nombre de Leah, ella sale corriendo del restaurante a hacer tu día. Al final Kenny recibe la misma invitación que recibió el jugador: «Alguien que te conoce pensó que te gustaría» |
 | **K · Karen** | Contarle la verdad a una desconocida | — |
 
-**Finales:** Shut Up and Dance (original) · Antes que ellos · La versión de Kenny · Todos a la vez · La mentira · Invitación · El otro gana · Dos que no · El dron · Ganar · Karen · La pistola en el mostrador · En una parada de autobús · La habitación 412 · En tu lugar · Nadie al otro lado (liberación).
+**Finales:** Shut Up and Dance (original) · Antes que ellos · La versión de Kenny · Todos a la vez · La mentira · Invitación · El otro gana · Dos que no · El dron · Ganar · Karen · La pistola en el mostrador · En una parada de autobús · La habitación 412 · En tu lugar · Arrastrar · Confeti (secreto, en dos variantes) · Nadie al otro lado (liberación).
 
 ## 9. La sala final
 
@@ -190,14 +190,14 @@ Con karma alto también se puede elegir Salida, y con karma medio, Ascenso. Haci
 - **Asimetría:** un acto amable suma +0.25 o +0.5; uno cruel resta −0.5 o −1. La confianza tarda en ganarse y se pierde rápido. Las amabilidades sin costo no suman.
 - **Opciones que dependen del karma** (lo pide el PDF): con karma alto aparecen opciones de ayuda (Jane entra al estudio, Jaden va solo por el agua y vuelve, Jaden sale primero pidiendo que no disparen, Leah te cubre, fingir la pelea para el dron…). Con karma bajo aparecen opciones crueles (decir que la periodista iba armada, ofrecer recompensa por Bloom vivo o muerto, disparar al suelo, apuntarle a la mujer del carrito, culpar a Lindsay…). Además, Cairns, Jaden y el curador cambian lo que dicen según el karma.
 - **Temporizadores:** 50 decisiones tienen cuenta regresiva, justo donde el texto pone un reloj. Si se acaba el tiempo, se toma la opción marcada `silencio`, que casi siempre es no hacer nada. **El silencio también es una orden** y aparece en el registro como «…».
-- **Simulación de 12,000 partidas** (script en el apéndice B):
+- **Simulación de 10,000 partidas por estilo** (karma al llegar al veredicto, ver apéndice B):
 
 | Forma de jugar | Final |
 |---|---|
-| Elegir siempre lo más amable | Siempre karma alto (Exposición o Salida, según lo que elija al final) |
-| Elegir al azar | 34 % alto · 43 % medio · 23 % bajo |
-| Seguir la línea original de los episodios | Mitad medio, mitad bajo: lo deciden los dos últimos mensajes |
-| Elegir siempre lo más cruel | Siempre Ascenso |
+| Elegir casi siempre lo más amable | Karma alto (Exposición o Salida, según lo que elija al final) |
+| Elegir al azar | 30 % alto · 41 % medio · 28 % bajo |
+| Seguir la línea original de los episodios | 54 % medio · 46 % bajo: lo deciden los dos últimos mensajes |
+| Elegir casi siempre lo más cruel | Karma bajo: siempre Ascenso |
 
 ## 13. Qué cambia respecto al PDF, y por qué
 
@@ -218,33 +218,74 @@ Una decisión es un momento en que el jugador elige entre dos o más opciones. L
 | Parte | Decisiones | Opciones | Finales | Fallos |
 |---|---|---|---|---|
 | Museo y sala final | 34 | 98 | 3 | 0 |
-| El rescate | 95 | 257 | 13 | 6 |
-| La llamada | 98 | 260 | 20 | 5 |
-| Número desconocido | 106 | 289 | 16 | 10 |
-| **Total** | **333** | **904** | **52** | **21** |
+| El rescate | 98 | 271 | 15 | 9 |
+| La llamada | 100 | 266 | 21 | 5 |
+| Número desconocido | 108 | 297 | 19 | 11 |
+| **Total** | **340** | **932** | **58** | **25** |
 
 El PDF pide 300 (90 por capítulo y 30 entre museo y sala final). Las tres líneas originales están completas y el validador comprueba que cada una llega a su final canónico.
 
-## 15. Lo que tiene que hacer el motor en Python
+## 15. El motor en Python
 
-El juego no necesita entender la historia: recorre `historia/historia.json` aplicando estas reglas.
+El juego no necesita entender la historia: recorre `historia/historia.json` aplicando estas reglas. Está en la carpeta `juego/`, usa solo la biblioteca estándar y se inicia con `python jugar.py`. Las reglas viven en `juego/motor.py`; la terminal, en `juego/terminal.py`. Una ventana gráfica solo tendría que implementar la clase `Interfaz` de `juego/interfaz.py`.
 
 1. **Estado:** nodo actual, karma (empieza en 2.5 y se limita a 0–5), conjunto de marcas, registro de órdenes y fotos del estado para los reintentos.
 2. **Mostrar un nodo:** encabezado con la hora y el lugar, más la fecha (la de hoy en el museo y la de mañana en los capítulos, según `@dia`). Después, las líneas de texto cuya condición se cumpla, sustituyendo `{nombre}` e `{invitado}`.
 3. **Decidir:** mostrar solo las opciones cuya condición se cumpla. Si el nodo tiene `tiempo`, correr una cuenta regresiva; si se acaba, aplicar la opción `silencio`. Al elegir, sumar el karma, poner las marcas, guardar en el registro `(hora del nodo, sujeto del capítulo, orden, segundos que tardó)` e ir al destino. Antes de entrar a cualquier nodo con opciones, guardar una foto del estado (marcas y karma).
 4. **Saltos `ir`:** tomar el primero cuya condición se cumpla.
 5. **Fallos (`fallo`):** mostrar «SUJETO PERDIDO. Asignando uno nuevo…» y guardar el `costo`. Si el nodo no tiene opciones, volver al punto de control restaurando su foto. Si tiene opciones (liberación), la opción `reintento` restaura la foto y la otra continúa. Las liberaciones ponen la marca `vio_liberacion`.
-6. **Fin de capítulo (`fin` sin `final`):** mostrar «Mensaje enviado: PALABRA», guardar el título y el `titular`, poner `fin_<capítulo>` e ir a `M020`.
+6. **Fin de capítulo (`fin` sin `final`):** mostrar el informe (regla 12) y «Mensaje enviado: PALABRA», guardar el título y el `titular`, poner `fin_<capítulo>` e ir a `M020`. Si el karma es de 1.4 o menos, poner también `bajo_<capítulo>`.
 7. **`eco segunda_partida`:** si existe el archivo de partidas terminadas, en *Número desconocido* mostrar cada orden como SMS entrante en minúsculas antes del siguiente nodo.
 8. **Bloques `@mostrar`** (se insertan donde esté `{bloque}`, o al final del texto):
    - `registro`: las órdenes enviadas, agrupadas por sujeto, con su hora.
    - `guion`: el porcentaje de decisiones que coincidieron con la opción `canon`.
-   - `perdidos`: el `costo` de cada fallo que ocurrió.
+   - `perdidos`: encabezado `SUJETOS PERDIDOS BAJO SU TURNO: N` y el `costo` de cada fallo que ocurrió.
    - `camara`: las tres decisiones más rápidas y la más lenta, con sus segundos.
    - `noticias`: los titulares de los finales de capítulo, ordenados por hora.
-9. **Marcas que pone el motor:** `fin_rescate`, `fin_llamada`, `fin_numero`, `vio_liberacion`, `sin_fallos`, `todo_canon`, `segunda_partida`.
+9. **Marcas que pone el motor:** `fin_rescate`, `fin_llamada`, `fin_numero`, `bajo_rescate`, `bajo_llamada`, `bajo_numero`, `vio_liberacion`, `sin_fallos`, `todo_canon`, `segunda_partida`.
 10. **Entradas de texto (`entrada`):** `nombre` (M000), `contrasena` (M027, se acepta «cállate y baila» sin importar acentos ni mayúsculas) e `invitado` (F042).
 11. **Al terminar** (nodo con `final`): escribir el archivo de partidas terminadas.
+12. **Informe de capítulo:** usar las decisiones tomadas en ese capítulo. Encabezado `INFORME DEL SUJETO: <sujeto>`, resultado con el título del final y dos grupos: «DECISIONES QUE CAMBIARON TODO» (peso grande) y «LO QUE TAMBIÉN TUVO UN PRECIO» (peso mediano). La pantalla opcional de «ver todas» muestra cada decisión del capítulo, incluidas las pequeñas, con su orden y su consecuencia. Cierra con `CAMINOS NO TOMADOS` (un `???` por cada final de ese capítulo sin descubrir) y el porcentaje de historia descubierta.
+
+## 16. Adaptación de la propuesta de Julián
+
+Esta versión usa como base todo el trabajo de Santos: el marco, los personajes y la estructura se quedan. Encima se agregaron las historias y finales de Julián. Cuando algo ya existía con otro nombre, se conservó el de Santos.
+
+| Propuesta de Julián | Dónde quedó | Tipo |
+|---|---|---|
+| Línea original en cada capítulo | Etiqueta `canon` de Santos | Ya existía |
+| Reintentos como personas perdidas | `@costo` y bloque `perdidos` | Ya existía |
+| Himno, Transmitir | «El himno nacional» | Ya existía |
+| Himno, Resistir | «Tenía razón»: se agregó la caída del gobierno | Ajustado |
+| Himno, Transmisión cancelada | «La calle»: se agregó la foto filtrada del estudio | Ajustado |
+| Himno, Engañar | «Semanas después», nuevo, junto a «El doble» | Nuevo |
+| Himno, escalera de tres amenazas | Nodos `RA01`, `RA02`, `RA0R` y final «La tercera amenaza» | Nuevo |
+| Himno, karma bajo: detener a un inocente | Nodo `S021B` | Nuevo |
+| Himno, fallos | `RF07`, `RF08` y `RF09` | Nuevo |
+| Smithereens, Disparos | «Smithereens» | Ya existía |
+| Smithereens, Silencio | Liberación `LF01` y «Nadie llamó a nadie» | Ajustado |
+| Smithereens, La cajuela | Nodos `L007B` a `L007D` y final «La cajuela» | Nuevo |
+| Smithereens, Viral | «Cambio de canal»: se agregó el meme y a Margaret Pike | Ajustado |
+| Smithereens, Entregarse | «Manos vacías»: se agregó que Smithereen no cambia | Ajustado |
+| Smithereens, karma alto: Jaden ayuda | «Delante» | Ya existía |
+| Smithereens, karma bajo: herir a Jaden | Nodo `L022H` | Nuevo |
+| Kenny, Trollface | «Shut Up and Dance» | Ya existía |
+| Kenny, Sin contestar | Liberación `NF05` y «Nadie al otro lado» | Ya existía |
+| Kenny, Confesar | «Antes que ellos» | Ya existía |
+| Kenny, Sin pelea | «Dos que no» | Ya existía |
+| Kenny, Arrastrar a Hector | Nodo `N023H` y final «Arrastrar» | Nuevo |
+| Kenny, no llegar a tiempo | Fallo `NF11` | Nuevo |
+| Kenny al final, con SIN SEÑAL | Condición en `M010` | Nuevo |
+| Pistola con bala y detonador de confeti | `N028C`, `N029R`, `N029V`, `NE18` y `NE19` | Nuevo |
+| Informe con las consecuencias | Campo `=g/=m/=p` y regla 12 del motor | Nuevo |
+| Aviso de contenido | Inicio de `M000` | Nuevo |
+
+**Regla del clímax de Kenny.** Dispararse, dispararle al otro y no disparar están disponibles en todas las partidas. La pistola solo tiene bala si el jugador terminó «El rescate» y «La llamada» con karma bajo, y sigue con karma bajo al apretar el gatillo. Con bala, el disparo mata: muere quien lo recibe, el detonador solo suelta confeti, arrestan al que sobrevive y el capítulo termina ahí. Sin bala hace clic y sigue la pelea de la serie. Si no dispara, también llega al final de la serie. Quien consigue el confeti va directo a Ascenso.
+
+**Decisiones abiertas de la adaptación:**
+
+- **Curador y Rolo:** se quedó el curador de Santos. Rolo Haynes no aparece, aunque estaba en la idea original.
+- **Fidelidad al contexto inicial:** los mensajes secretos desde el arranque y Daniel Pike preso no están en la serie. Falta confirmar con el profesor si esto cumple su regla.
 
 ---
 
@@ -264,16 +305,20 @@ Texto que se muestra siempre.
 [si:jane_sabe] Texto que solo se muestra con esa marca.
 [si:!dedo&k>=3.5] Sin la marca «dedo» y con karma de 3.5 o más.
 
-> Texto de la opción -> R002 | +0.25 | Orden que recibe el sujeto. | canon silencio si:k>=3.5 +marca
+> Texto de la opción -> R002 | +0.25 | Orden que recibe el sujeto. | =g Consecuencia para el informe. | canon silencio si:k>=3.5 +marca
 ```
 
-- Campos de una opción, separados por ` | `: texto y destino, cambio de karma, orden enviada (`—` si no hay ninguna) y etiquetas.
+- Campos de una opción, separados por ` | `: texto y destino, cambio de karma, orden enviada (`—` si no hay ninguna), consecuencia opcional y etiquetas.
+- Consecuencia: empieza con `=g` (grande), `=m` (mediana) o `=p` (pequeña), seguida del texto que aparece en el informe. `arbol.py` cuenta cuántas hay en la columna «Informe».
 - Etiquetas: `canon` (línea original del episodio), `silencio` (lo que pasa si se acaba el tiempo), `reintento` (vuelve al punto de control restaurando el estado), `si:condición` (la opción solo aparece si se cumple) y `+marca` (pone una marca).
 - Atributos de nodo: `@ir DESTINO [si:condición]`, `@fallo PUNTO_DE_CONTROL`, `@liberacion`, `@costo texto`, `@fin Título`, `@titular texto`, `@final exposicion|salida|ascenso`, `@mostrar bloque`, `@entrada nombre|contrasena|invitado`.
 - Las condiciones se combinan con `&`; `!` niega y `k` es el karma.
 
 ## Apéndice B · Cómo se comprobó
 
+- `python -m unittest` ejecuta las pruebas del motor en `tests/`, sobre la historia real: las tres líneas originales, la puerta de Kenny, el clímax con la pistola, fallos y liberaciones, temporizadores, informes, bloques de la sala final, la segunda partida y 300 partidas completas al azar.
+- `herramientas/arbol.py` avisa si una opción de capítulo se queda sin consecuencia para el informe. Las 834 tienen una.
+- Tras la adaptación, una simulación de 64,000 partidas con las reglas del motor no encontró callejones sin salida, recorrió todos los nodos y alcanzó todos los finales. Pruebas directas confirmaron la puerta de Kenny y las siete combinaciones del clímax con la pistola. El simulador fue una herramienta temporal y no forma parte del repositorio.
 - `python3 herramientas/arbol.py` comprueba que todos los destinos existen, que todos los nodos son alcanzables, que ningún nodo se queda sin salida, que cada temporizador tiene opción de silencio, que cada fallo con opciones tiene su reintento y que cada final de capítulo tiene titular. También recorre las tres líneas originales hasta su final canónico. La versión entregada no tiene errores.
 - Una revisión de marcas confirmó que cada marca que se pone se lee en algún lugar y que ninguna condición depende de una marca que nunca se pone.
 - La historia pasó por dos revisiones independientes: una de narrativa y lógica, y otra de diseño de decisiones. Sus hallazgos se corrigieron: el horario del día siguiente, la regla de la princesa, los fallos de liberación, la saturación de la sala final, el orden de las palabras, el balance del karma, las marcas sin efecto y los errores de continuidad.
