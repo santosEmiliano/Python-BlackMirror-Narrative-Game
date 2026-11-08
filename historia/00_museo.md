@@ -25,11 +25,13 @@ Bloques especiales (@mostrar): registro, guion, perdidos, camara, noticias. Ver 
 ## M000 | 22:47 | Una calle sin tráfico
 @entrada nombre
 @ir M001
+AVISO DE CONTENIDO. Esta historia incluye violencia gráfica, suicidio, abuso sexual infantil mencionado sin descripciones y una exigencia sexual humillante que no se describe. Si necesitas parar, para.
+
 La invitación te llegó esta madrugada, a las 03:12, a un teléfono que nunca le das a nadie:
 
 «Alguien que te conoce pensó que te gustaría. BLACK MUSEUM. Hoy, 22:45. Entrada para una persona».
 
-No recuerdas haberte registrado en ningún sitio. Pero la invitación tenía tu nombre completo.
+No recuerdas haberte registrado en ningún lugar. Pero la invitación tenía tu nombre completo.
 
 ¿Cómo te llamas?
 
@@ -161,10 +163,12 @@ Tres puertas negras. Sobre cada una, una placa iluminada.
 [si:fin_rescate] La placa de la primera puerta está apagada.
 [si:fin_llamada] La placa de la segunda puerta está apagada.
 [si:fin_numero] La placa de la tercera puerta está apagada.
+[si:!fin_rescate] La tercera puerta no tiene manija. Su placa parpadea: SIN SEÑAL.
+[si:fin_rescate&!fin_llamada] La tercera puerta no tiene manija. Su placa parpadea: SIN SEÑAL.
 
 > «El rescate». ¿Cedes a una exigencia humillante o arriesgas la vida de la princesa? -> R000 | 0 | — | si:!fin_rescate
 > «La llamada». ¿Liberas a tu rehén, sigues adelante o cuentas tu verdad? -> L000 | 0 | — | si:!fin_llamada
-> «Número desconocido». ¿Obedeces, confiesas tu secreto o arrastras a otra persona? -> N000 | 0 | — | si:!fin_numero
+> «Número desconocido». ¿Obedeces, confiesas tu secreto o arrastras a otra persona? -> N000 | 0 | — | si:!fin_numero&fin_rescate&fin_llamada
 
 <!-- ============================ ENTRE SALAS ============================ -->
 
@@ -457,6 +461,7 @@ En la pantalla, Kenny duerme con la cara hacia la pared. La lucecita verde de la
 > No escribir nada -> F015 | 0 | … | silencio
 
 ## F015 | 04:01 | Sala de conmutación
+@ir F040 si:confeti
 @ir F020 si:k>=3.5
 @ir F030 si:k>=1.5
 @ir F040
@@ -506,6 +511,8 @@ Arrancas un puñado de clavijas. Luego otro. Los cables caen como pelo.
 Te quedas con las manos llenas de cables muertos. Te vas.
 
 ## F040 | 04:05 | Sala de conmutación
+[si:confeti] Antes de que hables, la sala se llena de una risa que no sale de ninguna parte. —Confeti —dice el curador—. De verdad creíste que era una bomba. Hacía años que nadie llegaba a ese gatillo.
+
 —¿Quién eres? —preguntas.
 
 —El visitante anterior. Hace un año estaba donde estás tú. Antes de mí hubo otro, y antes otro. Nadie dirige esto, {nombre}. Lo hacemos entre todos, un rato cada quien.
@@ -515,7 +522,7 @@ Te quedas con las manos llenas de cables muertos. Te vas.
 Una de las pantallas se apaga y se enciende con un plano que reconoces: el vestíbulo, la banca, las cuatro puertas. Visto desde arriba.
 
 > Aceptar -> F041 | -0.5 | —
-> «No.» -> FX2 | 0 | — | si:k>=1.5
+> «No.» -> FX2 | 0 | — | si:k>=1.5&!confeti
 > No decir nada -> F041 | 0 | — | silencio
 
 ## F041 | 04:07 | Sala de conmutación
@@ -607,6 +614,8 @@ Y abajo:
 @fin Ascenso
 @mostrar noticias
 Te sientas en una silla que todavía está caliente. A las 04:12 sale el primer mensaje. Lo ves salir.
+
+[si:confeti] Entre las teclas del panel hay un papelito de colores. Alguien lo dejó ahí para ti.
 
 Pasas el día entero en la sala de conmutación viendo cómo hacen exactamente lo que elegiste. Nadie te molesta. Nadie te trae comida. No tienes hambre.
 
