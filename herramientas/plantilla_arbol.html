@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Museum · Árbol de decisiones</title>
+<style>
+  :root {
+    --fondo: #0c0d10;
+    --panel: #15171c;
+    --borde: #2a2d35;
+    --texto: #e7e7ea;
+    --tenue: #9a9ca5;
+    --decision: #2b3140;
+    --narracion: #1d2129;
+    --fallo: #c2413b;
+    --final: #7b5cd6;
+    --canon: #e0b64a;
+    --positivo: #4caf7a;
+    --negativo: #e0605a;
+    --externo: #3c4252;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--fondo); color: var(--texto);
+    font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 12px 16px; border-bottom: 1px solid var(--borde); display: flex; flex-wrap: wrap;
+    gap: 10px 18px; align-items: center; }
+  header h1 { font-size: 16px; margin: 0; letter-spacing: .04em; }
+  header h1 span { color: var(--tenue); font-weight: 400; }
+  .pestanas { display: flex; gap: 6px; flex-wrap: wrap; }
+  .pestanas button, .herramientas button { background: var(--panel); color: var(--texto); border: 1px solid var(--borde);
+    border-radius: 6px; padding: 6px 10px; cursor: pointer; font: inherit; }
+  .pestanas button.activa { border-color: var(--canon); color: var(--canon); }
+  .pestanas button small { color: var(--tenue); margin-left: 4px; }
+  .herramientas { display: flex; gap: 6px; align-items: center; margin-left: auto; flex-wrap: wrap; }
+  .herramientas input { background: var(--panel); color: var(--texto); border: 1px solid var(--borde);
+    border-radius: 6px; padding: 6px 10px; width: 130px; font: inherit; }
+  .herramientas button.activo { border-color: var(--canon); color: var(--canon); }
+  main { display: flex; height: calc(100% - 58px); }
+  #grafo { flex: 1; min-width: 0; }
+  aside { width: 440px; max-width: 45vw; border-left: 1px solid var(--borde); background: var(--panel);
+    overflow-y: auto; padding: 16px; }
+  aside h2 { margin: 0 0 2px; font-size: 18px; }
+  aside .sub { color: var(--tenue); margin-bottom: 12px; }
+  .etiquetas { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .etiqueta { border: 1px solid var(--borde); border-radius: 999px; padding: 1px 8px; font-size: 12px; color: var(--tenue); }
+  .etiqueta.fallo { border-color: var(--fallo); color: var(--fallo); }
+  .etiqueta.final { border-color: var(--final); color: #b9a4f5; }
+  .etiqueta.canon { border-color: var(--canon); color: var(--canon); }
+  .texto p { margin: 0 0 10px; }
+  .texto p.cond { border-left: 2px solid var(--borde); padding-left: 8px; }
+  .texto p.cond code { display: block; color: var(--tenue); font-size: 11px; }
+  h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--tenue); margin: 18px 0 8px; }
+  .opcion { border: 1px solid var(--borde); border-radius: 8px; padding: 10px; margin-bottom: 8px; cursor: pointer; }
+  .opcion:hover { border-color: var(--texto); }
+  .opcion.canon { border-color: var(--canon); }
+  .opcion .linea1 { display: flex; justify-content: space-between; gap: 8px; }
+  .opcion .destino { color: var(--tenue); white-space: nowrap; }
+  .opcion .orden { color: var(--tenue); font-style: italic; margin-top: 4px; }
+  .opcion .meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .karma { font-size: 12px; padding: 0 6px; border-radius: 4px; }
+  .karma.mas { background: rgba(76,175,122,.15); color: var(--positivo); }
+  .karma.menos { background: rgba(224,96,90,.15); color: var(--negativo); }
+  .vacio { color: var(--tenue); }
+  .leyenda { display: grid; grid-template-columns: auto 1fr; gap: 6px 10px; align-items: center; font-size: 13px; }
+  .muestra { width: 22px; height: 14px; border-radius: 4px; border: 2px solid transparent; }
+  .salto { color: var(--canon); cursor: pointer; text-decoration: underline; }
+  @media (max-width: 760px) {
+    main { flex-direction: column; height: auto; }
+    #grafo { height: 60vh; flex: none; }
+    aside { width: 100%; max-width: none; border-left: 0; border-top: 1px solid var(--borde); }
+    .herramientas { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>BLACK MUSEUM <span>· árbol de decisiones</span></h1>
+  <div class="pestanas" id="pestanas"></div>
+  <div class="herramientas">
+    <input id="buscar" placeholder="Ir a nodo (R045)" aria-label="Ir a nodo">
+    <button id="btnCanon" title="Resaltar la línea original del episodio">Línea original</button>
+    <button id="btnAjustar">Ajustar</button>
+  </div>
+</header>
+<main>
+  <div id="grafo"></div>
+  <aside id="panel"></aside>
+</main>
+/*LIBRERIAS*/
+<script>
+const HISTORIA = /*DATOS*/;
+
+const indice = {};
+HISTORIA.capitulos.forEach(c => c.nodos.forEach(n => { indice[n.id] = { nodo: n, capitulo: c }; }));
+
+let cy = null;
+let capituloActual = null;
+let modoCanon = false;
+
+function corto(texto, largo) {
+  return texto.length > largo ? texto.slice(0, largo - 1) + "…" : texto;
+}
+
+function etiquetaNodo(n) {
+  if (n.fin) return n.id + "\n★ " + corto(n.fin, 28);
+  if (n.fallo) return n.id + "\nSUJETO PERDIDO";
+  const primera = (n.texto.find(t => !t.si.length) || n.texto[0] || { texto: "" }).texto;
+  return n.id + "\n" + corto(primera, 34);
+}
+
+function tipoNodo(n) {
+  if (n.fallo) return "fallo";
+  if (n.fin) return "final";
+  if (n.opciones.length) return "decision";
+  return "narracion";
+}
+
+function textoCondicion(lista) {
+  return lista.map(t => t.replace(/^k/, "★")).join(" y ");
+}
+
+function construirElementos(capitulo) {
+  const elementos = [];
+  const propios = new Set(capitulo.nodos.map(n => n.id));
+  const canon = new Set(capitulo.linea_original);
+  const pasosCanon = new Set();
+  for (let i = 0; i < capitulo.linea_original.length - 1; i++) {
+    pasosCanon.add(capitulo.linea_original[i] + ">" + capitulo.linea_original[i + 1]);
+  }
+  const externos = new Set();
+
+  capitulo.nodos.forEach(n => {
+    elementos.push({ data: { id: n.id, etiqueta: etiquetaNodo(n) },
+      classes: tipoNodo(n) + (canon.has(n.id) ? " canon" : "") });
+  });
+
+  function arista(origen, destino, clase, puedeSerCanon) {
+    if (!propios.has(destino)) {
+      const idExterno = "ext:" + destino;
+      if (!externos.has(idExterno)) {
+        externos.add(idExterno);
+        const destinoInfo = indice[destino];
+        const titulo = destinoInfo ? destinoInfo.capitulo.titulo : "";
+        elementos.push({ data: { id: idExterno, etiqueta: "→ " + destino + "\n" + titulo, destino: destino }, classes: "externo" });
+      }
+      destino = idExterno;
+    }
+    const esCanon = puedeSerCanon && pasosCanon.has(origen + ">" + destino);
+    elementos.push({ data: { id: "e" + elementos.length, source: origen, target: destino },
+      classes: clase + (esCanon ? " canon" : "") });
+  }
+
+  capitulo.nodos.forEach(n => {
+    n.opciones.forEach(o => arista(n.id, o.destino, o.condicion.length ? "condicional" : "opcion", o.canon));
+    n.ir.forEach(s => arista(n.id, s.destino, "salto", true));
+    if (n.fin && !n.final) arista(n.id, HISTORIA.regreso_museo, "salto", false);
+  });
+  return elementos;
+}
+
+function dibujar(idCapitulo, seleccionar) {
+  const capitulo = HISTORIA.capitulos.find(c => c.id === idCapitulo);
+  capituloActual = capitulo;
+  document.querySelectorAll("#pestanas button").forEach(b => b.classList.toggle("activa", b.dataset.id === idCapitulo));
+  if (cy) cy.destroy();
+  cy = cytoscape({
+    container: document.getElementById("grafo"),
+    elements: construirElementos(capitulo),
+    wheelSensitivity: 0.25,
+    style: [
+      { selector: "node", style: {
+        "label": "data(etiqueta)", "text-wrap": "wrap", "text-max-width": 150, "font-size": 9,
+        "color": "#e7e7ea", "text-valign": "center", "text-halign": "center",
+        "shape": "round-rectangle", "width": 160, "height": 44, "background-color": "#2b3140",
+        "border-width": 1, "border-color": "#3a4050" } },
+      { selector: "node.narracion", style: { "background-color": "#1d2129", "height": 36, "color": "#b8bac2" } },
+      { selector: "node.fallo", style: { "background-color": "#3a1716", "border-color": "#c2413b", "shape": "octagon" } },
+      { selector: "node.final", style: { "background-color": "#2a2147", "border-color": "#7b5cd6", "shape": "tag" } },
+      { selector: "node.externo", style: { "background-color": "#0c0d10", "border-style": "dashed",
+        "border-color": "#5a6070", "color": "#9a9ca5", "height": 34 } },
+      { selector: "node.canon", style: { "border-color": "#e0b64a", "border-width": 3 } },
+      { selector: "node:selected", style: { "border-color": "#ffffff", "border-width": 4 } },
+      { selector: "edge", style: { "width": 1.2, "line-color": "#4a5060", "target-arrow-color": "#4a5060",
+        "target-arrow-shape": "triangle", "curve-style": "bezier", "arrow-scale": 0.8 } },
+      { selector: "edge.condicional", style: { "line-style": "dashed" } },
+      { selector: "edge.salto", style: { "line-style": "dotted", "line-color": "#6a7080" } },
+      { selector: "edge.canon", style: { "line-color": "#e0b64a", "target-arrow-color": "#e0b64a", "width": 3 } },
+      { selector: ".atenuado", style: { "opacity": 0.12 } },
+    ],
+    layout: { name: "dagre", rankDir: "TB", nodeSep: 18, rankSep: 46, edgeSep: 6 },
+  });
+  cy.on("tap", "node", evento => {
+    const nodo = evento.target;
+    if (nodo.hasClass("externo")) { irA(nodo.data("destino")); return; }
+    mostrarDetalle(nodo.id());
+  });
+  aplicarModoCanon();
+  if (seleccionar) {
+    enfocar(seleccionar);
+  } else {
+    const inicio = cy.getElementById(capitulo.meta.inicio || capitulo.nodos[0].id);
+    cy.zoom(0.85);
+    cy.center(inicio);
+    cy.panBy({ x: 0, y: 70 - cy.height() / 2 });
+    mostrarResumen(capitulo);
+  }
+}
+
+function enfocar(id) {
+  const nodo = cy.getElementById(id);
+  if (!nodo || nodo.empty()) return;
+  cy.elements().unselect();
+  nodo.select();
+  cy.zoom(Math.max(cy.zoom(), 0.9));
+  cy.center(nodo);
+  mostrarDetalle(id);
+  history.replaceState(null, "", "#" + id);
+}
+
+function irA(id) {
+  const info = indice[id];
+  if (!info) return;
+  if (info.capitulo.id !== capituloActual.id) dibujar(info.capitulo.id, id);
+  else enfocar(id);
+}
+
+function aplicarModoCanon() {
+  if (!cy) return;
+  cy.elements().removeClass("atenuado");
+  if (modoCanon) cy.elements().not(".canon").addClass("atenuado");
+}
+
+function escapar(texto) {
+  return String(texto).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+function mostrarDetalle(id) {
+  const info = indice[id];
+  if (!info) return;
+  const n = info.nodo;
+  const canon = info.capitulo.linea_original.includes(id);
+  const partes = [];
+  partes.push(`<h2>${escapar(n.id)}</h2>`);
+  partes.push(`<div class="sub">${escapar([n.hora, n.lugar].filter(Boolean).join(" · ") || info.capitulo.titulo)}</div>`);
+
+  const etiquetas = [];
+  if (canon) etiquetas.push('<span class="etiqueta canon">línea original</span>');
+  if (n.fin) etiquetas.push(`<span class="etiqueta final">final: ${escapar(n.fin)}</span>`);
+  if (n.final) etiquetas.push(`<span class="etiqueta final">final del juego: ${escapar(n.final)}</span>`);
+  if (n.fallo) etiquetas.push(`<span class="etiqueta fallo">SUJETO PERDIDO · ${n.opciones.length ? "el jugador decide si reintenta en" : "reintenta en"} <span class="salto" data-ir="${n.fallo}">${n.fallo}</span></span>`);
+  if (n.liberacion) etiquetas.push('<span class="etiqueta fallo">el sujeto se libera</span>');
+  if (n.tiempo) etiquetas.push(`<span class="etiqueta">temporizador ${n.tiempo} s</span>`);
+  if (n.marcas.length) etiquetas.push(`<span class="etiqueta">marca: ${escapar(n.marcas.join(", "))}</span>`);
+  if (n.mostrar) etiquetas.push(`<span class="etiqueta">muestra: ${escapar(n.mostrar)}</span>`);
+  if (n.entrada) etiquetas.push(`<span class="etiqueta">pide texto: ${escapar(n.entrada)}</span>`);
+  if (etiquetas.length) partes.push(`<div class="etiquetas">${etiquetas.join("")}</div>`);
+
+  partes.push('<div class="texto">');
+  n.texto.forEach(t => {
+    if (t.si.length) partes.push(`<p class="cond"><code>si ${escapar(textoCondicion(t.si))}</code>${escapar(t.texto)}</p>`);
+    else partes.push(`<p>${escapar(t.texto)}</p>`);
+  });
+  partes.push("</div>");
+
+  if (n.titular) partes.push(`<h3>Titular del día siguiente</h3><p>${escapar(n.titular)}</p>`);
+  if (n.costo) partes.push(`<h3>Costo real del fallo</h3><p>${escapar(n.costo)}</p>`);
+
+  if (n.opciones.length) {
+    partes.push(`<h3>Decisión · ${n.opciones.length} opciones</h3>`);
+    n.opciones.forEach(o => {
+      const meta = [];
+      if (o.karma) meta.push(`<span class="karma ${o.karma > 0 ? "mas" : "menos"}">${o.karma > 0 ? "+" : ""}${o.karma} ★</span>`);
+      if (o.canon) meta.push('<span class="etiqueta canon">original</span>');
+      if (o.silencio) meta.push('<span class="etiqueta">si se acaba el tiempo</span>');
+      if (o.reintento) meta.push('<span class="etiqueta fallo">reintenta y restaura el estado</span>');
+      if (o.condicion.length) meta.push(`<span class="etiqueta">solo si ${escapar(textoCondicion(o.condicion))}</span>`);
+      if (o.marcas.length) meta.push(`<span class="etiqueta">marca: ${escapar(o.marcas.join(", "))}</span>`);
+      partes.push(`<div class="opcion${o.canon ? " canon" : ""}" data-ir="${o.destino}">
+        <div class="linea1"><span>${escapar(o.texto)}</span><span class="destino">→ ${escapar(o.destino)}</span></div>
+        ${o.orden ? `<div class="orden">Mensaje enviado: «${escapar(o.orden)}»</div>` : ""}
+        ${meta.length ? `<div class="meta">${meta.join("")}</div>` : ""}
+      </div>`);
+    });
+  } else if (n.ir.length) {
+    partes.push("<h3>Continúa en</h3>");
+    n.ir.forEach(s => partes.push(`<p><span class="salto" data-ir="${s.destino}">${s.destino}</span>${s.condicion.length ? ` <span class="vacio">si ${escapar(textoCondicion(s.condicion))}</span>` : ""}</p>`));
+  } else if (n.fin && !n.final) {
+    partes.push(`<h3>Continúa en</h3><p>Mensaje enviado: «${escapar(info.capitulo.meta.palabra || "")}» → <span class="salto" data-ir="${HISTORIA.regreso_museo}">${HISTORIA.regreso_museo}</span> (vestíbulo)</p>`);
+  }
+
+  const panel = document.getElementById("panel");
+  panel.innerHTML = partes.join("");
+  panel.scrollTop = 0;
+  panel.querySelectorAll("[data-ir]").forEach(el => el.addEventListener("click", () => irA(el.dataset.ir)));
+}
+
+function mostrarResumen(capitulo) {
+  const fila = HISTORIA.estadisticas.find(f => f.capitulo === capitulo.titulo) || {};
+  const m = capitulo.meta;
+  document.getElementById("panel").innerHTML = `
+    <h2>${escapar(capitulo.titulo)}</h2>
+    <div class="sub">${escapar(m.episodio || "")}</div>
+    <p><b>Sujeto:</b> ${escapar(m.sujeto || "")}${m.palabra ? `<br><b>Palabra final:</b> ${escapar(m.palabra)}` : ""}</p>
+    <p>${fila.decisiones} decisiones · ${fila.opciones} opciones · ${fila.finales} finales · ${fila.fallos} fallos</p>
+    ${capitulo.linea_original.length ? `<p>La línea original del episodio recorre ${capitulo.linea_original.length} nodos. Actívala con el botón «Línea original».</p>` : ""}
+    <h3>Leyenda</h3>
+    <div class="leyenda">
+      <div class="muestra" style="background:#2b3140;border-color:#3a4050"></div><div>Decisión del jugador</div>
+      <div class="muestra" style="background:#1d2129"></div><div>Narración o desvío automático</div>
+      <div class="muestra" style="background:#3a1716;border-color:#c2413b"></div><div>Fallo: «SUJETO PERDIDO»</div>
+      <div class="muestra" style="background:#2a2147;border-color:#7b5cd6"></div><div>Final</div>
+      <div class="muestra" style="border-color:#e0b64a"></div><div>Línea original del episodio</div>
+      <div class="muestra" style="border:2px dashed #5a6070"></div><div>Nodo de otro capítulo (clic para ir)</div>
+      <div style="text-align:center">- - -</div><div>Opción que depende de karma o de una decisión anterior</div>
+      <div style="text-align:center">· · ·</div><div>Continúa sola, sin decisión</div>
+    </div>
+    <h3>Cómo usarlo</h3>
+    <p>Rueda o pellizco para el zoom, arrastra para moverte. Clic en un nodo para leer su texto y sus opciones; clic en una opción para saltar a donde lleva.</p>`;
+}
+
+const pestanas = document.getElementById("pestanas");
+HISTORIA.capitulos.forEach(c => {
+  const fila = HISTORIA.estadisticas.find(f => f.capitulo === c.titulo) || {};
+  const boton = document.createElement("button");
+  boton.dataset.id = c.id;
+  boton.innerHTML = `${escapar(c.titulo)}<small>${fila.decisiones}</small>`;
+  boton.addEventListener("click", () => dibujar(c.id));
+  pestanas.appendChild(boton);
+});
+
+document.getElementById("btnCanon").addEventListener("click", e => {
+  modoCanon = !modoCanon;
+  e.currentTarget.classList.toggle("activo", modoCanon);
+  aplicarModoCanon();
+});
+document.getElementById("btnAjustar").addEventListener("click", () => cy && cy.fit(undefined, 30));
+document.getElementById("buscar").addEventListener("keydown", e => {
+  if (e.key === "Enter") irA(e.currentTarget.value.trim().toUpperCase());
+});
+
+const desdeEnlace = decodeURIComponent(location.hash.slice(1)).toUpperCase();
+if (indice[desdeEnlace]) dibujar(indice[desdeEnlace].capitulo.id, desdeEnlace);
+else dibujar(HISTORIA.capitulos[0].id);
+</script>
+</body>
+</html>

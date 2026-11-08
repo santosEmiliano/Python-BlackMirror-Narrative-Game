@@ -1,0 +1,1506 @@
+# Número desconocido
+@capitulo numero
+@episodio Shut Up and Dance (Black Mirror, T3E3, 2016)
+@sujeto Kenny, 19 años, ayudante de camarero
+@palabra BAILA
+@dia mañana
+@eco segunda_partida
+@inicio N000
+
+<!--
+@eco segunda_partida: a partir de la segunda partida, el motor muestra cada orden del jugador como un SMS
+entrante de «Número desconocido», en minúsculas, justo antes del siguiente nodo. Las MAYÚSCULAS de la
+narración son las órdenes de la organización. La sala final revela que las minúsculas eran del jugador.
+
+Rutas:
+  Prólogo   N001-N015  la mañana, el restaurante, el pastel, el hotel
+  Ruta O    N016-N039  «Obedecer»: el coche, Karen, el banco, el bosque. Contiene la línea original.
+  Ruta B    N080-N089  «Bosque»: negarse a pelear, decir la verdad, el dron
+  Ruta P    N040-N049  «Policía»: confesar antes que ellos
+  Ruta A    N050-N059  «Alianza»: Hector, Georgina y los demás chantajeados confiesan a la vez
+  Ruta R    N060-N069  «Arrastrar»: dar el nombre de otra persona para salir
+  Ruta K    N070-N074  «Karen»: meter a una desconocida en la historia
+  Ruta C    N090-N094  «Casa»: volver a casa a borrar el portátil
+El secreto de Kenny (canon): lo grabaron mientras miraba imágenes de abuso infantil.
+Se revela tarde y sin detalle explícito. La marca secreto_revelado evita repetirlo en los finales.
+El hombre del bosque recibe órdenes de la otra visitante del museo, Inés.
+-->
+
+## N000 | | Vestíbulo, frente a la tercera puerta
+@ir N001
+EXHIBICIÓN 3 · NÚMERO DESCONOCIDO
+
+La placa dice: «Un chico, una cámara, un mensaje».
+
+Debajo, en letra más pequeña: «¿Y si hubieras estado ahí para decidir?».
+
+La voz del curador:
+
+—Esta es la más sencilla. Solo hay que hacer lo que dice el teléfono. A partir de ahora, eres él.
+
+## N001 | 08:05 | Habitación de Kenny
+Te despierta el teléfono: un número desconocido, todo en mayúsculas.
+
+«TE VIMOS. ANOCHE. TENEMOS EL VIDEO».
+
+Trae un archivo adjunto con una miniatura oscura. No necesitas abrirlo para saber qué es. Sobre el escritorio, la laptop sigue abierta, con la lucecita verde de la cámara apagada.
+
+Alguien toca la puerta. Es Lindsay, tu hermana.
+
+—Kenny, ¿me prestas la laptop? La mía se murió otra vez.
+
+> Decirle que no -> N002 | 0 | dile que no | canon
+> Prestársela -> N001B | -0.5 | préstasela
+> Ponerle seguro a la puerta sin contestar -> N002 | 0 | ponle seguro | silencio
+
+## N001B | 08:06 | Habitación de Kenny
+@ir N002
+Abres la boca para decir que sí. Ya tienes la mano en la laptop.
+
+Por primera vez, no haces lo que dice el teléfono.
+
+—No —le dices a Lindsay, demasiado alto—. Ahora no. Vete.
+
+La oyes quedarse quieta al otro lado de la puerta y luego irse.
+
+## N002 | 08:10 | Habitación de Kenny
+La laptop te mira desde el escritorio. Anoche se llenó de ventanas emergentes y descargaste un antivirus gratis para limpiarla. Ahora sabes qué descargaste en realidad.
+
+> Tapar la cámara con cinta -> N003 | 0 | tapa la cámara
+> Borrar todo lo que hay en la laptop -> N003 | 0 | bórralo todo | +borro_portatil
+> Apagarla y meterla en un cajón -> N003 | 0 | apágala. al cajón | canon
+
+## N003 | 08:30 | Cocina
+Tu madre le unta mantequilla al pan tostado. Lindsay finge no mirarte.
+
+—Estás pálido —dice tu madre—. ¿Dormiste?
+
+> «Estoy bien.» -> N004 | 0 | dile que estás bien | canon
+> «Mamá, si alguna vez ves algo mío en internet… no lo abras.» -> N004 | 0 | avísale
+> Decir que estás enfermo y volver a tu cuarto -> N003B | 0 | di que estás enfermo. vuelve al cuarto
+
+## N003B | 08:40 | Habitación de Kenny
+El teléfono vibra antes de que llegues a la cama.
+
+«VE A TRABAJAR. NORMAL. TODO NORMAL».
+
+Debajo, una captura de pantalla de tu lista de contactos. Hasta arriba, «Mamá».
+
+> Ir a trabajar -> N004 | 0 | ve a trabajar
+> Apagar el teléfono -> NF05 | +0.25 | apágalo
+
+## NF05 | 08:45 | Habitación de Kenny
+@fallo N003B
+@liberacion
+@costo Tu madre. Desde esa mañana, también ella recibe mensajes.
+Por primera vez desde anoche, el número te dice algo que no es una amenaza: «apágalo». Le haces caso.
+
+Mantienes el botón apretado hasta que la pantalla se pone negra. Te acuestas en la cama vestido.
+
+A las 9:10, en la cocina, tu madre grita tu nombre. No como grita cuando se le quema algo.
+
+> Reintentar -> N003B | 0 | — | reintento
+> Dejarlo así -> NX01 | 0 | — | +no_reintento +lib_apagar
+
+## N004 | 08:55 | Puerta de casa
+Lindsay sale contigo; la escuela le queda de camino. Te mira de reojo.
+
+—¿Te metiste en algún problema? Pareces fantasma.
+
+> Abrazarla -> N005 | 0 | abrázala
+> Hacer una broma -> N005 | 0 | haz una broma | canon
+> Adelantarte sin contestar -> N005 | 0 | adelántate | silencio
+
+## N005 | 13:40 | Restaurante
+Mediodía. Recoges platos. En la mesa del fondo, una niña de cinco años deja caer una jirafa de plástico debajo de la silla. Su madre no se da cuenta.
+
+> Recogérsela -> N005B | 0 | recógesela | canon +jirafa
+> Avisarle a la madre -> N005B | 0 | avísale a la madre
+> Seguir trabajando -> N005B | 0 | sigue trabajando | silencio
+
+## N005B | 13:41 | Restaurante
+Leah, tu compañera, te quita una charola de las manos antes de que se te caiga.
+
+—Kenny, te tiemblan las manos. ¿Estás bien?
+
+> «Cruda.» -> N006 | 0 | dile que es cruda | canon
+> «No.» -> N006 | +0.25 | dile que no | +leah_noto
+> No contestar -> N006 | 0 | no contestes | silencio
+
+## N006 | 13:42 | Restaurante
+@tiempo 15
+El teléfono vibra en el bolsillo del delantal.
+
+«TIENES 45 MINUTOS PARA LLEGAR AQUÍ».
+
+Un mapa con un punto rojo a veinticuatro kilómetros.
+
+«SI LLEGAS TARDE, EMPEZAMOS POR TU HERMANA».
+
+Un minuto después, otro: «O DANOS EL NOMBRE DE ALGUIEN QUE VAYA EN TU LUGAR».
+
+> Fingir que estás enfermo -> N007 | 0 | finge que estás enfermo | canon
+> Ignorarlo y seguir trabajando -> N008 | 0 | ignóralo | silencio
+> Enseñárselo a Leah, tu compañera -> NF01 | 0 | enséñaselo a leah
+> Ir primero a casa a borrar la laptop -> N090 | 0 | ve a casa a borrar la laptop | si:!borro_portatil
+> Dar el nombre de Leah -> N065 | -1 | dales el nombre de leah | +arrastro_leah
+> Pedirle a Leah que te cubra con el encargado -> N009 | +0.25 | pídele a leah que te cubra | si:k>=3.5
+
+## NF01 | 13:43 | Restaurante
+@fallo N006
+@costo Leah, tu compañera del restaurante. Vio el mensaje; desde esa tarde, también ella recibe mensajes.
+El número te dice que se lo enseñes a Leah. No entiendes por qué, pero lo haces.
+
+Leah lee el mensaje por encima de tu hombro.
+
+—¿Qué es esto, Kenny? ¿Quién te escribe así?
+
+Antes de que puedas contestar, a ella le vibra el teléfono. Lo mira y se pone pálida.
+
+—Me acaban de mandar algo tuyo —dice, muy bajo.
+
+## N007 | 13:44 | Cocina del restaurante
+El encargado te mira por encima de la plancha.
+
+—¿Otra vez, Kenny? ¿Van dos esta semana?
+
+> Fingir que vas a vomitar -> N009 | 0 | finge que vas a vomitar | canon
+> Decir que es una emergencia familiar -> N009 | 0 | di que es una emergencia familiar
+> Quitarte el delantal e irte sin más -> N009 | 0 | vete sin más
+
+## N008 | 13:52 | Restaurante
+@tiempo 10
+El teléfono vibra otra vez.
+
+«37 MINUTOS».
+
+Es una captura de tu lista de contactos con «Lindsay» marcada en amarillo y un botón: ENVIAR.
+
+> Salir corriendo ya -> N009 | 0 | corre | silencio +tarde
+> Contestar: «por favor» -> N009 | 0 | escribe: por favor | +tarde
+> Enseñárselo a Leah -> NF01 | 0 | enséñaselo a leah
+
+## N009 | 13:55 | Puerta trasera del restaurante
+Veinticuatro kilómetros.
+
+> La bici -> N010 | 0 | ve en bici | canon
+> El autobús -> N010B | 0 | toma el autobús
+> El scooter de Leah, sin pedírselo -> N010C | -0.5 | agarra el scooter de leah
+
+## N010 | 14:10 | Carretera hacia Didcot
+@tiempo 6
+Pedaleas hasta que te arden los muslos. El mapa marca dos caminos: la avenida, más larga, o cortar por un parque lleno de lodo.
+
+> Cortar por el parque -> N010D | 0 | corta por el parque | canon
+> Seguir por la avenida -> N011 | 0 | sigue por la avenida | +tarde
+> Parar a respirar -> N011 | 0 | … | silencio +tarde
+
+## N010D | 14:20 | Parque enlodado
+@tiempo 5
+A la mitad del parque, un perro suelto se te atraviesa frente a la rueda.
+
+> Frenar -> N011 | 0 | frena | +tarde
+> Esquivarlo por el lodo -> N011 | 0 | esquívalo | canon
+> No frenar -> N011 | -0.5 | no frenes | silencio +perro_herido
+
+## N010B | 14:12 | Autobús
+[si:!sin_rehen] En la radio del conductor hablan de un hombre que retiene a un empleado de Smithereen dentro de un auto, en un campo de Hertfordshire.
+
+Luego, otra vez, del primer ministro y las cuatro de la tarde.
+
+Una señora mayor te mira las manos. Te tiemblan.
+
+> Bajarte en la siguiente y correr -> N011 | 0 | bájate. corre
+> Quedarte sentado -> N011 | 0 | quédate sentado | silencio +tarde
+
+## N010C | 14:06 | Carretera hacia Didcot
+El scooter va más rápido que cualquier cosa que hayas manejado. A los diez minutos te llama Leah.
+
+—Kenny, ¿te llevaste mi scooter?
+
+> «Te lo devuelvo en la noche, te lo juro.» -> N011 | 0 | dile que se lo devuelves
+> «No sé de qué hablas.» -> N011 | -0.5 | miente
+> Colgar -> N011 | 0 | cuélgale | silencio
+
+## N011 | 14:35 | Explanada junto a un supermercado
+[si:tarde] Llegas tarde. El teléfono vibra antes de que frenes: «TARDE. LE MANDAMOS TRES SEGUNDOS A LEAH. LA PRÓXIMA VEZ SERÁ TU HERMANA».
+
+[si:perro_herido] Todavía oyes el aullido del perro.
+
+En el punto rojo hay un hombre con casco de moto. Te entrega una caja de pastelería atada con cinta.
+
+—No la abras —dice—. Ni la inclines.
+
+> Preguntarle qué tienen de él -> N012 | 0 | pregúntale qué tienen de él
+> Tomar la caja y seguir -> N014 | 0 | toma la caja. sigue | canon
+> Abrir la caja ahí mismo -> N013 | 0 | ábrela
+
+## N012 | 14:37 | Explanada junto a un supermercado
+—Lo mismo que de ti, supongo —dice el del casco—. Llevo una semana así. Haz lo que te digan. Entre más rápido, más rápido se acaba.
+
+—¿Se acaba?
+
+Se ríe dentro del casco. No contesta.
+
+> Pedirle su número para no estar solo -> N012B | +0.25 | pídele su número | +contacto_casco
+> Dejarlo ir -> N012B | 0 | déjalo ir | silencio
+
+## N012B | 14:39 | Explanada junto a un supermercado
+Antes de arrancar la moto, el del casco se voltea.
+
+—Oye. Si en algún momento te mandan a un bosque —dice—, no vayas. Hagas lo que hagas.
+
+> «¿Por qué?» -> N014 | 0 | pregúntale por qué | +pregunto_bosque
+> Asentir sin preguntar -> N014 | 0 | asiente | silencio
+
+## N013 | 14:38 | Explanada junto a un supermercado
+Levantas la tapa. Es un pastel de verdad, de chocolate, con una cara sonriente dibujada con betún blanco.
+
+Dentro del pan, envuelta en plástico transparente, está la culata de una pistola.
+
+El del casco ya se fue.
+
+> Cerrar la caja y seguir -> N014 | 0 | ciérrala. sigue
+> Tirarla al río -> NF02 | +0.25 | tírala al río
+> Llevarla a una comisaría -> N049 | +0.25 | llévala a una comisaría
+
+## NF02 | 14:45 | Puente sobre el Támesis
+@fallo N013
+@liberacion
+@costo El hombre del casco. Si Kenny no entrega la caja, alguien tendrá que entregar otra.
+«tírala al río», dice un mensaje en minúsculas. Por primera vez desde anoche, el número te pide algo que querías hacer.
+
+La caja tarda un segundo en caer y otro en hundirse. Te quedas mirando el agua con las manos vacías.
+
+El teléfono vibra otra vez. Esta vez son mayúsculas. No lo miras.
+
+> Reintentar -> N013 | 0 | — | reintento
+> Dejarlo así -> NX01 | 0 | — | +no_reintento +lib_rio
+
+## N014 | 15:00 | Habitación 412, hotel junto a la circunvalación
+Abre la puerta un hombre grande, de cincuenta años, en camisa, sudando. Mira la caja. Luego te mira a ti.
+
+—¿Quién te manda? —dice.
+
+Le enseñas el teléfono. Él te enseña el suyo: el mismo número.
+
+> Contarle lo que tienen de ti -> N014B | 0 | cuéntale lo tuyo
+> No decir nada -> N014D | 0 | no digas nada | canon silencio
+> Preguntarle qué tienen de él -> N014D | 0 | pregúntale lo suyo
+
+## N014B | 15:02 | Habitación 412
+Te sale una frase a medias.
+
+—Un video. Mío. Haciendo… cosas.
+
+El hombre asiente, incómodo, aliviado de que no sea peor.
+
+> Dejarlo ahí -> N014D | 0 | déjalo ahí
+> Seguir hablando -> N014C | 0 | sigue hablando
+
+## N014C | 15:03 | Habitación 412
+@ir N014D
+Abres la boca para decir lo que había en la pantalla mientras te grababan. No te sale. Nunca lo has dicho en voz alta, ni siquiera a solas.
+
+—No importa, muchacho —dice el hombre—. No me lo cuentes. No quiero saberlo.
+
+## N014D | 15:05 | Habitación 412
+Tocan la puerta: dos golpes suaves. Una voz de mujer:
+
+—¿Hector? Soy Natasha. Vengo un poco tarde, disculpa.
+
+Hector se pone blanco. Es la mujer que contrató.
+
+> Abrir tú y decirle que se equivocó de habitación -> N015 | 0 | ábrele. dile que se equivocó | +natasha_vio
+> No abrir -> N015 | 0 | no abras | canon silencio
+> Dejar que Hector lo resuelva -> N015 | 0 | que lo resuelva hector
+
+## N015 | 15:08 | Habitación 412
+Se llama Hector. Esperaba a una mujer que contrató por internet. Tiene esposa, Penny, y dos hijos. Si ella se entera, pierde a los niños.
+
+A los dos les vibra el teléfono al mismo tiempo.
+
+«AUTO PLATEADO. ESTACIONAMIENTO, NIVEL -2. LLAVES EN LA LLANTA TRASERA. LLEVEN EL PASTEL».
+
+—Podríamos ir a la policía —dice Hector, sin creérselo—. Los dos.
+
+> Ir al auto -> N016 | 0 | vayan al auto | canon
+> «Vamos a la policía.» -> N040 | +0.25 | vayan a la policía
+> «Si nos negamos los dos a la vez, no pueden con todos.» -> N050 | +0.25 | niéguense los dos
+
+<!-- ============================ RUTA O · OBEDECER ============================ -->
+
+## N016 | 15:20 | Estacionamiento del hotel, nivel -2
+Las llaves están sobre la llanta trasera de un auto plateado de lujo. Adentro huele a perfume caro. En el tablero, una cámara pequeña con una luz roja. En la guantera, una tarjeta: «Georgina Tarrington. Directora general. Hoteles Tarrington».
+
+Hector maneja. Tú no tienes licencia.
+
+> Arrancar la cámara del tablero -> N016B | 0 | arranca la cámara
+> Guardarte la tarjeta de la dueña -> N016B | 0 | guárdate la tarjeta
+> Salir sin tocar nada -> N016B | 0 | no toques nada | canon silencio
+
+## N016B | 15:25 | Auto plateado
+Hector maneja con las dos manos y la mandíbula apretada.
+
+—¿Cuántos años tienes, muchacho?
+
+—Diecinueve.
+
+—Mi hijo mayor tiene catorce. —Pausa—. ¿Tienes hermanos?
+
+> Hablarle de Lindsay -> N017 | +0.25 | háblale de lindsay | +hector_vinculo
+> Preguntarle por sus hijos -> N017 | 0 | pregúntale por sus hijos | +hector_vinculo
+> «Prefiero no hablar.» -> N017 | 0 | no hables | canon silencio
+
+## N017 | 15:30 | Gasolinera de la A34
+Se detienen a cargar gasolina. Una mujer se acerca a la ventanilla de Hector con una sonrisa enorme.
+
+—¡Hector! ¿Qué haces por aquí? Se me descompuso el auto. ¿Me das un aventón al pueblo?
+
+Hector se puso gris. —Karen —te dice al oído—. Amiga de mi esposa.
+
+> «Llévala. Si no, va a sospechar.» -> N018 | 0 | que la lleve | canon +conocio_karen
+> Inventar una excusa para no llevarla -> N019 | 0 | inventa una excusa | +conocio_karen +karen_sospecha +karen_plantada
+> Contarle a Karen la verdad -> N070 | +0.25 | cuéntale la verdad | +conocio_karen
+
+## N018 | 15:36 | Auto plateado, A34
+[si:!karen_sabe] Karen habla sin parar. Hector maneja a ciento cuarenta. Karen ve la caja en tu regazo.
+[si:!karen_sabe] —¡Un pastel! ¿Para quién es?
+[si:karen_sabe] Karen no dice nada en todo el camino. Mira la caja en tu regazo como si fuera a explotar. Cuando por fin habla, le tiembla la voz: —¿Para quién es?
+
+> «Para mi madre. Es su cumpleaños.» -> N019 | 0 | di que es para tu madre | canon
+> No contestar -> N019 | 0 | no contestes | silencio
+> «Para alguien que no conocemos.» -> N019 | 0 | dile la verdad a medias | +karen_sospecha
+
+## N019 | 15:45 | Auto plateado, A34
+[si:karen_plantada] Por el retrovisor ves a Karen junto a la bomba de gasolina, con el teléfono ya en la oreja. —Le va a contar a Penny que me vio —dice Hector—. Lo sé.
+[si:karen_sospecha&!karen_plantada] Karen se baja en el pueblo con cara de no entender nada. La ves sacar el teléfono antes de que arranquen. —Le va a escribir a Penny —dice Hector—. Lo sé.
+[si:!karen_sospecha] Karen se baja en el pueblo y les dice adiós con la mano.
+
+Hector se pasa la mano por la cara.
+
+—Mi casa está a dos calles —dice—. Déjame ver a mis hijos un segundo. Solo por la ventana.
+
+> «Está bien. Un segundo.» -> N019B | +0.25 | deja que los vea
+> «No hay tiempo.» -> N020 | 0 | no hay tiempo | canon
+
+## N019B | 15:48 | Calle de Hector
+Desde el auto se ve la ventana de una cocina. Dos niños comen algo; uno le avienta cosas al otro. Una mujer, de espaldas.
+
+Hector no dice nada. Le suena el teléfono: «Penny». No contesta.
+
+> Decirle a Hector que conteste -> N020 | 0 | que conteste | +hector_contesto
+> Decirle que arranque -> N020 | 0 | que arranque | silencio
+
+## N020 | 15:55 | Estacionamiento de una sucursal bancaria, Didcot
+[si:hector_contesto] Hector le dijo a Penny que la quería. Solo eso. Ella no entendió por qué. A él le tiembla la barbilla.
+
+Les vibran los teléfonos a la vez.
+
+«ABRAN EL PASTEL».
+
+Dentro del pan, una pistola. Abajo, un papel: «UNO ENTRA. EL OTRO MANEJA. 16:00».
+
+—Yo manejo —dice Hector, rápido.
+
+> Aceptar: entras tú -> N021 | 0 | entra tú | canon
+> «Entra tú, Hector.» -> N020B | -0.5 | que entre hector
+> Negarte -> N020C | 0 | niégate
+
+## N020B | 15:56 | Estacionamiento de la sucursal
+—¿Y quién maneja? —dice Hector—. ¿Tú? Si ni licencia tienes, muchacho. —Te mira con algo parecido a la lástima—. Tengo hijos. Ya lo viste.
+
+> Entrar tú -> N021 | 0 | entra tú
+> Bajarte del auto e irte a pie -> NF03 | +0.25 | bájate. vete a pie
+
+## N020C | 15:57 | Estacionamiento de la sucursal
+@tiempo 10
+Le dices que no. Hector te mira. Vibra su teléfono, y luego el tuyo.
+
+«TRES MINUTOS. DESPUÉS, TODOS SUS CONTACTOS».
+
+> Agarrar la pistola -> N021 | 0 | agarra la pistola
+> Bajarte del auto e irte -> NF03 | +0.25 | bájate. vete
+> Quedarte quieto -> N021 | 0 | … | silencio
+
+## NF03 | 15:58 | Calle de Didcot
+@fallo N020
+@liberacion
+@costo Hector. Sin Kenny, tuvo que entrar él; desde esa tarde, el número le pide el doble.
+El mensaje dice «bájate. vete». Le haces caso.
+
+Te bajas del auto y caminas. No corres; no puedes: te tiemblan las piernas.
+
+Atrás de ti oyes la puerta del auto. Hector no te sigue: agarra la caja.
+
+> Reintentar -> N020 | 0 | — | reintento
+> Dejarlo así -> NX01 | 0 | — | +no_reintento +lib_banco
+
+## N021 | 16:00 | Sucursal bancaria, Didcot
+[si:solo] Nadie te espera afuera.
+
+Adentro hay seis personas y ninguna te mira. En la pared hay una tele, y todos miran lo mismo, hasta la cajera, el guardia y una mujer con una carriola: una cuenta regresiva que acaba de llegar a cero. Lo del primer ministro.
+
+Llevas una gorra y unos lentes amarillos. La pistola te pesa en el bolsillo.
+
+> Sacar la pistola y apuntar a la cajera -> N022 | 0 | apunta a la cajera | canon
+> Acercarte a la cajera y susurrarle que te obligan -> N022B | +0.25 | susúrrale que te obligan
+> Esperar a que todos miren la tele -> N021B | 0 | espera | silencio
+
+## N021B | 16:01 | Sucursal bancaria, Didcot
+Esperas. Nadie voltea. En la pantalla pasa algo que hace que la mujer de la carriola se tape la boca.
+
+El guardia de seguridad tiene setenta años y la macana colgada de la silla.
+
+> Apuntar a la cajera ahora -> N021C | 0 | apunta ahora
+> Apuntar al guardia primero -> N022 | -0.5 | apunta al guardia
+> Apuntar a la mujer de la carriola para que nadie se mueva -> N022 | -1 | apunta a la mujer de la carriola | si:k<=1.4
+
+## N021C | 16:01 | Sucursal bancaria, Didcot
+El bebé de la carriola empieza a llorar. La madre te mira a ti, luego a la pistola, luego a su hijo. No grita: se para frente a la carriola.
+
+> Bajar un poco la pistola -> N022 | +0.25 | baja la pistola
+> «Váyase. Váyase ya.» -> N022 | +0.25 | dile que se vaya | +madre_salio
+> No mirarla -> N022 | 0 | no la mires | silencio
+
+## N022 | 16:02 | Sucursal bancaria, Didcot
+@tiempo 10
+La cajera llena una bolsa sin dejar de mirarte. Te das cuenta de que tienes los pantalones mojados. No sabes desde cuándo.
+
+Aquí nadie le hace caso a nada que no sea la tele.
+
+> Agarrar la bolsa y correr -> N023B | 0 | agarra la bolsa. corre | canon silencio si:!solo
+> Agarrar la bolsa y correr -> N023S | 0 | agarra la bolsa. corre | silencio si:solo
+> Pedirle perdón a la cajera -> N023B | +0.25 | pídele perdón
+> Dejar la pistola en el mostrador y salir con las manos vacías -> NE12 | +0.5 | deja la pistola. sal
+
+## N022B | 16:01 | Sucursal bancaria, Didcot
+La cajera te lee los labios y no grita. Mira la gorra, los lentes amarillos, tus manos temblando.
+
+Aprieta algo debajo del mostrador con la rodilla y empieza a llenar la bolsa muy despacio.
+
+—Corre —susurra—. Ya vienen.
+
+> Correr -> N023 | 0 | corre | si:!solo +alarma
+> Correr -> N023S | 0 | corre | si:solo +alarma
+> Quedarte y esperar a la policía -> NE03 | +0.5 | quédate. espera a la policía
+
+## N023B | 16:05 | Auto plateado
+Hector maneja mirando el teléfono más que la carretera.
+
+[si:karen_sospecha] —Penny me escribió —dice—. Karen le contó que me vio con un muchacho y una caja. Me pregunta si estoy metido en algo.
+[si:!karen_sospecha] —Penny me escribió —dice—. Dice que por teléfono me oyó raro. Que si estoy bien.
+
+—¿Qué le contesto?
+
+> «La verdad.» -> N023 | +0.25 | que le diga la verdad | +hector_le_conto
+> «Que la quieres.» -> N023 | 0 | que le diga que la quiere
+> «Nada todavía.» -> N023 | 0 | que no conteste | canon silencio
+
+## N023 | 16:06 | Auto plateado
+@tiempo 10
+[si:alarma] Hector arranca antes de que cierres la puerta.
+
+A los dos les vibra el teléfono.
+
+«EL GORDO QUEMA EL AUTO. EL CHICO LLEVA EL DINERO A ESTAS COORDENADAS».
+
+[si:alarma] Atrás, una sirena, todavía lejos.
+
+> Separarse, como dicen -> N024 | 0 | sepárense | canon silencio
+> Quedarse juntos -> N024B | +0.25 | quédense juntos
+> Quedarte el dinero y desaparecer -> NF04 | -0.5 | quédate el dinero. desaparece
+
+## N023S | 16:06 | Calle de Didcot
+Nadie te espera afuera. Corres a pie con la bolsa contra el pecho.
+
+[si:alarma] Atrás, una sirena, todavía lejos.
+
+El teléfono vibra: «AL BOSQUE. A PIE. ESTAS COORDENADAS».
+
+> Seguir las coordenadas -> N024 | 0 | sigue las coordenadas | silencio
+> Esconderte en la entrada de un edificio -> N024 | 0 | escóndete un momento
+
+## N024B | 16:12 | Auto plateado
+Hector niega con la cabeza.
+
+—Si no hacemos lo que dicen, sale lo mío —dice—. Y lo tuyo. Lo siento, muchacho. Tienes que ir tú.
+
+Te deja en una glorieta con la bolsa.
+
+> Ir a las coordenadas -> N024 | 0 | ve a las coordenadas
+> Suplicarle que no te deje solo -> N024 | 0 | suplícale que no te deje
+
+## NF04 | 16:15 | Glorieta de Didcot
+@fallo N023
+@liberacion
+@costo Un chico de diecisiete años de Slough. Lo mandaron al bosque en lugar de Kenny.
+«quédate el dinero. desaparece». Le haces caso.
+
+Te bajas con la bolsa y echas a correr en dirección contraria a las coordenadas. Llevas más dinero del que has visto en tu vida.
+
+A las 16:40, el teléfono vibra. Una foto: un chico más joven que tú, con uniforme escolar, caminando hacia un bosque.
+
+> Reintentar -> N023 | 0 | — | reintento
+> Dejarlo así -> NX01 | 0 | — | +no_reintento +lib_dinero
+
+## N024 | 16:25 | Camino hacia Wittenham Clumps
+El teléfono vibra. No es un mapa.
+
+«HAY OTRA FORMA DE TERMINAR HOY».
+
+«DANOS UN NOMBRE. ALGUIEN QUE TENGA ALGO QUE ESCONDER. TÚ TE VAS A CASA».
+
+> Dar un nombre -> N060 | -0.5 | dales un nombre
+> Ignorarlo y seguir caminando -> N024D | 0 | ignóralo. sigue | canon
+
+## N024D | 16:40 | Sendero hacia Wittenham Clumps
+Un hombre mayor con un perro viene de frente por el sendero. Te mira la bolsa, los pantalones mojados, la cara.
+
+—¿Estás bien, hijo?
+
+> «Necesito ayuda.» -> N024E | +0.25 | pídele ayuda
+> «Sí, gracias.» -> N024C | 0 | dile que estás bien | canon
+> Pasar de largo -> N024C | 0 | pasa de largo | silencio
+
+## N024E | 16:41 | Sendero hacia Wittenham Clumps
+El hombre se acerca y te pone una mano en el hombro.
+
+—¿Qué te pasa?
+
+El teléfono vibra antes de que contestes: «ÉL TAMBIÉN TIENE CONTACTOS».
+
+> Contárselo todo -> NF10 | +0.25 | cuéntaselo todo
+> «Nada. Disculpe.» -> N024C | 0 | dile que nada
+
+## NF10 | 16:43 | Sendero hacia Wittenham Clumps
+@fallo N024D
+@liberacion
+@costo El hombre del perro. Escuchó a Kenny; desde esa tarde, también él recibe mensajes.
+«cuéntaselo todo», dice el mensaje. Se lo cuentas todo, de pie en el sendero, con la bolsa del banco en la mano. El hombre escucha sin soltar la correa. Al final saca un teléfono viejo, de los de tapa, y marca tres números.
+
+A las 16:50, al hombre le vibra el bolsillo. Mira la pantalla y luego te mira a ti.
+
+> Reintentar -> N024D | 0 | — | reintento
+> Dejarlo así -> NX01 | 0 | — | +no_reintento +lib_perro
+
+## N024C | 16:50 | Campo abierto, Wittenham Clumps
+Oyes un zumbido arriba: un dron, a diez metros, te va siguiendo. El teléfono:
+
+«PARA. MIRA ARRIBA».
+
+Y luego:
+
+«BAILA».
+
+> Bailar -> N025 | -0.5 | baila | +bailo
+> Quedarte quieto mirando la cámara -> N025 | 0 | quédate quieto | canon silencio
+> Enseñarle el dedo medio al dron -> N025 | 0 | enséñale el dedo medio
+
+## N025 | 17:05 | Bosque de Wittenham Clumps
+[si:bailo] Bailaste, torpe, con la bolsa en la mano, a la mitad de un campo. El dron grabó cada segundo.
+[si:pregunto_bosque] Te acuerdas del hombre del casco: «Porque solo sale uno».
+
+El dron te guía hasta un claro. Ahí espera un hombre de cuarenta y tantos, con un saco caro y cara de no haber dormido.
+
+—Tú también, ¿no? —dice.
+
+> Darle la bolsa del dinero -> N026B | 0 | dale el dinero
+> Preguntarle qué hay que hacer -> N026 | 0 | pregúntale qué hay que hacer | canon
+> Salir corriendo -> NF06 | 0 | corre
+
+## NF06 | 17:06 | Bosque de Wittenham Clumps
+@fallo N025
+@liberacion
+@costo Hector. Lo mandaron al claro en lugar de Kenny.
+«corre», dice el mensaje. Le haces caso.
+
+Corres entre los árboles con la bolsa golpeándote la pierna. El dron no te sigue; no le hace falta.
+
+Cuando llegas a la carretera, ves subir por el sendero a un hombre grande, en camisa, sudando. Es Hector. Va hacia el claro.
+
+> Reintentar -> N025 | 0 | — | reintento
+> Dejarlo así -> NX01 | 0 | — | +no_reintento +lib_bosque
+
+## N026B | 17:07 | Claro del bosque
+El hombre no toma la bolsa.
+
+—No es el dinero, muchacho —dice—. Mira arriba.
+
+El dron está quieto sobre ustedes, a quince metros.
+
+—Nos están grabando para alguien. El dinero les da igual. Quieren ver una cosa.
+
+> «¿Qué cosa?» -> N026 | 0 | pregúntale qué cosa
+> Tirar la bolsa al suelo -> N026 | 0 | tira la bolsa
+> Mirar al dron -> N026 | 0 | mira al dron | silencio
+
+## N026 | 17:08 | Claro del bosque
+—Tenemos que pelear —dice el hombre—. Hasta que uno no se levante. El que gane se queda con el dinero y su video no sale. Eso me dijeron.
+
+Le vibra el teléfono; lo mira y lo guarda.
+
+—Me escriben en minúsculas —dice, sin venir al caso—. Y al final de cada orden me piden perdón. ¿A ti también?
+
+> «No pienso pelear.» -> N080 | 0 | niégate a pelear
+> «¿Qué hiciste tú?» -> N027 | 0 | pregúntale qué hizo | canon
+> Gritarle al dron -> N081 | 0 | grítale al dron
+> Proponerle fingir la pelea para el dron -> N086 | +0.25 | proponle fingir la pelea | si:k>=3.5
+
+## N027 | 17:10 | Claro del bosque
+—¿Y tú? —dice el hombre—. ¿Qué hiciste?
+
+—Nada. Yo solo… miré fotos.
+
+—Yo también —dice el hombre. Luego, despacio—: ¿De qué edad?
+
+No contestas. No hace falta. Ahora los dos saben lo que había en la pantalla mientras te grababan.
+
+[si:jirafa] Sin querer, piensas en la niña de la jirafa.
+
+> «No es lo mismo.» -> N028 | 0 | dile que no es lo mismo | +secreto_revelado
+> Echarte a llorar -> N028 | 0 | llora | +secreto_revelado
+> Sacar la pistola y apuntarte a ti mismo -> N028B | 0 | apúntate a ti mismo | canon +secreto_revelado
+
+## N028 | 17:12 | Claro del bosque
+El hombre se quita el saco y lo dobla con cuidado sobre una raíz, como si fuera a volver por él.
+
+—Lo siento, muchacho —dice.
+
+> Sacar la pistola y apuntarte a ti mismo -> N028B | 0 | apúntate a ti mismo
+> Atacar primero -> N030 | -0.5 | ataca primero
+> Sentarte en el suelo -> N083 | +0.25 | siéntate en el suelo
+
+## N028B | 17:13 | Claro del bosque
+@tiempo 8
+Te pones el cañón en la sien. El hombre no se mueve. El dron baja dos metros para verlo mejor.
+
+> Apretar el gatillo -> N029 | -0.5 | aprieta | canon
+> Bajar la pistola -> N028 | 0 | bájala | silencio
+> Tirarla lejos -> N083 | +0.25 | tírala lejos
+
+## N029 | 17:13 | Claro del bosque
+@tiempo 8
+Clic.
+
+Nada. La pistola nunca tuvo balas.
+
+El hombre se te echa encima.
+
+> Defenderte -> N030 | 0 | defiéndete | canon
+> Dejarte -> NE07 | 0 | déjate | silencio
+> Gritarle: «¡Nos están mirando!» -> N082 | +0.25 | grítale que los miran
+
+## N030 | 17:15 | Claro del bosque
+@tiempo 8
+Ruedan por el suelo. Él pesa más; tú eres más joven. Hay una piedra debajo de tu mano.
+
+Le pegas una vez. Se queda quieto, pero respira.
+
+> Parar -> NE10 | +0.25 | para
+> Seguir -> N030B | -0.5 | sigue | canon
+> No hacer nada -> N030B | 0 | … | silencio
+
+## N030B | 17:40 | Arroyo junto al bosque
+Te lavas las manos en un arroyo. El agua sale roja y luego ya no.
+
+Arriba, entre los árboles, está el claro. No se oye nada.
+
+> Volver a mirar si respira -> N031 | 0 | vuelve a mirar | +volvio_claro
+> Llamar a una ambulancia desde la caseta telefónica de la carretera -> N031 | +0.5 | llama a una ambulancia | +llamo_ambulancia
+> Irte -> N031 | 0 | vete | canon silencio
+
+## N031 | 18:30 | Carretera junto al bosque
+Sales del bosque con la bolsa y con sangre que no es tuya. No sabes cuánto tiempo estuviste ahí adentro.
+
+[si:!secreto_revelado] Mientras te limpias las manos en el pasto, lo piensas por fin con todas las palabras: lo que había en la pantalla mientras te grababan. Fotos. De niños.
+
+Suena el teléfono. Es tu madre, gritando.
+
+—¡A Lindsay y a sus amigas les llegó un video! ¡Dicen que eres tú, mirando… mirando niños! ¡Dime que no es verdad, Kenny! ¡Dímelo!
+
+> Colgar -> N032 | 0 | cuelga | canon
+> «Es verdad.» -> N032 | +0.25 | dile que es verdad | +confeso_madre
+> «No es verdad.» -> N032 | -0.5 | dile que no es verdad | +mintio_madre
+> «Fue Lindsay. Ella descargó el virus.» -> N032 | -1 | échale la culpa a lindsay | si:k<=1.4 +culpo_lindsay
+
+## N032 | 18:34 | Carretera junto al bosque
+El teléfono vibra una vez más. Es una cara sonriente, amarilla, burlona. Nada más.
+
+A lo lejos, luces azules. Vienen hacia ti.
+
+> Quedarte quieto -> NE01 | +0.25 | quédate quieto | canon silencio
+> Correr hacia el bosque -> NE01 | 0 | corre al bosque | +corrio_final
+> Tirar el teléfono -> NE01 | 0 | tira el teléfono | +tiro_telefono_final
+
+<!-- ============================ RUTA B · BOSQUE ============================ -->
+
+## N080 | 17:09 | Claro del bosque
+—Entonces me matas tú o te mato yo —dice el hombre—, pero alguien sale de aquí. Tienen a mi hija en la lista de contactos.
+
+> Sentarte en el suelo -> N083 | +0.25 | siéntate
+> Atacar primero -> N030 | -0.5 | ataca primero
+> Contarle la verdad de lo tuyo -> N084 | +0.25 | cuéntale la verdad
+
+## N081 | 17:09 | Claro del bosque
+—¡Bajen! —le gritas al dron—. ¡Bajen si son tan hombres!
+
+El dron baja y se queda a tres metros de tu cara. Notas cómo se ajusta la lente.
+
+El hombre recoge una piedra. Luego otra.
+
+> Tirarle piedras con él -> N085 | 0 | tírale piedras
+> Callarte y escuchar al hombre -> N026 | 0 | cállate. escúchalo | silencio
+
+## N082 | 17:14 | Claro del bosque
+El hombre se queda con el puño en el aire. Mira hacia arriba, al dron. Le vibra el teléfono en el bolsillo y no lo saca.
+
+> Tirar la pistola lejos -> N083 | +0.25 | tira la pistola
+> Arrodillarte -> N083 | 0 | arrodíllate
+
+## N083 | 17:16 | Claro del bosque
+@ir NE08 si:fue_honesto
+@ir N083B
+Te quedas en el suelo, con las manos en las rodillas. No vas a pelear.
+
+El hombre te mira un buen rato. Luego saca el teléfono y lee.
+
+## N083B | 17:17 | Claro del bosque
+@tiempo 8
+El hombre guarda el teléfono. Se le humedecen los ojos.
+
+—Perdón —dice. Y se te echa encima.
+
+> Defenderte -> N030 | 0 | defiéndete
+> Dejarte -> NE07 | 0 | déjate | silencio
+> Gritarle: «¡Nos están mirando!» -> N082 | +0.25 | grítale que los miran
+
+## N086 | 17:10 | Claro del bosque
+@ir NE08
+@marca fingieron fue_honesto
+El hombre te mira. Luego mira al dron.
+
+—¿Fingir? —Lo piensa—. Si lo notan, publican lo de los dos.
+
+Asiente de todos modos.
+
+## N084 | 17:11 | Claro del bosque
+@marca fue_honesto secreto_revelado
+Se lo dices con todas las palabras. Nunca lo habías dicho en voz alta. Fotos. De niños. Que nunca has tocado a nadie. Que sabes lo que eres.
+
+El hombre escucha sin moverse.
+
+—Yo también —dice al final—. Yo también lo sé.
+
+[si:jirafa] Piensas en la niña de la jirafa y te das asco de pensarlo.
+
+> «Entonces no peleemos.» -> N083 | +0.25 | proponle no pelear
+> «Mátame tú.» -> NE07 | 0 | pídele que te mate
+
+## N085 | 17:16 | Claro del bosque
+La tercera piedra le da. El dron se tambalea y cae entre los helechos, zumbando de lado, como un insecto.
+
+Es barato, de plástico, con una calcomanía de una tienda de electrónica.
+
+Los teléfonos de los dos vibran a la vez.
+
+> Pisar la cámara del dron -> NE09 | 0 | pisa la cámara | +piso_dron
+> Mirar a la cámara del dron -> NE09 | 0 | mira a la cámara
+
+<!-- ============================ RUTA P · POLICÍA ============================ -->
+
+## N040 | 15:20 | Calle junto al hotel
+[si:!secreto_revelado] Hector camina a tu lado hacia la comisaría, rápido, como si tuviera miedo de arrepentirse.
+
+—Lo contamos todo —dice—. Lo mío primero, si quieres. A mí ya me da igual.
+
+Tú sí tienes miedo de arrepentirte. Sabes lo que hay en ese video.
+
+> Seguir caminando con él -> N041B | 0 | sigue con él
+> «No puedo ir a la policía.» -> N042 | 0 | dile que no puedes
+> Salir corriendo -> NF07 | 0 | corre
+
+## NF07 | 15:21 | Calle junto al hotel
+@fallo N040
+@liberacion
+@costo Hector. Entró solo a la comisaría y salió solo; desde esa tarde, el número le pide el doble.
+«corre», dice el mensaje. Echas a correr. Hector te grita algo. No volteas.
+
+Te escondes en el baño de un McDonald's hasta que deja de vibrar. No deja de vibrar.
+
+> Reintentar -> N040 | 0 | — | reintento
+> Dejarlo así -> NX01 | 0 | — | +no_reintento +lib_comisaria
+
+## N041B | 15:30 | Puerta de la comisaría de Didcot
+@tiempo 12
+En la puerta de la comisaría, Hector se detiene.
+
+—Si entramos, se acabó —dice—. Lo de los dos. Para siempre. ¿Seguro?
+
+Les vibra el teléfono. «SI ENTRAN, A LAS 16:00 LO SABRÁ TODO EL MUNDO».
+
+> Entrar -> N041 | +0.25 | entra
+> «Vámonos.» -> N016 | 0 | vámonos
+> Quedarte paralizado en la puerta -> N016 | 0 | … | silencio
+
+## N041 | 15:35 | Comisaría de Didcot
+Hector habla primero, de pie frente al agente del mostrador. Lo cuenta todo: la mujer de internet, Penny, los niños. Le tiembla la voz, pero no se detiene.
+
+El agente se voltea hacia ti.
+
+—¿Y usted? ¿Qué tienen de usted?
+
+> Decir la verdad -> N043 | +0.5 | di la verdad | +secreto_revelado
+> «Un video mío. Masturbándome.» -> N044 | 0 | di que es un video tuyo
+> No decir nada -> N045 | 0 | no digas nada | silencio
+
+## N042 | 15:22 | Calle junto al hotel
+Hector se detiene en seco.
+
+—¿Qué hay en ese video que sea peor que lo que nos pueden obligar a hacer?
+
+> Decírselo -> N046 | +0.25 | díselo | +secreto_revelado
+> «Nada.» -> N016 | 0 | dile que nada
+> Salir corriendo -> NF07 | 0 | corre
+
+## N043 | 15:37 | Comisaría de Didcot
+Se lo dices. Fotos. De niños. Que te grabaron mirándolas. Que nunca has tocado a nadie.
+
+El agente deja de escribir. Hector da un paso atrás, sin darse cuenta de que lo da.
+
+[si:jirafa] Piensas en la niña de la jirafa. El agente te está mirando como si supiera en qué piensas.
+
+> Pedir que llamen a tu madre antes que ellos -> N043B | +0.25 | que llamen a tu madre | +llamo_madre
+> Pedir un abogado y no decir nada más -> N043B | 0 | pide un abogado
+> «Necesito que alguien me detenga.» -> N043B | +0.5 | pide que te detengan | +pidio_ayuda
+
+## N043B | 15:40 | Comisaría de Didcot
+El agente se aclara la garganta.
+
+—¿Dónde está esa laptop ahora?
+
+[si:borro_portatil] Esta mañana la borraste completa. No sabes si eso se puede deshacer, ni si quieres que se pueda.
+
+> «En mi casa. Vayan por ella.» -> NE02 | +0.25 | diles dónde está
+> «La borré esta mañana.» -> NE02 | 0 | diles que la borraste | si:borro_portatil +confeso_borrado
+> «No lo sé.» -> NE02 | -0.5 | miente
+
+## N044 | 15:37 | Comisaría de Didcot
+El agente asiente, incómodo. Anota los datos, dice que van a rastrear el número y pide que nadie borre nada.
+
+A las 16:00, en la sala de espera, te vibra el teléfono.
+
+«LA POLICÍA. QUÉ PENA».
+
+Y a los nueve segundos te llama tu madre.
+
+> Contestar -> NE03 | 0 | contesta | +contesto_madre
+> No contestar -> NE03 | 0 | no contestes | silencio
+
+## N045 | 15:38 | Comisaría de Didcot
+@tiempo 12
+No dices nada. El agente espera, y Hector te mira.
+
+Te vibra el teléfono: «SAL DE AHÍ. TIENES 20 MINUTOS PARA LLEGAR AL BANCO».
+
+> Salir -> N047 | 0 | sal de ahí
+> Quedarte sentado -> NE03 | +0.25 | quédate | silencio +se_quedo_comisaria
+
+## N046 | 15:24 | Calle junto al hotel
+Hector se queda mirándote un buen rato. Luego da un paso atrás.
+
+—¿Niños? —dice—. ¿Niños?
+
+—Nunca he tocado a nadie.
+
+—Yo voy a la policía —dice—. Tú haz lo que quieras. Pero no te acerques a mí.
+
+> Ir con él de todos modos -> N043 | +0.25 | ve con él
+> Volver al auto tú solo -> N047 | 0 | vuelve al auto
+> Suplicarle que no cuente lo tuyo -> N047C | -0.5 | suplícale
+
+## N047C | 15:26 | Calle junto al hotel
+@ir N047
+—No voy a contar lo tuyo —dice Hector, sin mirarte—. Voy a contar lo mío. Lo tuyo cuéntalo tú, si tienes los huevos.
+
+Se va. Te quedas en la banqueta con la caja de pastelería.
+
+## N047 | 15:48 | Parada de autobús, Didcot
+@tiempo 15
+@marca solo
+Sin Hector no hay auto. Tomas un autobús hasta la sucursal con la caja en las rodillas. El teléfono te va diciendo las paradas.
+
+«A LAS 16:00 ENTRAS. NADIE MANEJA. CORRES».
+
+> Ir al banco -> N021 | 0 | ve al banco | silencio
+> Bajarte antes y llamar a tu madre -> N048 | +0.25 | bájate. llama a tu madre
+
+## N048 | 15:50 | Parada de autobús, Didcot
+Marcas. Suena dos veces.
+
+—¿Kenny? ¿No estabas trabajando?
+
+> Contárselo todo -> NE13 | +0.5 | cuéntaselo todo | +secreto_revelado
+> «Solo quería oírte.» -> N021 | 0 | dile que solo querías oírla
+> Colgar -> N021 | 0 | cuelga | silencio
+
+<!-- ============================ RUTA A · ALIANZA ============================ -->
+
+## N049 | 15:05 | Comisaría de Didcot
+@marca sin_hector
+Entras a la comisaría con una caja de pastelería que trae una pistola adentro. El agente del mostrador levanta la vista.
+
+—¿En qué puedo ayudarle?
+
+> Contárselo todo, también lo que hay en el video -> N043B | +0.5 | cuéntaselo todo | +secreto_revelado +confeso_solo
+> Dejar la caja en el mostrador y decir solo que te chantajean -> N044 | 0 | di solo que te chantajean
+> Dar media vuelta -> N014 | 0 | da media vuelta | silencio
+
+## N050 | 15:15 | Habitación 412
+Hector se sienta en la cama. Ahora sí lo está pensando en serio.
+
+—Si nos negamos los dos a la vez… ¿cuántos crees que somos? El del pastel. Tú. Yo. El dueño de ese auto, seguro.
+
+> Ir al auto a buscar algo de su dueño -> N051 | 0 | busca al dueño del auto
+> Llamar al hombre del casco -> N052 | 0 | llama al del casco | si:contacto_casco
+> Tirar los dos teléfonos al río -> NF08 | +0.25 | tiren los teléfonos al río
+
+## NF08 | 15:25 | Puente sobre el Támesis
+@fallo N050
+@liberacion
+@costo Hector y Kenny tiraron sus teléfonos; la organización pasó sus tareas a otros dos, una maestra y un taxista de Reading.
+El último mensaje dice «tírenlos al río». Los lanzan a la vez, como dos niños. Caen al agua casi sin ruido. Hector se ríe como si le hubieran quitado diez años de encima.
+
+A las 15:40, en la barra de un bar, suena el teléfono del mesero. Contesta, escucha y pregunta en voz alta si alguien se llama Hector.
+
+> Reintentar -> N050 | 0 | — | reintento
+> Dejarlo así -> NX01 | 0 | — | +no_reintento +lib_hector
+
+## N051 | 15:28 | Estacionamiento del hotel, nivel -2
+En la guantera del auto plateado, una tarjeta: «Georgina Tarrington. Directora general. Hoteles Tarrington».
+
+Georgina contesta al segundo tono. Al principio lo niega todo; después se le quiebra la voz.
+
+—¿A ustedes también?
+
+Lo suyo son unos correos a sus empleados. Racistas, dice, como quien dice «antiguos».
+
+—Escúchenme —añade—. A las cuatro todo el país va a estar mirando al primer ministro. Es el mejor momento del año para enterrar una noticia. Si lo publicamos nosotros a las cuatro, nadie lo va a ver.
+
+> «Hagámoslo. Todos a la vez.» -> N053 | 0 | acepten el plan | +plan_cuatro +georgina_aliada
+> «No confío en ella.» -> N051B | 0 | no confíes
+> «Mejor vamos a la policía.» -> N041 | +0.25 | vayan a la policía
+
+## N051B | 15:32 | Teléfono
+—Hacen bien en no confiar —dice Georgina—. Yo tampoco confiaría en mí. —Pausa—. Pero yo tengo abogados y un equipo de prensa. Ustedes tienen un pastel. Decidan.
+
+> «Trato hecho.» -> N053 | 0 | acepten | +plan_cuatro +georgina_aliada
+> «Vamos a la policía, sin usted.» -> N041 | +0.25 | vayan a la policía
+> Colgarle -> N053 | 0 | cuélgale | silencio
+
+## N052 | 15:30 | Teléfono
+El hombre del casco contesta susurrando.
+
+—Yo ya hice lo mío —dice—. Déjenme en paz. —Una pausa—. Me dijeron que mañana me toca el bosque. ¿Saben qué significa eso?
+
+> Contarle lo que planean -> N053B | +0.25 | cuéntale el plan
+> Colgar -> N053 | 0 | cuelga | silencio
+
+## N053B | 15:40 | Teléfono
+El del casco se queda callado tanto rato que crees que colgó.
+
+—Está bien —dice al final—. A las cuatro. Pero si sale mal, que conste que yo no quería.
+
+—¿Qué tienen de ti?
+
+—Mi esposa no sabe que yo… —Se interrumpe—. No importa. A las cuatro.
+
+> «A las cuatro.» -> N053 | 0 | confirma | +casco_aliado
+> «No tienes por qué hacerlo.» -> N053 | +0.25 | dile que no tiene por qué
+
+## N053 | 15:45 | Habitación 412
+El plan cabe en una frase: a las cuatro, cada uno le cuenta lo suyo a la persona a la que más miedo le da contárselo. Si ya lo contaste tú, no hay nada con qué chantajearte.
+
+Hector te mira.
+
+—¿Y tú, muchacho? ¿Qué tienen de ti? Si vamos juntos, vamos juntos.
+
+> Decir la verdad -> N054 | +0.5 | di la verdad | +secreto_revelado
+> «Un video mío. Masturbándome.» -> N055 | 0 | miente
+> No contestar -> N055 | 0 | no contestes | silencio
+
+## N054 | 15:47 | Habitación 412
+Hector se levanta de la cama como si quemara.
+
+—¿Niños?
+
+[si:plan_cuatro] Georgina, en el altavoz, cuelga sin decir nada.
+
+—Yo no voy a arriesgar a mis hijos junto a eso —dice Hector—. Lo siento. No lo siento.
+
+Te vibra el teléfono: «QUEDAN DIEZ MINUTOS».
+
+> Ir al banco tú solo -> N047 | 0 | ve al banco solo
+> Llamar a tu madre y contárselo tú -> NE14 | +0.5 | llama a tu madre
+> Tirar el teléfono por la ventana -> NF09 | +0.25 | tira el teléfono
+
+## NF09 | 15:48 | Habitación 412
+@fallo N054
+@liberacion
+@costo Un mesero de un bar de Didcot. Recogió el teléfono de la banqueta; desde esa tarde, también él recibe mensajes.
+«tíralo por la ventana». Le haces caso.
+
+El teléfono rebota en el toldo del bar de abajo y cae en la banqueta. Hector ni lo mira.
+
+Desde la ventana ves cómo un mesero lo recoge, mira la pantalla y se lo guarda en el bolsillo.
+
+> Reintentar -> N054 | 0 | — | reintento
+> Dejarlo así -> NX01 | 0 | — | +no_reintento +lib_ventana
+
+## N055 | 16:00 | Habitación 412
+A las cuatro, en todas las teles del país, empieza lo del primer ministro.
+
+Hector llama a Penny y se lo cuenta todo, llorando.
+
+[si:georgina_aliada] Georgina publica un comunicado de dos líneas que nadie lee.
+[si:casco_aliado] El hombre del casco le manda a su esposa un mensaje que tarda veinte minutos en escribir.
+
+Mientras tanto, el país entero mira otra cosa en la tele.
+
+Te toca a ti. Llamas a tu madre.
+
+—¿Kenny? ¿Qué pasa, cariño?
+
+> Contarle la verdad -> N056 | +0.5 | cuéntale la verdad | +secreto_revelado
+> Contarle la mentira: un video tuyo, nada más -> N057 | -0.5 | cuéntale la mentira
+
+## N056 | 16:02 | Habitación 412
+@ir NE04
+Se lo cuentas. No hay forma bonita de decirlo y no la buscas.
+
+Del otro lado no se oye nada durante mucho tiempo. Luego, tu madre, muy bajo:
+
+—¿Por qué me lo cuentas tú?
+
+—Porque si no, te lo iban a contar ellos.
+
+## N057 | 16:03 | Habitación 412
+Tu madre suspira, aliviada.
+
+—Ay, cariño. Eso le pasa a todo el mundo. No pasa nada. Ven a casa.
+
+A las 16:05 te vibra el teléfono. Una cara sonriente, amarilla. A las 16:06, tu madre te vuelve a llamar.
+
+> Contestar -> NE05 | 0 | contesta
+> No contestar -> NE05 | 0 | no contestes | silencio
+
+<!-- ============================ RUTA R · ARRASTRAR ============================ -->
+
+## N060 | 16:27 | Camino hacia Wittenham Clumps
+«UN NOMBRE».
+
+Repasas tu lista de contactos: treinta y dos personas, y ninguna sabe nada de esto.
+
+> Leah, tu compañera del restaurante -> N061 | -0.5 | dales a leah | +arrastro_leah
+> Karen, la mujer de la gasolinera -> N061 | -0.5 | dales a karen | si:conocio_karen +arrastro_karen
+> «No conozco a nadie así.» -> N024C | +0.25 | diles que no conoces a nadie
+
+## N061 | 16:29 | Camino hacia Wittenham Clumps
+«¿QUÉ ESCONDE?».
+
+> Algo que sabes de verdad -> N061B | -0.5 | diles lo que sabes
+> «No lo sé. Búsquenlo ustedes.» -> N061B | 0 | que lo busquen ellos
+> «Inventen algo.» -> N061B | -1 | que se lo inventen | +invento
+
+## N061B | 16:30 | Camino hacia Wittenham Clumps
+«ANOTADO».
+
+Y un segundo después:
+
+«UNO MÁS. ALGUIEN DE TU CASA».
+
+> «No.» -> N024C | +0.25 | diles que no
+> No contestar -> N062 | 0 | … | silencio
+> Escribir un nombre -> N061C | -1 | escribe un nombre
+
+## N061C | 16:31 | Camino hacia Wittenham Clumps
+@ir N062
+Escribes «Mam». Lo borras. Lo vuelves a escribir.
+
+Esta vez no haces lo que dice el teléfono. No puedes.
+
+«ENTENDIDO. CON UNO BASTA».
+
+## N062 | 16:31 | Camino hacia Wittenham Clumps
+«GRACIAS. DEJA LA BOLSA EN EL TRONCO HUECO. VETE A CASA».
+
+Dejas la bolsa en el tronco. Nadie te sigue. El dron se aleja hacia otro lado, hacia otro claro, donde alguien espera para pelear contra alguien que no eres tú.
+
+> Ir a casa -> N063 | 0 | ve a casa | canon
+> Esperar a ver quién va al claro -> N062B | 0 | espera a ver quién va
+
+## N062B | 16:50 | Linde del bosque
+@ir N063
+Desde los árboles ves llegar a un chico con uniforme escolar. Diecisiete años, cuando mucho. Lleva una bolsa deportiva igual a la tuya.
+
+No le ves la cara. No quieres vérsela.
+
+## N063 | 21:40 | Habitación de Kenny
+En casa todo es normal. Tu madre hizo pasta. Lindsay hace la tarea en la mesa de la cocina y te roba la mitad del pan. Nadie sabe nada.
+
+A las 21:40 te escribe Leah.
+
+[si:arrastro_leah] «Kenny, me está escribiendo un número rarísimo. Dice que te conoce. ¿Qué es esto?».
+[si:leah_noto] Hoy al mediodía te preguntó si estabas bien. Fue la única persona que lo hizo.
+[si:arrastro_karen] «Kenny, ¿tú conoces a una tal Karen? Me escribió preguntando por ti. Dice que le está escribiendo un número que te conoce».
+
+> «No sé quién es.» -> NE06 | -0.5 | dile que no sabes quién es
+> Contarle la verdad -> NE06 | +0.25 | cuéntale la verdad | +conto_leah
+> No contestar -> NE06 | 0 | no contestes | silencio
+
+<!-- ============================ RUTA K · KAREN ============================ -->
+
+## N070 | 15:31 | Gasolinera de la A34
+@marca karen_sabe
+Te bajas y te acercas a Karen antes de que Hector pueda detenerte.
+
+—Nos están chantajeando —le dices—. Nos obligan a hacer cosas. Cuando nos vayamos, llame a la policía.
+
+Karen te mira a ti, luego a Hector, luego la caja de pastelería que traes en la mano.
+
+> Darle la caja -> N070B | +0.25 | dale la caja
+> Pedirle que los siga en su auto -> N072 | 0 | pídele que los siga
+> Volver al auto -> N018 | 0 | vuelve al auto
+
+## N070B | 15:32 | Gasolinera de la A34
+—¿Cómo sé que no es una broma? —dice Karen—. ¿Que no están grabando uno de esos videos?
+
+> Enseñarle los mensajes -> N071 | 0 | enséñale los mensajes
+> Abrir la caja enfrente de ella -> N071 | 0 | ábrele la caja | +karen_vio_pistola
+> «No lo sabe. Hágalo de todos modos.» -> N071 | +0.25 | pídele que confíe
+
+## N071 | 15:34 | Gasolinera de la A34
+[si:karen_vio_pistola] Karen vio la pistola dentro del pastel. Ya no pregunta nada.
+
+Karen toma la caja como si pesara diez kilos. Se mete a la tienda de la gasolinera y no sale.
+
+Hector arranca sin ti. Te quedas junto a la bomba número cuatro.
+
+Les vibra el teléfono al mismo tiempo, a ti y a Hector, que ya va por la carretera.
+
+«¿DÓNDE ESTÁ EL PASTEL?».
+
+> Contestar: «Se acabó.» -> NE11 | +0.25 | escribe: se acabó
+> No contestar -> NE11 | 0 | no contestes | silencio
+
+## N072 | 15:35 | Auto plateado, A34
+Karen los sigue en su auto a cincuenta metros. Hector no deja de mirar el retrovisor.
+
+—Me arruinaste, muchacho —dice—. Me arruinaste.
+
+> Decirle a Karen por teléfono que llame ya a la policía -> NE11 | +0.25 | que llame ya a la policía | +karen_llamo
+> Decirle a Hector que la despiste -> N020 | -0.5 | que la despiste
+
+<!-- ============================ RUTA C · CASA ============================ -->
+
+## N090 | 14:00 | Habitación de Kenny
+@marca tarde
+La casa está vacía. Tu madre está en el trabajo; Lindsay, en la escuela. Abres la laptop.
+
+El teléfono vibra antes de que termine de encender: «¿ADÓNDE VAS, KENNY?».
+
+> Borrarlo todo -> N091 | 0 | bórralo todo | +borro_portatil
+> Romper la laptop a golpes -> N091 | 0 | rómpela
+> Cerrarla y salir corriendo hacia el mapa -> N011 | 0 | ciérrala. corre
+
+## N091 | 14:08 | Habitación de Kenny
+«NO IMPORTA. YA LO TENEMOS. 30 MINUTOS».
+
+La puerta de la casa se abre. Es Lindsay, con la mochila y la cara roja.
+
+—Me mandaron a casa, tengo fiebre. ¿Qué haces con la laptop?
+
+> Mentirle -> N092 | 0 | miéntele
+> Abrazarla -> N092 | +0.25 | abrázala
+> Mandarla a su cuarto -> N092 | 0 | mándala a su cuarto | silencio
+
+## N092 | 14:10 | Pasillo de casa
+Lindsay no se va. Se queda en el pasillo, mirándote.
+
+—Kenny. ¿Te metiste en algún problema?
+
+> «Sí.» -> N093 | +0.25 | dile que sí
+> «No.» -> N093 | 0 | dile que no
+> «Si alguna vez ves algo mío en internet, no lo abras. Prométemelo.» -> N093 | 0 | pídele que no lo abra | +aviso_lindsay
+
+## N093 | 14:12 | Puerta de casa
+@ir N011
+Sales en la bici a toda velocidad. Vas a llegar tarde; lo sabes desde la primera cuadra.
+
+[si:aviso_lindsay] Lindsay te lo prometió sin entender qué prometía.
+
+<!-- ============================ FINALES ============================ -->
+
+## N065 | 13:44 | Restaurante
+Escribes «Leah». Presionas enviar antes de pensarlo.
+
+A las 13:46, a Leah le vibra el teléfono en el bolsillo del delantal. Lo mira y se le cae una charola. Te mira a ti sin saber que fuiste tú. Se quita el delantal y sale corriendo por la puerta de atrás.
+
+«GRACIAS. QUÉDATE AHÍ. TODO NORMAL».
+
+> Seguir recogiendo platos -> N066 | -0.5 | sigue recogiendo platos | canon silencio
+> Correr detrás de ella -> N066 | +0.25 | corre detrás de ella | +siguio_leah
+> Escribirle a Leah -> N066 | 0 | escríbele a leah | +escribio_leah
+
+## N066 | 16:00 | Restaurante
+[si:siguio_leah] La alcanzas en el estacionamiento. Te mira con el teléfono en la mano y los ojos de quien no entiende nada. —Tengo cuarenta y cinco minutos —dice—. No me preguntes. —Y se sube a un autobús.
+[si:escribio_leah] Le escribes «¿estás bien?». Lo lee. No contesta.
+
+A las cuatro, el restaurante entero se queda mirando la tele: lo del primer ministro. Tú miras la puerta de atrás. Leah no vuelve.
+
+> Llamarla -> NE15 | 0 | llámala
+> Ir a la policía y contarlo todo -> NE15 | +0.5 | ve a la policía | +confeso_tarde +secreto_revelado
+> No hacer nada -> NE15 | -0.5 | no hagas nada | silencio
+
+## NE14 | 15:55 | Habitación 412
+@fin La habitación 412
+@titular 16:30 — Un joven confiesa por teléfono a su madre desde un hotel de Didcot
+Hector se fue. Georgina colgó. Te quedas solo en una habitación de hotel que no es tuya, sentado en una cama que alguien reservó para otra cosa.
+
+Llamas a tu madre y se lo cuentas. No hay forma bonita de decirlo y no la buscas.
+
+Del otro lado no se oye nada durante mucho tiempo. Luego, muy bajo:
+
+—¿Por qué me lo cuentas tú?
+
+—Porque si no, te lo iban a contar ellos.
+
+A las 16:05 te vibra el teléfono. Una cara sonriente. Ya no queda nada que contar.
+
+## NE15 | 18:40 | Restaurante
+@fin En tu lugar
+@titular 18:40 — Detenida en Wittenham Clumps una joven de veinticuatro años por el asalto de Didcot
+[si:confeso_tarde] Te entregas a las 16:30. Cuando el agente te pregunta por qué lo cuentas ahora, le dices la verdad: porque mandaste a otra persona a hacerlo por ti.
+[si:!confeso_tarde] Terminas tu turno y te pagan las horas. Nadie te pregunta por Leah.
+
+A las 18:40, en la tele, una noticia de última hora: una joven detenida en un bosque de Oxfordshire con una bolsa de dinero de un asalto. La foto está borrosa. No hace falta que sea nítida.
+
+[si:!secreto_revelado] Esa noche, a oscuras, piensas por fin en lo que había en la pantalla mientras te grababan. Fotos de niños. Te libraste de que lo supieran. Leah no se libró de nada.
+
+A las 03:12 te vibra el teléfono. No es el número de siempre, y el mensaje no viene en mayúsculas.
+
+«Alguien que te conoce pensó que te gustaría. BLACK MUSEUM. Hoy, 22:45. Entrada para una persona: Kenny».
+
+## NX01 | 19:00 | Didcot
+@fin Nadie al otro lado
+@titular 16:05 — Se difunde el video de un joven de Didcot
+No reintentas.
+
+[si:lib_apagar] Te quedas en tu cuarto con el teléfono apagado. Tu madre grita en la cocina, luego llora, luego deja de hacer ruido.
+[si:lib_rio] La caja de pastelería está en el fondo del Támesis. Nadie va a asaltar un banco con esa pistola.
+[si:lib_banco] Hector entró solo al banco. No sabes qué pasó después, y no lo vas a buscar.
+[si:lib_dinero] Llevas la bolsa del banco en el regazo, en un autobús que va a ninguna parte. Un chico de uniforme camina hacia un bosque en tu lugar.
+[si:lib_bosque] Hector subía por el sendero hacia el claro. No volteaste a mirar.
+[si:lib_comisaria] Sales del baño del McDonald's a las siete. Hector ya habló con la policía. Tú no.
+[si:lib_hector] Los dos teléfonos están en el fondo del río. Hector se ríe en una banca del parque hasta que deja de reírse.
+[si:lib_ventana] Tu teléfono vive ahora en el bolsillo de un mesero.
+[si:lib_perro] El hombre del perro te acompaña a la comisaría sin soltar la correa.
+
+Lo publican de todos modos, a las 16:05. Siempre lo publican.
+
+[si:!secreto_revelado] Ahora lo saben todos tus contactos, y también tú, con todas las palabras: lo que había en la pantalla mientras te grababan eran fotos de niños.
+
+A las siete, el último mensaje del día llega a un teléfono que ya no le importa a nadie.
+
+## NE01 | 18:40 | Carretera junto al bosque
+@fin Shut Up and Dance
+@titular 18:40 — Detenido en Wittenham Clumps el autor del asalto de Didcot; hallan un cadáver en el bosque
+[si:corrio_final] Corres veinte metros, te tropiezas y ya no te levantas.
+[si:tiro_telefono_final] Avientas el teléfono a la zanja. Sigue vibrando entre el pasto.
+
+Te esposan en el acotamiento con la bolsa del dinero todavía colgada del hombro.
+
+El hombre del claro no se volvió a levantar.
+
+[si:volvio_claro] Volviste al claro antes de irte. No respiraba. Te quedaste a su lado cinco minutos, sin saber para qué.
+[si:llamo_ambulancia] La ambulancia que llamaste llega al claro a las 18:20. Nadie te dice si llegó a tiempo.
+
+Hector llega a casa y encuentra a Penny sentada en la cocina, con el teléfono en la mano, sin llorar. Georgina Tarrington lee su nombre en una noticia sobre unos correos racistas. A cada uno le llegó la misma cara sonriente.
+
+[si:hector_le_conto] Hector se lo había contado a Penny desde el auto. La cara sonriente no le cuenta nada nuevo.
+[si:hector_vinculo] Esa noche, Hector ve tu video de pie en la cocina. Piensa en el muchacho que, en el auto, le habló de su familia.
+[si:natasha_vio] La mujer del pasillo del hotel te reconoce en las noticias. Llama a la policía para decir que parecías asustado. Nadie lo anota.
+[si:madre_salio] La mujer de la carriola declara que le dijiste que se fuera. Tu abogado lo usa a tu favor. No sirve de nada.
+
+[si:confeso_madre] Le dijiste a tu madre que era verdad. Es lo último que le dices en un año.
+[si:mintio_madre] Le dijiste a tu madre que no era verdad. Ella ya había visto el video.
+[si:culpo_lindsay] Le dijiste a tu madre que fue culpa de Lindsay. Lindsay lo oyó desde la cocina. Tiene catorce años y lo va a recordar siempre.
+
+Hiciste todo lo que te pidieron. Lo publicaron de todos modos.
+
+## NE02 | 15:50 | Comisaría de Didcot
+@fin Antes que ellos
+@titular 15:50 — Un joven se entrega en Didcot y confiesa poseer imágenes de abuso infantil
+[si:confeso_solo] Se lo cuentas al agente del mostrador con la caja de pastelería entre los dos: lo que había en la pantalla mientras te grababan. Fotos de niños.
+[si:llamo_madre] El agente marca el número de tu madre y te pasa el teléfono. Se lo dices tú, con tu voz, antes que nadie. Ella no cuelga. No dice nada, pero no cuelga.
+[si:pidio_ayuda] —Necesito que alguien me detenga —le dices al agente. Lo anota palabra por palabra. Luego deja la pluma, sale de detrás del mostrador y se sienta a tu lado, a medio metro, sin tocarte.
+[si:confeso_borrado] Les dices que borraste la laptop esta mañana. El agente lo anota como «posible destrucción de pruebas». Tienes diecinueve años y ya sabes lo que significa.
+
+A las 16:00, todas las teles de la comisaría muestran lo del primer ministro. Nadie te mira a ti.
+
+Hoy nadie asalta un banco ni pelea en ningún bosque.
+
+[si:!sin_hector] Hector sale de la comisaría a las cinco y se sienta en la banqueta a llamar a su esposa.
+
+A las 16:05 te vibra el teléfono dentro de la bolsa de pruebas. Una cara sonriente. Llega tarde: ya no queda nada que contar que no hayas contado tú.
+
+## NE03 | 16:40 | Comisaría de Didcot
+@fin La versión de Kenny
+@titular 16:40 — Detenido en Didcot un joven tras difundirse un video suyo
+[si:contesto_madre] Contestas. Tu madre no grita: llora de una forma que nunca le habías oído. A Lindsay le llegó el video. A sus amigas también.
+[si:!contesto_madre] No contestas. El teléfono suena once veces. Luego para.
+
+[si:!secreto_revelado] El agente del mostrador ve el video en su propio teléfono. Lo detiene a los tres segundos y te mira. Ahora todo el mundo en la sala sabe lo que había en la pantalla mientras te grababan: fotos de niños.
+
+[si:se_quedo_comisaria] Te quedaste sentado en la comisaría en vez de ir al banco. Nadie asaltó nada en tu nombre.
+
+Te detienen esa misma tarde. No por el chantaje. Por lo que había en el video.
+
+## NE04 | 16:30 | Habitación 412
+@fin Todos a la vez
+@titular 16:40 — Una madre entrega a su hijo a la policía en Didcot
+A las cuatro, mientras el país entero mira lo del primer ministro, le cuentas tu secreto a la persona que más miedo te daba. No eres el único.
+
+Penny corre a Hector de la casa.
+[si:georgina_aliada] Georgina Tarrington renuncia el lunes.
+[si:casco_aliado] El hombre del casco no vuelve a contestar el teléfono.
+
+[si:casco_aliado] Al día siguiente, el bosque de Wittenham Clumps está vacío. Nadie fue a pelear.
+
+Tu madre misma llama a la policía, a las 16:40. Te deja esperar en la cocina hasta que llegan. No te mira, pero te pone un vaso de agua enfrente.
+
+A las 16:05 les vibraron los teléfonos a todos. Una cara sonriente. Esta vez no venía con nada adjunto.
+
+## NE05 | 16:06 | Habitación 412
+@fin La mentira
+@titular 19:00 — Detenido un joven de diecinueve años tras difundirse un video suyo
+El video te llegó a ti también, igual que a tus treinta y dos contactos, a Lindsay y a todas sus amigas.
+
+Hector lo ve en su teléfono, de pie junto a la ventana. Te mira como se mira algo pisado.
+
+—Nos vendiste a todos —dice—. Te creímos y nos vendiste.
+
+La alianza duró exactamente lo que tardó en llegar el video. Penny perdona a Hector un año después. A ti no te perdona nadie.
+
+Te detienen a las siete, y no por el chantaje: por lo que había en el video.
+
+## NE06 | 03:12 | Habitación de Kenny
+@fin Invitación
+@titular Ninguna noticia sobre Kenny
+[si:conto_leah] Le cuentas a Leah la verdad: que diste su nombre para salvarte. Ella tarda una hora en contestar. Solo escribe: «Ojalá te hubieran publicado».
+[si:!conto_leah] No le cuentas nada a Leah. Esa noche ella tampoco duerme.
+
+[si:invento] Lo que dijeron de ella era mentira. Te lo inventaste tú. No importó.
+
+[si:!secreto_revelado] Acostado en la cama, a oscuras, piensas por fin en lo que había en la pantalla mientras te grababan. Fotos de niños. Te libraste de que se supiera. De haberlo hecho no te libras.
+
+A las 03:12 te vibra el teléfono. No es el número de siempre, y el mensaje no viene en mayúsculas.
+
+«Alguien que te conoce pensó que te gustaría. BLACK MUSEUM. Hoy, 22:45. Entrada para una persona: Kenny».
+
+## NE07 | 17:20 | Claro del bosque
+@fin El otro gana
+@titular 18:30 — Hallan el cuerpo de un joven de diecinueve años en Wittenham Clumps
+No te defiendes. El hombre llora mientras lo hace. Dice tu nombre, aunque tú nunca se lo dijiste; se lo dijeron ellos.
+
+El dron baja a dos metros para verlo bien.
+
+[si:!secreto_revelado] Antes del final, piensas en lo que había en la pantalla mientras te grababan. Fotos de niños. Es lo último que piensas.
+
+El hombre se lleva el dinero. A las 18:00 le llega una cara sonriente con un video adjunto. Lo publicaron de todos modos.
+
+El tuyo también.
+
+## NE08 | 17:30 | Claro del bosque
+@fin Dos que no
+@titular 18:10 — Detenidos dos hombres sentados en un claro de Wittenham Clumps
+[si:fingieron] Ruedan por el suelo sin pegarse de verdad. El dron baja hasta casi tocarlos. A los dos minutos, los teléfonos vibran a la vez: «NO NOS GUSTA QUE NOS MIENTAN». El hombre se sienta contra un árbol y se ríe hasta llorar.
+[si:!fingieron] El hombre lee el mensaje. Lo vuelve a leer. Luego guarda el teléfono y se sienta en el suelo, a tres metros de ti, con la espalda contra un árbol.
+[si:!fingieron] Por primera vez en todo el día, el hombre no hace lo que dice su teléfono.
+
+El dron se queda encima un buen rato. Luego se va.
+
+A las 18:00 les vibran los teléfonos a la vez. Una cara sonriente. Lo publican todo, lo tuyo y lo suyo.
+
+Cuando llega la policía, los encuentra sentados en el mismo lugar. Nadie se movió y nadie murió.
+
+## NE09 | 17:20 | Claro del bosque
+@fin El dron
+@titular 20:00 — Detenido el autor del asalto de Didcot; entregó un dron destrozado
+[si:piso_dron] Pisas la cámara hasta que el plástico cruje. El hombre te ayuda.
+[si:!piso_dron] Miras a la cámara del dron, a tres centímetros. Del otro lado, alguien te está mirando a ti. No sabes quién. Lo sabrás.
+
+Los mensajes llegan a las 17:21. Una cara sonriente para cada uno. Lo publican todo.
+
+Pero nadie pelea en el claro. El hombre y tú se van del bosque por caminos distintos, sin despedirse.
+
+[si:!secreto_revelado] Mientras bajas la colina, sabes que esta noche todos tus contactos sabrán lo que mirabas. Fotos de niños. Lo dices en voz alta, solo, para acostumbrarte.
+
+Te detienen a las ocho. Por el banco, y por lo otro.
+
+## NE10 | 17:25 | Claro del bosque
+@fin Ganar
+@titular 18:45 — Detenido el autor del asalto de Didcot; un herido grave en el bosque
+Paras. El hombre respira, sangrando, con los ojos abiertos. Está vivo.
+
+El dron se queda encima un rato y se va. El teléfono te felicita con una cara sonriente.
+
+A las 18:00 lo publican de todos modos, lo tuyo y lo suyo. Ganar no servía para nada. Nunca sirvió.
+
+[si:!secreto_revelado] Todos tus contactos saben ya lo que había en la pantalla mientras te grababan. Fotos de niños.
+
+Te detienen en el acotamiento con la bolsa del dinero. El hombre del claro declara contra ti dos meses después. Dice que paraste. Nadie sabe qué hacer con ese dato.
+
+## NE11 | 16:00 | A34, camino de Didcot
+@fin Karen
+@titular 16:00 — Frustrado un asalto en Didcot gracias a una llamada
+[si:karen_llamo] Karen llama a la policía a las 15:50. Los detienen a la entrada del estacionamiento del banco, con el pastel en tus rodillas.
+[si:!karen_llamo] Karen le entrega la caja al empleado de la gasolinera y le pide que llame a la policía. Llegan en ocho minutos.
+
+Nadie asalta nada. A las 16:00, todos los agentes miran de reojo la tele del primer ministro mientras te toman la declaración.
+
+A las 16:05, los teléfonos vibran. Una cara sonriente. Lo publican todo: lo de Hector, lo de Georgina, lo tuyo. Karen lo ve en su propio teléfono, sentada en una banca de la gasolinera.
+
+[si:!secreto_revelado] Karen descubre lo que mirabas al mismo tiempo que tu madre. Fotos de niños. Después dirá que te ayudó sin saber a quién ayudaba.
+
+## NE13 | 16:20 | Parada de autobús, Didcot
+@fin En una parada de autobús
+@titular 16:20 — Una madre entrega a su hijo a la policía en Didcot
+Se lo cuentas a tu madre en una parada de autobús, con una caja de pastelería en las rodillas y una pistola adentro.
+
+Ella no cuelga. Respira. Te pregunta dónde estás.
+
+A las 16:00, la pantalla de la parada pasa a mostrar lo del primer ministro. La gente de la parada se acerca a mirar. Nadie te mira a ti.
+
+A las 16:05 te vibra el teléfono. Una cara sonriente. Llega tarde: ya no queda nada que contar que no hayas contado tú.
+
+Tu madre llega en el auto a las 16:20. Llama ella misma a la policía desde ahí, contigo al lado. Deja la caja en el asiento de atrás sin abrirla.
+
+Hoy nadie asalta ningún banco, y en el bosque no pelea nadie.
+
+## NE12 | 16:03 | Sucursal bancaria, Didcot
+@fin La pistola en el mostrador
+@titular 16:40 — Un joven deja una pistola en el mostrador de un banco de Didcot y espera a la policía
+Dejas la pistola en el mostrador. La cajera la mira. Tú también.
+
+Sales con las manos vacías y los pantalones mojados.
+
+[si:!solo] Hector te ve salir sin la bolsa y arranca sin ti.
+
+Te sientas en la orilla de la banqueta. Nadie te detiene: adentro, todos miran la tele.
+
+A las 16:05 te vibra el teléfono. Una cara sonriente. A las 16:06, te llama tu madre.
+
+[si:!secreto_revelado] Esta tarde, todos tus contactos van a saber lo que había en la pantalla mientras te grababan. Fotos de niños.
+
+Cuando por fin llega la policía, a las 16:40, sigues sentado en la banqueta. Te pones de pie antes de que te lo pidan.
