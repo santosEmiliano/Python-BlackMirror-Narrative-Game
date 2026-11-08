@@ -51,12 +51,18 @@ def leer_opcion(linea, origen):
         "reintento": False,
         "condicion": [],
         "marcas": [],
+        "peso": None,
+        "consecuencia": None,
     }
     if len(campos) > 1 and campos[1]:
         opcion["karma"] = float(campos[1])
     if len(campos) > 2 and campos[2] not in ("", "—"):
         opcion["orden"] = campos[2]
     for campo in campos[3:]:
+        if campo[:3] in ("=g ", "=m ", "=p "):
+            opcion["peso"] = {"g": "grande", "m": "mediana", "p": "pequeña"}[campo[1]]
+            opcion["consecuencia"] = campo[3:].strip()
+            continue
         for etiqueta in campo.split():
             if etiqueta == "canon":
                 opcion["canon"] = True
@@ -264,6 +270,10 @@ def validar(capitulos):
             errores.append(f"{identificador}: fallo con opciones pero sin una opción «reintento» hacia {nodo['fallo']}")
         if nodo["opciones"] and all(o["condicion"] for o in nodo["opciones"]):
             avisos.append(f"{identificador}: todas sus opciones son condicionales")
+        if nodo["capitulo"] != "museo":
+            for opcion in nodo["opciones"]:
+                if not opcion["consecuencia"]:
+                    avisos.append(f"{identificador}: opción sin consecuencia para el informe: {opcion['texto']}")
 
     alcanzados, cola = {NODO_INICIO_JUEGO}, deque([NODO_INICIO_JUEGO])
     while cola:
@@ -299,6 +309,7 @@ def estadisticas(capitulos):
             "finales": sum(1 for n in nodos if n["fin"]),
             "fallos": sum(1 for n in nodos if n["fallo"]),
             "nodos": len(capitulo["nodos"]),
+            "consecuencias": sum(1 for n in nodos for o in n["opciones"] if o["consecuencia"]),
         })
     return filas
 
@@ -331,11 +342,11 @@ def main():
     errores, avisos = validar(capitulos)
     filas = estadisticas(capitulos)
 
-    print(f"{'Capítulo':<22}{'Decisiones':>11}{'Opciones':>10}{'Finales':>9}{'Fallos':>8}{'Nodos':>7}")
+    print(f"{'Capítulo':<22}{'Decisiones':>11}{'Opciones':>10}{'Finales':>9}{'Fallos':>8}{'Nodos':>7}{'Informe':>9}")
     for fila in filas:
-        print(f"{fila['capitulo']:<22}{fila['decisiones']:>11}{fila['opciones']:>10}{fila['finales']:>9}{fila['fallos']:>8}{fila['nodos']:>7}")
+        print(f"{fila['capitulo']:<22}{fila['decisiones']:>11}{fila['opciones']:>10}{fila['finales']:>9}{fila['fallos']:>8}{fila['nodos']:>7}{fila['consecuencias']:>9}")
     print(f"{'TOTAL':<22}{sum(f['decisiones'] for f in filas):>11}{sum(f['opciones'] for f in filas):>10}"
-          f"{sum(f['finales'] for f in filas):>9}{sum(f['fallos'] for f in filas):>8}{sum(f['nodos'] for f in filas):>7}")
+          f"{sum(f['finales'] for f in filas):>9}{sum(f['fallos'] for f in filas):>8}{sum(f['nodos'] for f in filas):>7}{sum(f['consecuencias'] for f in filas):>9}")
 
     for capitulo in capitulos:
         if capitulo.get("final_original"):

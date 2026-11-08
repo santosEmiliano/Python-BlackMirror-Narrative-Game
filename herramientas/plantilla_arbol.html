@@ -279,6 +279,7 @@ function mostrarDetalle(id) {
       partes.push(`<div class="opcion${o.canon ? " canon" : ""}" data-ir="${o.destino}">
         <div class="linea1"><span>${escapar(o.texto)}</span><span class="destino">→ ${escapar(o.destino)}</span></div>
         ${o.orden ? `<div class="orden">Mensaje enviado: «${escapar(o.orden)}»</div>` : ""}
+        ${o.consecuencia ? `<div class="orden">Informe (${escapar(o.peso)}): ${escapar(o.consecuencia)}</div>` : ""}
         ${meta.length ? `<div class="meta">${meta.join("")}</div>` : ""}
       </div>`);
     });
