@@ -4,6 +4,9 @@ from abc import ABC, abstractmethod
 
 
 class Interfaz(ABC):
+    def escena(self, nodo, partida):
+        """Avisa qué nodo se va a mostrar. Opcional: sirve para cambiar el fondo o lanzar una cinemática."""
+
     @abstractmethod
     def encabezado(self, texto):
         """Muestra la hora, el lugar y la fecha de la escena."""

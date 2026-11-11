@@ -52,6 +52,7 @@ class Motor:
         self._actualizar_marcas_del_motor()
         self.progreso.nodos.add(nodo["id"])
 
+        self.interfaz.escena(nodo, partida)
         self._mostrar_nodo(nodo)
         if nodo["entrada"]:
             self._pedir_entrada(nodo["entrada"])
