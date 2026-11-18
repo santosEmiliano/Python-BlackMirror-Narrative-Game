@@ -1,0 +1,32 @@
+{
+  "modelo": "gemini-3.1-flash-image (Figma generate_image), 2048x1152 pedido, 1376x768 entregado",
+  "plantilla": "Hand-painted digital concept art illustration for a dark narrative video game, in the style of stylized cinematic game key art: realistic proportions, visible painterly brushwork, hard-edged shapes, grimy weathered textures, dirt, dust, stains. Dark, raw, tense mood. Muted desaturated palette of {paleta} with one {acento} accent light. Volumetric haze, subtle film grain. Scene: {escena} No readable text, no letters, no watermark. Wide 16:9 composition with darker empty space in the lower third.",
+  "hechos": [
+    "museo_calle", "museo_taquilla", "museo_vestibulo", "museo_conmutacion",
+    "r_dormitorio", "r_cobr", "r_despacho", "r_estudio_tv",
+    "l_trigo_exterior", "l_trigo_interior",
+    "museo_vestibulo_vacio", "museo_cuarta_puerta", "museo_interruptor", "museo_curador",
+    "museo_cocina_noche", "r_pasillo", "r_departamento", "r_puerta_downing",
+    "r_set_noticias", "r_puente",
+    "r_almacen", "r_calle", "r_estudio_bloom", "r_comisaria",
+    "l_salon", "l_estacionamiento", "l_oficinas", "l_auto_interior",
+    "l_acotamiento", "l_camino_rural",
+    "l_trigo_cordon", "l_trigo_tarde", "l_cafeteria", "l_casa", "l_bodega",
+    "n_habitacion", "n_cocina", "n_restaurante", "n_carretera", "n_explanada",
+    "n_puente_rio", "n_hotel_412", "n_estacionamiento", "n_auto_plateado", "n_gasolinera",
+    "n_parada", "n_banco", "n_sendero", "n_claro", "n_arroyo", "n_carretera_noche",
+    "n_comisaria"
+  ],
+  "pendientes": {},
+  "por_revisar": {
+      "l_oficinas": "Volante a la izquierda; en l_auto_interior y l_camino_rural está a la derecha (Inglaterra).",
+      "l_trigo_cordon": "El coche lejano salió hatchback en vez de sedán y la furgoneta lleva un logo de marca.",
+      "l_trigo_tarde": "Patrullas de estilo estadounidense (luces rojas y azules).",
+      "l_casa": "La foto de la mesita está de pie; el guion la pide boca abajo.",
+      "l_cafeteria": "El televisor muestra texto y un logo rojo que recuerda al de un canal real.",
+      "n_explanada": "Rehecho: el chico se ve mayor que antes pero sigue aparentando unos dieciséis.",
+      "n_auto_plateado": "Volante a la izquierda.",
+      "n_gasolinera": "Rehecho: el auto ya coincide con n_estacionamiento y el volante va a la derecha; el chico quedó en el asiento trasero en vez del copiloto.",
+      "n_comisaria": "La palabra POLICE se lee en el uniforme del agente."
+  }
+}
