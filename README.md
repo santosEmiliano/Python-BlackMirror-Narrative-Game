@@ -1,19 +1,23 @@
 # Black Museum
 
-Juego narrativo de decisiones para la terminal, basado en tres episodios de *Black Mirror*. Proyecto final de Programación en Python.
+Juego narrativo de decisiones, basado en tres episodios de *Black Mirror*. Proyecto final de Programación en Python.
 
 ## Jugar
 
-Probado con Python 3.13 en Windows. No hay nada que instalar.
+Probado con Python 3.12 en macOS y Python 3.13 en Windows.
 
 ```
+pip install -r requirements.txt
 python jugar.py
 ```
 
+Se abre una ventana con menú, fondos ilustrados y cinemáticas. Sin pygame instalado, el juego corre igual en la terminal y no hace falta instalar nada.
+
+- `python jugar.py --terminal` juega en la terminal aunque haya pygame.
 - `python jugar.py --sin-tiempo` quita las cuentas regresivas.
 - `python jugar.py --borrar-progreso` olvida los finales descubiertos.
 
-**Aviso de contenido:** incluye violencia gráfica, suicidio, abuso sexual infantil mencionado sin descripciones y una exigencia sexual humillante que no se describe.
+En la ventana: clic, Espacio o Enter para avanzar; clic o las teclas 1 a 9 para elegir; Esc para la pausa; F11 para pantalla completa.
 
 ## Estructura
 
@@ -24,6 +28,8 @@ python jugar.py
 | `herramientas/arbol.py` | Valida la historia y genera el JSON y el visor |
 | `arbol_de_decisiones.html` | Visor del árbol completo |
 | `juego/` | El motor y la interfaz de terminal |
+| `juego/grafica/` | La ventana: escenas, menú y cinemáticas |
+| `assets/fondos/` | Las ilustraciones y `prompts.json`, con el prompt de cada una |
 | `tests/` | Pruebas del motor |
 | `docs/propuesta_historia.md` | La propuesta completa |
 
