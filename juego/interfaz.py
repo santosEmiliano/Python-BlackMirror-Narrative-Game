@@ -1,11 +1,19 @@
 """Lo que el motor necesita de una interfaz. Una ventana gráfica solo tendría que implementar esta clase."""
 
+import time
 from abc import ABC, abstractmethod
 
 
 class Interfaz(ABC):
     def escena(self, nodo, partida):
         """Avisa qué nodo se va a mostrar. Opcional: sirve para cambiar el fondo o lanzar una cinemática."""
+
+    def reloj(self):
+        """Segundos con los que el motor mide cuánto tarda el jugador en decidir. Opcional.
+
+        Una ventana con pausa o cinemáticas lo sobrescribe para que ese tiempo no cuente.
+        """
+        return time.monotonic()
 
     @abstractmethod
     def encabezado(self, texto):

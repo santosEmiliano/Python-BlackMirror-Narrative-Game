@@ -2,7 +2,6 @@
 
 import datetime
 import re
-import time
 import unicodedata
 
 from juego.historia import ErrorHistoria, cumple
@@ -118,8 +117,9 @@ class Motor:
 
     def _encabezado(self, nodo):
         capitulo = self.historia.capitulo_de(nodo)
-        dias = 1 if capitulo["meta"].get("dia") == "mañana" else 0
-        fecha = self.hoy + datetime.timedelta(days=dias)
+        # La primera exhibición termina pasada la medianoche: desde ahí, el museo también es mañana.
+        manana = capitulo["meta"].get("dia") == "mañana" or bool(self.partida.fines)
+        fecha = self.hoy + datetime.timedelta(days=1 if manana else 0)
         partes = [nodo["hora"], nodo["lugar"], f"{fecha.day} de {MESES[fecha.month - 1]}"]
         return " · ".join(parte for parte in partes if parte)
 
@@ -164,9 +164,9 @@ class Motor:
 
     def _decidir(self, nodo, disponibles):
         limite = self._limite_de_tiempo(nodo, disponibles)
-        inicio = time.monotonic()
+        inicio = self.interfaz.reloj()
         indice = self.interfaz.elegir([opcion["texto"] for opcion in disponibles], limite)
-        segundos = time.monotonic() - inicio
+        segundos = self.interfaz.reloj() - inicio
         por_tiempo = indice is None
         if por_tiempo:
             opcion = next(opcion for opcion in disponibles if opcion["silencio"])

@@ -254,10 +254,24 @@ class Bloques(ConProgreso):
         self.assertEqual(lineas, sorted(lineas))
         self.assertEqual(len(lineas), 2)
 
+    def test_cada_noticia_lleva_solo_la_hora_de_su_titular(self):
+        motor, _ = self.motor(lambda m, o: 0)
+        motor._cerrar_capitulo(HISTORIA.nodo("RE01"))
+        self.assertEqual(bloque_noticias(motor.partida), ["  " + HISTORIA.nodo("RE01")["titular"]])
+
     def test_camara_rapidas_y_lenta(self):
         motor, _ = self.motor(lambda m, o: 0, desde="R001")
         motor._procesar(HISTORIA.nodo("R001"))
         self.assertEqual(bloque_camara(motor.partida)[0], "TUS DECISIONES MÁS RÁPIDAS:")
+
+
+class Encabezado(ConProgreso):
+    def test_el_museo_pasa_al_dia_siguiente_al_salir_de_la_primera_exhibicion(self):
+        motor, _ = self.motor(lambda m, o: 0)
+        self.assertEqual(motor._encabezado(HISTORIA.nodo("M001")), "22:47 · Puerta del museo · 8 de noviembre")
+        self.assertEqual(motor._encabezado(HISTORIA.nodo("R001")), "04:12 · Dormitorio, Downing Street · 9 de noviembre")
+        motor._cerrar_capitulo(HISTORIA.nodo("RE01"))
+        self.assertEqual(motor._encabezado(HISTORIA.nodo("M021")), "00:10 · Vestíbulo · 9 de noviembre")
 
 
 class PartidasCompletas(ConProgreso):

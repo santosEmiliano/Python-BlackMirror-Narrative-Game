@@ -88,6 +88,7 @@ class InterfazGrafica(Interfaz):
         self._partida = None
         self._nodo = None
         self._cinematicas_vistas = set()
+        self._en_cinematicas = 0.0  # Segundos de cinemáticas, que no cuentan como tiempo de decidir.
 
     # dibujo
 
@@ -266,10 +267,16 @@ class InterfazGrafica(Interfaz):
         clave = (id(catalogo), self._nodo)
         if planos and clave not in self._cinematicas_vistas:
             self._cinematicas_vistas.add(clave)
+            antes = self.v.tiempo
             cinematicas.reproducir(self.v, planos)
+            self._en_cinematicas += self.v.tiempo - antes
             self._cambio_de_fondo = self.v.tiempo - FUNDIDO_FONDO / 2
 
     # lo que pide el motor
+
+    def reloj(self):
+        """Tiempo de juego sin pausas ni cinemáticas, para medir cuánto tarda el jugador en decidir."""
+        return self.v.tiempo - self._en_cinematicas
 
     def escena(self, nodo, partida):
         self._reconocer()

@@ -61,10 +61,16 @@ def bloque_camara(partida):
     return lineas
 
 
+def _orden_de_noticia(fin):
+    """Los titulares empiezan con la hora de la noticia («16:00 — …»). Los que no la tienen van al final."""
+    hora, separador, _ = fin.titular.partition(" — ")
+    return (not separador, hora)
+
+
 def bloque_noticias(partida):
-    """Los titulares de los finales de capítulo, ordenados por hora."""
-    con_titular = [fin for fin in partida.fines if fin.titular]
-    return [f"  {_hora(fin.hora)}  {fin.titular}" for fin in sorted(con_titular, key=lambda fin: _hora(fin.hora))]
+    """Los titulares de los finales de capítulo, ordenados por la hora de cada noticia."""
+    con_titular = sorted((fin for fin in partida.fines if fin.titular), key=_orden_de_noticia)
+    return [f"  {fin.titular}" for fin in con_titular]
 
 
 BLOQUES = {
