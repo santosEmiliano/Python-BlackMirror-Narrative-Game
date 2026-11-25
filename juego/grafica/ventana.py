@@ -38,6 +38,9 @@ class Entrada:
 
 class Ventana:
     def __init__(self, opciones):
+        # Va antes de pygame.init(): si no, el audio se abre a 44100 Hz en estéreo y los sonidos,
+        # sintetizados a 22050 Hz en mono, suenan cuatro veces más rápido y dos octavas más agudos.
+        pygame.mixer.pre_init(recursos.FRECUENCIA, -16, 1, 512)
         pygame.init()
         pygame.display.set_caption("Black Museum")
         self.opciones = opciones

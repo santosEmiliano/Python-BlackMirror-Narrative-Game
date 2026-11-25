@@ -164,15 +164,23 @@ def vineta():
 FRECUENCIA = 22050
 
 
-def _onda(frecuencia, segundos, volumen, cuadrada=False, pulsos=0):
+def _onda(frecuencia, segundos, volumen, cuadrada=False, pulsos=0, armonicos=1, sostenida=False):
+    """Una onda sintetizada. Por defecto se apaga poco a poco.
+
+    `armonicos` suma los múltiplos de la frecuencia, cada uno más bajo, para que un grave se oiga en
+    bocinas de laptop. `sostenida` mantiene el volumen parejo y solo suaviza el principio y el final.
+    """
     muestras = array.array("h")
     total = int(FRECUENCIA * segundos)
+    pesos = [1 / n for n in range(1, armonicos + 1)]
     for i in range(total):
         t = i / FRECUENCIA
-        valor = math.sin(2 * math.pi * frecuencia * t)
+        valor = sum(peso * math.sin(2 * math.pi * frecuencia * n * t) for n, peso in enumerate(pesos, 1)) / sum(pesos)
         if cuadrada:
             valor = 0.6 if valor > 0 else -0.6
         envolvente = 1 - i / total
+        if sostenida:
+            envolvente = min(1.0, i / 200, (total - i) / 200)  # 200 muestras: unos 9 ms, para que no truene.
         if pulsos:
             envolvente = 1.0 if int(t * pulsos * 2 / segundos) % 2 == 0 else 0.0
         muestras.append(int(32767 * volumen * valor * envolvente))
@@ -189,7 +197,8 @@ class Sonidos:
             pygame.mixer.init(FRECUENCIA, -16, 1, 512)
             self._efectos = {
                 "zumbido": _onda(155, 0.9, 0.35, cuadrada=True, pulsos=2),
-                "golpe": _onda(58, 0.8, 0.8),
+                "golpe": _onda(58, 0.8, 0.9, armonicos=4),
+                "tono": _onda(1000, 1.4, 0.16, sostenida=True),
                 "tic": _onda(1100, 0.04, 0.25),
                 "clic": _onda(520, 0.05, 0.18),
             }
