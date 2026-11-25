@@ -91,7 +91,7 @@ No la has cargado nunca.
 
 > Cargarla -> L002 | -0.5 | Cárgala. | =g Cargaste la pistola. Horas después, eso decidió quién podía morir. | canon
 > Dejarla descargada -> L002 | +0.25 | Déjala descargada. | =g Dejaste la pistola descargada. Solo tú lo sabías. | +pistola_vacia
-> Cerrar la guantera sin tocar nada -> L002 | 0 | … | =m Cerraste la guantera sin tocar nada. La pistola siguió descargada y ni siquiera lo decidiste. | silencio +pistola_vacia +pistola_vacia
+> Cerrar la guantera sin tocar nada -> L002 | 0 | … | =m Cerraste la guantera sin tocar nada. La pistola siguió descargada y ni siquiera lo decidiste. | silencio +pistola_vacia
 
 ## L003 | 11:21 | Auto, frente a las oficinas de Smithereen
 Sale una mujer con traje y gafete rojo. Se sube al auto negro de delante sin mirar a nadie.
@@ -179,7 +179,7 @@ Te sales de la ruta. Jaden levanta la vista del teléfono.
 > Decirle la verdad sin sacarla -> L009 | +0.25 | Dile la verdad. Sin pistola. | =g Le dijiste la verdad sin sacar la pistola. Por eso pudo ofrecerte ayuda.
 > Seguir manejando sin contestar -> L008 | 0 | … | =m Seguiste manejando sin contestarle. Jaden descubrió el seguro infantil. | silencio
 
-## L007 | 11:42 | Acotamiento de una carretera secundaria
+## L007 | 11:44 | Acotamiento de una carretera secundaria
 La pistola pesa más de lo que recordabas. Jaden levanta las manos. Le atas las muñecas con cinta gris y le pones una bolsa de tela en la cabeza, como habías ensayado con un cojín.
 
 —¿Cuál es tu cargo en Smithereen? —le preguntas.
@@ -241,7 +241,7 @@ Las luces se encienden.
 
 ## L011 | 12:09 | Camino rural, Hertfordshire
 @tiempo 8
-Vas a ciento diez por un camino de una sola dirección. Al salir de una curva, dos adolescentes en bicicleta ocupan el carril.
+Vas a ciento diez por un camino de un solo carril. Al salir de una curva, dos adolescentes en bicicleta ocupan el carril.
 
 > Volantazo hacia el campo -> L014 | 0 | Esquívalos. | =m Esquivaste a las dos adolescentes. Por eso quedaste varado en el trigo. | canon
 > No frenar -> L012 | -1 | No frenes. | =g No frenaste. Una de las dos se quedó en el suelo con la pierna rota.
@@ -253,17 +253,17 @@ Por primera vez en un mes, no haces lo que dice el teléfono. Das el volantazo t
 
 El retrovisor te enseña una bicicleta en la cuneta y una chica en el suelo que no se levanta.
 
-> Parar a ayudarla -> L012B | +0.5 | Para. Ayúdala. | =g Te bajaste a ayudarla. Su amigo te grabó de rodillas.
+> Parar a ayudarla -> L012B | +0.5 | Para. Ayúdala. | =g Te bajaste a ayudarla. Su amiga te grabó de rodillas.
 > Seguir hacia el campo -> L014 | -0.5 | Sigue. | =g Seguiste hacia el campo y la dejaste en la cuneta. | silencio
 > Llamar a una ambulancia sin parar -> L014 | 0 | Llama a una ambulancia. No pares. | =m Llamaste a una ambulancia sin detenerte. Te pareció suficiente.
 
 ## L012B | 12:11 | Cuneta del camino rural
-Te arrodillas junto a la chica. Respira. Tiene la pierna rota y te mira con más miedo que dolor. Su amigo te graba con el teléfono.
+Te arrodillas junto a la chica. Respira. Tiene la pierna rota y te mira con más miedo que dolor. Su amiga te graba con el teléfono.
 
 Detrás de ti, el auto con la puerta abierta. Dentro, Jaden con una bolsa en la cabeza. A lo lejos, las sirenas.
 
 > Quedarte con ella hasta que llegue la ambulancia -> LE15 | +0.25 | Quédate con ella. | =g Te quedaste hasta que llegó la ambulancia. Ahí se acabó tu plan.
-> Volver al auto -> L014 | 0 | Vuelve al auto. | =m Volviste al auto y la dejaste con su amigo. Las sirenas ya venían.
+> Volver al auto -> L014 | 0 | Vuelve al auto. | =m Volviste al auto y la dejaste con su amiga. Las sirenas ya venían.
 
 ## L013 | 12:07 | Acotamiento de la A40
 Abres la puerta de atrás y sacas a Jaden con la bolsa todavía en la cabeza. Lo pones enfrente de ti. La pistola, contra su espalda.
@@ -428,7 +428,7 @@ Tu propio teléfono suena. Es Hayley.
 > «Nadie me dice nada.» -> L021B | 0 | Niégalo. | =m «Nadie me dice nada», le dijiste a Hayley. Ella acababa de hablarte de su hija.
 > Quedarte callado -> L021B | 0 | … | =p Te quedaste callado. Hayley entendió lo que quiso. | silencio
 
-## L021B | 14:30 | Auto, en mitad del campo
+## L021B | 13:56 | Auto, en mitad del campo
 @ir L021C si:hayley_viene
 @ir L022
 [si:promesa_hayley_llamada] Hayley se queda callada un momento. —No te pedí eso —dice—. Nunca te pedí eso. —Y cuelga.
@@ -446,7 +446,7 @@ Jaden levanta la cabeza.
 
 ## L021D | 14:38 | Auto, en mitad del campo
 @tiempo 15
-Grace tarda once minutos en permitirlo. Hayley camina por el trigo despacio, con las manos a la vista, y se agacha junto a tu ventanilla.
+Grace tarda ocho minutos en permitirlo. Hayley camina por el trigo despacio, con las manos a la vista, y se agacha junto a tu ventanilla.
 
 —Dame la pistola, Chris —dice—. Yo se la llevo. Nadie tiene que disparar a nadie.
 
@@ -540,7 +540,7 @@ Le das a Jaden su teléfono. Marca con los dedos torpes.
 
 —Mamá. Mamá, estoy bien. No, no mires la tele. Mamá…
 
-Le oyes mentirle a su madre para que no sufra. Lo hace mejor que tú.
+Lo oyes mentirle a su madre para que no sufra. Lo hace mejor que tú.
 
 > Dejarlo terminar -> L026B | +0.25 | Déjalo terminar. | =m Dejaste que terminara de hablar con su mamá. Ella quiso hablar contigo. | +jaden_vinculo
 > Quitarle el teléfono -> L024 | -0.5 | Quítale el teléfono. | =m Le quitaste el teléfono mientras hablaba con su mamá.
@@ -585,7 +585,7 @@ En la camioneta de la policía, la cuenta regresiva llega a cero. Durante un seg
 > Pedirle que saque de la cárcel a Daniel Pike, el otro conductor -> L032 | +0.5 | Pídele que saque a Pike de la cárcel. | =g Pediste que sacaran a Daniel Pike de la cárcel. Por fin dijiste quién debía estar ahí.
 > Despedirte -> L033 | 0 | Despídete. | =m Te despediste sin pedirle nada a Billy. Tuviste al dueño de la red en la línea y no pediste nada.
 
-## L029 | 16:01 | Auto, en mitad del campo
+## L029 | 15:58 | Auto, en mitad del campo
 Billy escucha todo lo que tienes que decir de su aplicación. No te interrumpe ni una vez.
 
 —¿Pero por qué yo, Chris? —pregunta al final—. ¿Qué te hizo a ti?
@@ -595,7 +595,7 @@ No puedes contestar sin contarlo.
 > Contarlo -> L028 | +0.25 | Cuéntalo. | =g Se lo contaste a Billy. Lo de Tamsin dejó de ser solo tuyo.
 > Colgar -> L033 | 0 | Cuelga. | =m Le colgaste sin contestar. Seguiste sin contarlo. | silencio
 
-## L029B | 16:01 | Auto, en mitad del campo
+## L029B | 15:58 | Auto, en mitad del campo
 —Si lo digo en público, mañana no seré director —dice Billy—. Y la aplicación seguirá exactamente igual sin mí. Lo sabes, ¿verdad?
 
 > Insistir -> L033 | 0 | Insiste. | =p Insististe en que lo dijera en público. Billy colgó sin prometerte nada. | +billy_publico
@@ -758,7 +758,7 @@ Desaparecen en el trigo. Siguen vibrando un rato, cada vez más lejos, como gril
 Nadie te dice qué hacer. Jaden se ríe. Tú también. Ninguno de los dos sabe de qué.
 
 > Reintentar -> L052 | 0 | — | =g Reintentaste. Los teléfonos volvieron a vibrar y a Billy le siguen escribiendo. | reintento
-> Dejarlo así -> LX01 | 0 | — | =g Lo dejaste así. Nadie disparó a las cuatro, y esa noche a Billy Bauer le vibró un teléfono. | +no_reintento +lib_trigo
+> Dejarlo así -> LX02 | 0 | — | =g Lo dejaste así. Nadie disparó a las cuatro, y esa noche a Billy Bauer le vibró un teléfono. | +no_reintento +lib_trigo
 
 ## L054 | 12:40 | Auto, en mitad del campo
 —¡A los dos nos escribe el mismo número! —gritas por la ventanilla—. ¡Rastréenlo!
@@ -814,7 +814,7 @@ Jaden te mira: «Adelante».
 
 ## L056B | 16:09 | Auto, en mitad del campo
 @tiempo 12
-El teléfono de Jaden vibra sobre su rodilla. «ahora. quítale la pistola. perdón».
+El teléfono de Jaden vuelve a vibrar sobre su rodilla. El mismo mensaje.
 
 —¿Y ahora qué? —susurra—. Si no lo hago, publican lo mío. Si lo hago, nos disparan.
 
@@ -848,7 +848,7 @@ Los dos teléfonos dejan de vibrar al mismo tiempo. Jaden se queda mirando el su
 Por primera vez en un mes, el silencio es completo.
 
 > Reintentar -> L056 | 0 | — | =g Reintentaste. La línea volvió y a Billy le siguen escribiendo. | reintento
-> Dejarlo así -> LX01 | 0 | — | =g Lo dejaste así. Nadie disparó a las cuatro, y esa noche a Billy Bauer le vibró un teléfono. | +no_reintento +lib_billy
+> Dejarlo así -> LX02 | 0 | — | =g Lo dejaste así. Nadie disparó a las cuatro, y esa noche a Billy Bauer le vibró un teléfono. | +no_reintento +lib_billy
 
 <!-- ============================ RUTA A · ALIADO ============================ -->
 
@@ -890,7 +890,7 @@ En la tele de la cafetería, el primer ministro. Una cuenta regresiva.
 > «No.» -> L042 | 0 | Di que no. | =p Dijiste que no harías lo del cerdo. Jaden no preguntó más.
 > «Ya hice algo peor.» -> L042 | +0.25 | Dile que ya hiciste algo peor. | =m «Ya hice algo peor», le dijiste. Tampoco te preguntó qué. | +jaden_vinculo
 
-## L042 | 12:10 | Cafetería de una gasolinera, Hillingdon
+## L042 | 12:15 | Cafetería de una gasolinera, Hillingdon
 —De mentira —dice Jaden—. Lloro un poco, llamo a mi jefe, tú pones cara de loco. Billy llama. Te escucha. Nos vamos a casa.
 
 Lo dice como quien describe una práctica de clase.
@@ -900,7 +900,7 @@ Lo dice como quien describe una práctica de clase.
 > Dejarla cargada, por si acaso -> L044 | -0.5 | Déjala cargada. | =g La dejaste cargada por si acaso. Ya no era del todo de mentira. | si:!pistola_vacia
 > Negarte -> L043 | 0 | Niégate. | =m Te negaste a fingir y llamaste a la prensa.
 
-## L043 | 12:20 | Cafetería de una gasolinera, Hillingdon
+## L043 | 12:15 | Cafetería de una gasolinera, Hillingdon
 Llamas a tres periódicos. En el tercero te atiende una periodista con prisa.
 
 —Hoy no —dice—. Hoy no hay lugar para nada que no sea el cerdo. Llámeme mañana.
@@ -961,10 +961,10 @@ Abres Smithereen en el teléfono de Jaden. «Iniciar directo». Le pones un tít
 > Enfocar a Jaden -> L062 | -0.5 | Enfoca a Jaden. | =g Enfocaste a Jaden. Los espectadores se multiplicaron por diez.
 > Leer los comentarios en voz alta -> L063 | 0 | Lee los comentarios. | =m Leíste los comentarios en voz alta. Los insultos y los corazones sonaron igual.
 
-## L061 | 12:35 | Auto, en mitad del campo
+## L061 | 12:30 | Auto, en mitad del campo
 Hablas de Tamsin. De cómo se reía. De la carretera. No dices quién miraba el teléfono.
 
-Los comentarios se ablandan. #EscuchenAChris es tendencia a las 12:50. Un millón de espectadores.
+Los comentarios se ablandan. #EscuchenAChris es tendencia a las 12:35. Un millón de espectadores.
 
 Penelope Wu llama al teléfono de Jaden mientras transmites.
 
@@ -1072,7 +1072,7 @@ A las 16:12 quedan cuarenta personas en el directo. A las 16:15, una. Su nombre 
 
 No ha escrito nada en todo el día.
 
-> Hablarle a ella -> LE07 | +0.25 | Háblale a ella. | =g Le hablaste a la madre de Tamsin durante once minutos. Nunca le habías dicho nada de eso. | +madre_tamsin
+> Hablarle a ella -> LE07 | +0.25 | Háblale a ella. | =g Le hablaste a la madre de Tamsin durante cinco minutos. Nunca le habías dicho nada de eso. | +madre_tamsin
 > Apagar el directo -> LE07 | 0 | Apágalo. | =m Apagaste el directo con la madre de Tamsin mirando. | +apago_directo
 > Esperar a que escriba algo -> LE07 | 0 | … | =m Esperaste a que escribiera algo. No escribió nada. | silencio
 
@@ -1098,7 +1098,7 @@ Grace da la orden. Los francotiradores disparan al auto.
 No sabes cuál de los dos grita.
 
 [si:pistola_vacia] La pistola estaba vacía. Nadie lo supo hasta que la policía la abrió.
-[si:mano_fuera] Una hora antes habías sacado la mano abierta por la ventanilla. Grace lo dirá en la investigación.
+[si:mano_fuera] Media hora antes habías sacado la mano abierta por la ventanilla. Grace lo dirá en la investigación.
 [si:herio_jaden] Jaden llevaba más de una hora con tu bala en la pierna. Por eso no pudo apartarse.
 [si:promesa_madre_jaden] Le prometiste a la madre de Jaden que se lo devolverías.
 
@@ -1149,9 +1149,9 @@ Por primera vez en todo el día, Jaden no hace lo que le dice su teléfono.
 
 Salen los dos con las manos en alto. Nadie dispara.
 
-[si:jaden_sabe_tamsin] En la camioneta, Jaden te dice que siente lo de Tamsin. Es el primero que lo dice sin que suene a fórmula.
+[si:jaden_sabe_tamsin] Antes de que los separen, Jaden te dice que siente lo de Tamsin. Es el primero que lo dice sin que suene a fórmula.
 
-En la camioneta de la policía, Jaden te pregunta si alguien le estaba mirando. Le dices que todo el mundo. Te dice que no se refería a eso.
+En la camioneta de la policía, Jaden te pregunta si alguien lo estaba mirando. Le dices que todo el mundo. Te dice que no se refería a eso.
 
 ## LE05 | 16:14 | Auto, en mitad del campo
 @fin Dispara
@@ -1218,16 +1218,24 @@ No reintentas.
 [si:lib_casa] Hoy nadie sale herido por tu culpa. Lo de Tamsin sigue siendo solo tuyo, y mañana volverás a recoger pasajeros frente a esas oficinas.
 [si:lib_paddington] Jaden llega a su oficina a las doce y cuarto. No sabe que hoy era su último día de algo.
 [si:lib_semaforo] Jaden corre veinte calles sin mirar atrás y no le cuenta a nadie lo del auto. Esta noche no dormirá.
-[si:lib_trigo] Los dos teléfonos se quedan en el trigo. A las cuatro, Jaden y tú salen del auto con las manos en alto y nadie dispara.
-[si:lib_billy] Billy cortó la línea. A las cuatro, Jaden y tú salen del auto con las manos en alto y nadie dispara.
 
 [si:lib_casa] A Hayley empiezan a escribirle a las 12:10.
 [si:lib_paddington] A Hayley empiezan a escribirle a las 12:10.
 [si:lib_semaforo] A Jaden empiezan a escribirle esa misma tarde. Ahora le piden a él lo que ya no pueden pedirte a ti.
-[si:lib_trigo] Esa noche, en Utah, a Billy Bauer le vibra un teléfono que no tiene registrado.
-[si:lib_billy] Esa noche, en Utah, a Billy Bauer le vibra un teléfono que no tiene registrado.
 
 A las cuatro en punto, el último mensaje del día sale hacia un teléfono que ya nadie va a leer.
+
+## LX02 | 16:05 | Campo de trigo
+@fin Silencio en el trigo
+@titular 16:05 — Termina sin heridos el secuestro de Hertfordshire
+No reintentas.
+
+[si:lib_trigo] Los dos teléfonos se quedan en el trigo, vibrando cada vez más lejos.
+[si:lib_billy] Billy cortó la línea. Los dos teléfonos se quedan mudos, uno junto al otro.
+
+Poco después de las cuatro, Jaden y tú salen del auto con las manos en alto y nadie dispara. En el cordón, medio mundo tiene un ojo en la pantalla de la camioneta, donde empieza lo del primer ministro.
+
+Esa noche, en Utah, a Billy Bauer le vibra un teléfono que no tiene registrado.
 
 ## LE06 | 13:40 | Auto, en mitad del campo
 @fin La encuesta
@@ -1250,7 +1258,7 @@ El video del asiento vacío tiene, al día siguiente, más reproducciones que el
 [si:apago_directo] Apagas el directo. En el campo, de repente, solo se oye el viento.
 [si:!apago_directo] Sigues hablando para cuatrocientas mil personas que no te escuchan. Luego para doscientas mil. Luego para una.
 [si:hayley_directo] Hayley siguió conectada hasta el final.
-[si:madre_tamsin] Le hablas a la madre de Tamsin durante once minutos. No escribe nada. Cuando sales del auto, sigue conectada.
+[si:madre_tamsin] Le hablas a la madre de Tamsin durante cinco minutos. No escribe nada. Cuando sales del auto, sigue conectada.
 
 A las 16:20 sales del auto con las manos en alto. Nadie dispara. Casi nadie mira.
 
@@ -1284,9 +1292,9 @@ Daniel Pike sale de la cárcel once días después. Jaden no vuelve a Smithereen
 
 Nadie muere hoy en este campo. Por todo el mundo, la gente comenta las fotos de Jaden. Luego sigue con lo suyo.
 
-## LE10 | 16:10 | Auto, en mitad del campo
+## LE10 | 16:14 | Auto, en mitad del campo
 @fin Boca abajo
-@titular 16:10 — Secuestrador y rehén salen juntos del auto con las manos en alto
+@titular 16:14 — Secuestrador y rehén salen juntos del auto con las manos en alto
 Jaden lee el mensaje. Te lo enseña. Luego pone el teléfono boca abajo sobre el tablero, despacio, como quien deja una carta sobre la mesa.
 
 Por primera vez en todo el día, Jaden no hace lo que le dice su teléfono.
@@ -1308,9 +1316,9 @@ Nadie secuestra a nadie. Billy Bauer termina su retiro cuatro días después sin
 
 En el auto, la caja de pastelería sigue en la guantera. Tu teléfono vibra.
 
-## LE12 | 16:05 | Campo de trigo
+## LE12 | 16:12 | Campo de trigo
 @fin Era de mentira
-@titular 16:05 — El rehén de Hertfordshire asegura que el secuestro era falso; nadie le cree
+@titular 16:12 — El rehén de Hertfordshire asegura que el secuestro era falso; nadie le cree
 Salen del auto con las manos en alto. Jaden grita que era de mentira, que fue idea suya. Nadie le cree. Un becario no se inventa un secuestro.
 
 [si:pistola_vacia] La pistola estaba vacía. En el informe pone «cargada»: alguien encontró las balas en la guantera.
@@ -1338,7 +1346,7 @@ Cuando llega la policía, estás de rodillas en la cuneta, sujetando la pierna d
 
 Te esposan sin que sueltes el cinturón hasta que llega la ambulancia.
 
-El video del amigo de la chica da la vuelta al mundo: «el secuestrador que paró a ayudar». En los comentarios no se ponen de acuerdo sobre si eres un monstruo o un héroe.
+El video de la amiga de la chica da la vuelta al mundo: «el secuestrador que paró a ayudar». En los comentarios no se ponen de acuerdo sobre si eres un monstruo o un héroe.
 
 Billy Bauer no sabrá nunca que existes.
 
@@ -1378,19 +1386,19 @@ La abres. Jaden oye el cerrojo y lo entiende a través de la bolsa. Las piernas 
 > Dejarlo en el asiento de atrás, con la bolsa puesta -> L010 | 0 | Déjalo atrás. | =g Tuviste compasión y lo dejaste en el asiento de atrás. Por eso la patrulla lo vio. | canon
 > Meterlo a la fuerza -> L007C | -1 | Mételo a la cajuela. | =g Metiste a Jaden en la cajuela sabiendo que no podía respirar ahí.
 
-## L007C | 12:15 | A40, dirección oeste
+## L007C | 11:58 | A40, dirección oeste
 @tiempo 12
 Cierras. Los golpes empiezan antes de que arranques. Patadas, luego gritos, luego una tos que no para.
 
 En un semáforo, una patrulla se pone a tu altura. La agente del copiloto ve el asiento de atrás vacío y voltea para otro lado. Tenías razón: nadie ve nada.
 
-A los veinticinco minutos, los golpes se detienen.
+A los diez minutos, los golpes se detienen.
 
 > Parar y abrir la cajuela -> L007D | +0.5 | Para. Abre la cajuela. | =m Paraste a abrir la cajuela. Jaden respiró, y una patrulla te vio hacerlo.
 > Subirle a la radio y seguir -> LE20 | -0.5 | Súbele a la radio. Sigue. | =g Le subiste a la radio cuando dejaron de oírse los golpes.
 > No hacer nada -> LE20 | 0 | … | =g No hiciste nada. Los golpes ya se habían detenido. | silencio
 
-## L007D | 12:18 | Acotamiento de la A40
+## L007D | 12:00 | Acotamiento de la A40
 @ir L010
 Jaden tiene la cara morada y los ojos abiertos debajo de la bolsa. Tarda un minuto entero en jalar aire de verdad. Lo sientas atrás. Le tiemblan hasta los dientes.
 
@@ -1403,7 +1411,7 @@ Le pones el cañón en el muslo y disparas.
 
 En un auto cerrado, el ruido es peor que el agujero. Jaden deja de ser una persona durante unos segundos: es solo un grito y mucha sangre en el tapete. Le amarras la pierna con su propia sudadera. Afuera, Grace grita por el megáfono que nadie dispare.
 
-Ya nadie te pregunta si vas en serio. Smithereen deja de darte largas: Billy llama a la primera.
+Ya nadie te pregunta si vas en serio. Smithereen deja de darte largas: Billy va a llamar en cuanto baje de la montaña.
 
 ## LE20 | 14:20 | Bodega, Slough
 @fin La cajuela

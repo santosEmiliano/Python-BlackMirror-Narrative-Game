@@ -107,7 +107,7 @@ Una partida completa son entre 60 y 105 decisiones: la línea original de los tr
 
 ## 7. Capítulo 2 · La llamada (*Smithereens*)
 
-**Sujeto:** Chris Gillhaney, conductor de una aplicación de viajes. **Palabra final:** Y. **100 decisiones, 21 finales, 5 fallos.**
+**Sujeto:** Chris Gillhaney, conductor de una aplicación de viajes. **Palabra final:** Y. **100 decisiones, 22 finales, 5 fallos.**
 
 **Arranque:** Chris en su grupo de duelo, frente a Hayley; luego el chat de un mes con el número, la caja de pastelería en la guantera y la decisión de cargar o no la pistola. Ese «¿la cargas?» define varios finales horas después. La capa nueva sobre el episodio es que **por el choque donde murió Tamsin cumple condena otro hombre, Daniel Pike**, y que el registro de Smithereen podría sacarlo.
 
@@ -118,7 +118,7 @@ Una partida completa son entre 60 y 105 decisiones: la línea original de los tr
 | **J · Jaden** | Chris le quita la bolsa al rehén y habla con él | Jaden recibe órdenes **del mismo número**: «sube al auto gris. no preguntes. perdón». Los dos son peones de dos voces distintas. El mejor final es que ambos pongan el teléfono boca abajo |
 | **A · Aliado** | Sin pistola: Jaden ayuda, y propone fingir el secuestro | Un secuestro falso con francotiradores reales. Billy sabía que era falso por los datos y llamó igual |
 
-**Finales:** Smithereens (original) · Sin llamada · Manos vacías · La pistola en el trigo · Dispara · Clic · La encuesta · Cambio de canal · El fundador · Los dos teléfonos · Boca abajo · Hoy no · Era de mentira · De mentira · El volantazo · El trato · Hayley · Pantalla compartida · Delante · La cajuela · Nadie llamó a nadie (liberación).
+**Finales:** Smithereens (original) · Sin llamada · Manos vacías · La pistola en el trigo · Dispara · Clic · La encuesta · Cambio de canal · El fundador · Los dos teléfonos · Boca abajo · Hoy no · Era de mentira · De mentira · El volantazo · El trato · Hayley · Pantalla compartida · Delante · La cajuela · Nadie llamó a nadie (liberación) · Silencio en el trigo (liberación).
 
 ## 8. Capítulo 3 · Número desconocido (*Shut Up and Dance*)
 
@@ -219,9 +219,9 @@ Una decisión es un momento en que el jugador elige entre dos o más opciones. L
 |---|---|---|---|---|
 | Museo y sala final | 34 | 98 | 3 | 0 |
 | El rescate | 98 | 271 | 15 | 9 |
-| La llamada | 100 | 266 | 21 | 5 |
+| La llamada | 100 | 266 | 22 | 5 |
 | Número desconocido | 108 | 297 | 19 | 11 |
-| **Total** | **340** | **932** | **58** | **25** |
+| **Total** | **340** | **932** | **59** | **25** |
 
 El PDF pide 300 (90 por capítulo y 30 entre museo y sala final). Las tres líneas originales están completas y el validador comprueba que cada una llega a su final canónico.
 

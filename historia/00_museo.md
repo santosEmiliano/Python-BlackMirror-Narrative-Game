@@ -197,7 +197,7 @@ Inés sale por la misma puerta que tú, un minuto después. Se sienta en la banc
 
 —No sé si elegí yo —dice—. ¿No te parece que reaccionan demasiado rápido? Como si estuvieran esperando el mensaje.
 
-Te mira la mano. Tienes la audioguía agarrada igual que ella, con las dos manos.
+Te mira las manos. Tienes la audioguía agarrada igual que ella, con las dos.
 
 > «Yo también lo noté. El teléfono vibra cada vez que elijo.» -> M010 | 0 | — | +confio_ines
 > «Es un juego. Están programados así.» -> M010 | 0 | —
@@ -210,7 +210,7 @@ Inés está en la banca. Le tiemblan las manos. Trae el abrigo abierto aunque ha
 
 > «Sí.» -> M025 | 0 | —
 > «No.» -> M025 | 0 | —
-> «Vámonos de aquí. Las dos personas. Ahora.» -> M022B | +0.25 | —
+> «Vámonos de aquí. Tú y yo. Ahora.» -> M022B | +0.25 | —
 
 ## M022B | 01:41 | Vestíbulo
 Inés niega despacio.
@@ -467,7 +467,7 @@ En la pantalla, Kenny duerme con la cara hacia la pared. La lucecita verde de la
 @ir F040
 Las estrellas de tu audioguía se encienden una por una.
 
-—¿Sabes qué medían? —dice el curador—. No si eras bueno. Medían cuánto confiaban en ti.
+—¿Sabes qué medían? —dice el curador—. No si eras buena persona. Medían cuánto confiaban en ti.
 
 ## F020 | 04:02 | Sala de conmutación
 @tiempo 20
@@ -557,12 +557,12 @@ A las 04:12, en un buró de Downing Street, un teléfono no vibra.
 
 A las 05:10, un hombre con la mano vendada deja a una mujer descalza en el puente del Milenio y se va caminando. No hay nadie mirando. Esta vez nadie tiene que mirar.
 
-A las 09:00, Chris Gillhaney está en una comisaría contando lo de Tamsin, palabra por palabra.
-[si:msg_chris_vacia] Entregó la pistola vacía.
-
 A las 08:00, la policía toca a la puerta de Kenny. Su madre abre. Kenny ya está despierto, sentado en la cama, vestido.
 [si:msg_kenny_ayuda] Les dice que lleva desde las cuatro intentando pedir ayuda y no sabía a quién.
 [si:no_kenny] A Kenny no le escribiste. Fue el único que se enteró por la policía.
+
+A las 09:00, Chris Gillhaney está en una comisaría contando lo de Tamsin, palabra por palabra.
+[si:msg_chris_vacia] Entregó la pistola vacía.
 
 Las fotos de Jaden llevan seis horas en todas partes. Él también estaba en la sala.
 
@@ -576,7 +576,7 @@ Un año después, un museo de verdad abre una exposición sobre el caso. La últ
 
 En la fila, a alguien le vibra el teléfono.
 
-## FX2 | 04:06 | La calle
+## FX2 | 04:12 | Tu cocina
 @final salida
 @fin Salida
 @mostrar noticias
@@ -623,7 +623,7 @@ Pasas el día entero en la sala de conmutación viendo cómo hacen exactamente l
 
 [si:msg_callow_baila] A las 04:11 el primer ministro recibe tu última palabra: «BAILA». Lo ves leerla. Lo ves no entender.
 [si:msg_chris_hazlo] A las 11:20, Chris se estaciona frente a las oficinas de Smithereen. Tu último mensaje está abierto en su pantalla.
-[si:msg_kenny_baila] Kenny lee tu última frase a las 04:11. En el dron de las cinco de la tarde, la tiene escrita en la mano.
+[si:msg_kenny_baila] Kenny lee tu última frase a las 04:11. En el video del dron, a las cinco de la tarde, la lleva escrita en la mano.
 
 [si:victima_ines] A las seis de la tarde, una audioguía vuelve a escribirle a Inés.
 [si:victima_vera] A las seis de la tarde, el teléfono de Vera vibra debajo del mostrador. Esta vez lo mira.

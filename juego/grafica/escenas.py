@@ -12,7 +12,7 @@ FONDO_POR_LUGAR = {
     "Vestíbulo": "museo_vestibulo",
     "Cuarta puerta": "museo_cuarta_puerta",
     "Sala de conmutación": "museo_conmutacion",
-    "La calle": "museo_cocina_noche",
+    "Tu cocina": "museo_cocina_noche",
     "Vestíbulo del Black Museum": "museo_curador",
     # El rescate
     "Vestíbulo, frente a la primera puerta": "museo_vestibulo",
@@ -109,7 +109,6 @@ FONDO_POR_NODO = {
     "L016": "l_trigo_cordon", "L016B": "l_trigo_cordon", "L025B": "l_trigo_cordon",
     "L024": "l_trigo_exterior",
     "LE03": "l_trigo_tarde", "LE04": "l_trigo_tarde", "LE10": "l_trigo_tarde",
-    "L007B": "l_bodega", "L007C": "l_bodega",
 }
 
 # Qué mostrar mientras una ilustración no exista todavía.
@@ -139,7 +138,7 @@ def fondo_de(nodo):
 #   foco      ((x, y) inicial, (x, y) final) del centro del encuadre, de 0 a 1
 #   textos    [(segundo, estilo, texto)] Los estilos pueden ser hora, titulo, sub, sms, grito
 #   efectos   temblor, rojo, destello, ruido
-#   sonido    zumbido, golpe
+#   sonido    zumbido, golpe, tono
 
 
 def _plano(fondo, seg, zoom=(1.0, 1.0), foco=((0.5, 0.5), (0.5, 0.5)), textos=(), efectos=(), sonido=None):
@@ -224,11 +223,11 @@ CINEMATICAS_DE_DECISION = {
     ],
     "S043": [
         _plano("r_estudio_tv", 4.5, zoom=(1.0, 1.9), foco=((0.5, 0.5), (0.28, 0.4)), efectos=("rojo",),
-               sonido="golpe", textos=[(0.4, "hora", "16:00"), (1.6, "sub", "Se prende una luz roja.")]),
+               sonido="tono", textos=[(0.4, "hora", "16:00"), (1.6, "sub", "Se prende una luz roja.")]),
     ],
     "V017": [
         _plano("r_estudio_tv", 4.5, zoom=(1.0, 1.9), foco=((0.5, 0.5), (0.28, 0.4)), efectos=("rojo",),
-               sonido="golpe", textos=[(0.4, "hora", "16:00"), (1.6, "sub", "Suena el tono. La luz roja.")]),
+               sonido="tono", textos=[(0.4, "hora", "16:00"), (1.6, "sub", "Suena el tono. La luz roja.")]),
     ],
     "C023": [
         _plano("r_puente", 5.0, zoom=(1.8, 1.0), textos=[(0.4, "hora", "15:30"), (1.8, "sub", "En punto.")]),

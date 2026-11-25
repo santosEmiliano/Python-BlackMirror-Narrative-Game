@@ -26,7 +26,7 @@ Debajo, en letra más pequeña: «¿Y si hubieras estado ahí para decidir?».
 
 La voz del curador suena muy cerca de tu oído:
 
-—Ponte cómodo. A partir de ahora, eres él.
+—Acomódate. A partir de ahora, eres él.
 
 ## R001 | 04:12 | Dormitorio, Downing Street
 @tiempo 12
@@ -565,7 +565,7 @@ Te quedas mirando la frase. Llevas todo el día sintiendo que alguien te mira.
 @ir RE04
 A las cuatro, todas las cadenas muestran el mismo plano: una mesa vacía en un estudio.
 
-## S060 | 14:55 | Despacho del primer ministro
+## S060 | 15:00 | Despacho del primer ministro
 Escribes la carta a mano. Dos líneas. Hereford la lee y se pone pálido.
 
 A las 15:10, el partido nombra a Alex Cairns primera ministra en funciones.
@@ -647,7 +647,7 @@ Blice deja la laptop sobre la mesa.
 > «Que hable conmigo. En vivo.» -> V010 | 0 | Desafíalo a hablar contigo en vivo. | =g Le pediste que hablara contigo en vivo. Le diste el segundo episodio de su programa.
 > Pedirle a Walker que rastree el video -> C003 | 0 | Que rastreen el video. | =m Pediste rastrear el video. Dejaste a la gente y te fuiste tras él.
 
-## V003 | 08:00 | Despacho del primer ministro
+## V003 | 08:50 | Despacho del primer ministro
 —La gente va a mirar —dice Blice—. La gente siempre mira.
 
 —La exigencia es emitirlo —dice Hereford—, no que alguien lo vea. Un boicot no cambia nada.
@@ -768,7 +768,8 @@ A las 15:23 el video está en todas partes.
 @tiempo 15
 Nadie la encuentra. Las calles están medio vacías y las pantallas medio apagadas, y ella no aparece en ninguna de las dos mitades.
 
-Dijiste «no» en vivo a la una y cincuenta. Desde entonces el secuestrador no ha vuelto a decir nada.
+[si:dijo_no_tv] Dijiste «no» en vivo a la una y cincuenta. Desde entonces el secuestrador no ha vuelto a decir nada.
+[si:!dijo_no_tv] Dijiste «no» en vivo esta mañana. Desde media mañana, el secuestrador no ha vuelto a decir nada.
 
 Cairns está en la puerta.
 
@@ -790,7 +791,7 @@ Cairns entra con el teléfono en la mano.
 
 > Cancelar la emisión ya -> V015 | 0 | Cancélalo ya. | =g Cancelaste sin confirmación. Durante cinco minutos nadie supo si acababas de matarla.
 > Esperar a que la policía lo confirme -> V016 | 0 | Espera la confirmación. | =m Esperaste a que la policía lo confirmara. El cerdo esperó contigo. | si:!dijo_si_tv
-> Seguir adelante, por si acaso -> V017 | -0.5 | Sigue adelante. Por si acaso. | =g Seguiste adelante por si acaso. El video del puente ya estaba en todas partes. | silencio si:!dijo_no_tv
+> Seguir adelante, por si acaso -> V017 | -0.5 | Sigue adelante. Por si acaso. | =g Seguiste adelante por si acaso. El video ya estaba en todas partes. | silencio si:!dijo_no_tv
 
 ## V015 | 15:44 | Estudio de televisión, Westminster
 Lo cancelas. El técnico te mira como si le hubieras quitado algo.
@@ -828,10 +829,11 @@ En ese segundo de más entiendes que Alex Cairns pensó en no decírtelo.
 @tiempo 10
 Suena el tono. La luz roja.
 
-En la esquina del monitor de control, sin sonido, una cadena de noticias repite el video de una mujer descalza en un puente.
+[si:!anuncio_negativa] En la esquina del monitor de control, sin sonido, una cadena de noticias repite el video de una mujer descalza en un puente.
+[si:anuncio_negativa] En la esquina del monitor de control, sin sonido, una cadena de noticias repite el video de un almacén de Southwark: una multitud, una cuerda, una mujer atada a una silla.
 
 > Mirar a la cámara -> RE08 | 0 | Mira a la cámara. | =m Miraste a la cámara mientras lo hacías. Todavía discuten qué había en tus ojos. | +miro_camara
-> Cerrar los ojos -> RE08 | 0 | Cierra los ojos. | =p Cerraste los ojos. En la esquina del monitor seguía el video del puente. | silencio
+> Cerrar los ojos -> RE08 | 0 | Cierra los ojos. | =p Cerraste los ojos. En la esquina del monitor seguía el video. | silencio
 
 ## V010 | 08:00 | Set de la BBC
 Te sientas en un set de televisión. Miras a la cámara.
@@ -846,7 +848,7 @@ A las 8:40 llega un video nuevo. Susannah lee una sola pregunta:
 > «Cualquier cosa menos eso.» -> V018 | 0 | Di: cualquier cosa menos eso. | =m «Cualquier cosa menos eso.» Eso era lo único que pedían. | +anuncio_negativa
 > «Dígame dónde está y voy yo solo, sin escolta.» -> V018 | +0.25 | Ofrécete a ir solo. | =m Ofreciste ir solo, sin escolta. «No queremos tu cuerpo», contestaron. | +ofrecio_ir
 
-## V018 | 09:30 | Set de la BBC
+## V018 | 08:45 | Set de la BBC
 [si:cualquier_cosa] La respuesta: «Entonces ya sabe qué hacer a las cuatro». Tu frase da la vuelta al mundo junto a la foto de un cerdo.
 [si:ofrecio_ir] La respuesta: «No queremos tu cuerpo. Queremos que te miren».
 [si:!cualquier_cosa&!ofrecio_ir] La respuesta: «Eso es lo único que pedimos».
@@ -931,7 +933,7 @@ Callett repasa el video de la exigencia cuadro por cuadro.
 > Enseñarle el video y decir que llegó al correo del partido -> C003 | 0 | Enséñaselo. Di que llegó al correo del partido. | =g Enseñaste el video con una mentira sobre el correo del partido. Las campanas llevaron a Callett hasta Shoreditch. | si:tiene_video +pista_campanas
 > Hablarle de unas campanas sin enseñarle nada -> C003 | 0 | Háblale de las campanas. No enseñes nada. | =g Hablaste de unas campanas sin enseñar nada. Callett encontró St Leonard's por su cuenta. | si:tiene_video +pista_campanas
 > Contarle la verdad sobre tu teléfono -> RF04 | 0 | Cuéntale lo del número. | =g Le contaste a Callett lo de tu teléfono. Desde esa mañana, también él recibe mensajes.
-> Callar -> C003 | 0 | Calla. | =m Te callaste. El estudio de Bloom tardó varias horas más en aparecer. | silencio
+> Callar -> C003 | 0 | Calla. | =m Te callaste. El estudio de Bloom tardó una hora y media más en aparecer. | silencio
 
 ## RF04 | 06:02 | Sala COBR
 @fallo C002
@@ -1043,7 +1045,7 @@ A las 12:30, un video nuevo. Susannah, temblando: «Ya me vio todo el mundo. Lo 
 > Ofrecer una recompensa por él, vivo o muerto -> C016 | -1 | Ofrece una recompensa. Vivo o muerto. | =g Ofreciste una recompensa por Bloom, vivo o muerto. Cualquiera con su cara quedó en la mira. | si:k<=1.4
 
 ## C016 | 13:10 | Sala COBR
-[si:pista_campanas] Encuentran el estudio de Bloom en veinte minutos: un antiguo taller de Shoreditch, a dos calles de St Leonard's.
+[si:pista_campanas] Encontraron el estudio de Bloom a los veinte minutos de tener su nombre: un antiguo taller de Shoreditch, a dos calles de St Leonard's. Desde entonces, Walker prepara la entrada.
 [si:!pista_campanas] Encuentran el estudio de Bloom a la una y diez: un antiguo taller de Shoreditch.
 
 —¿Entramos con ruido o sin ruido? —pregunta Walker.
@@ -1111,7 +1113,7 @@ Tu teléfono personal te pesa en el bolsillo como una piedra.
 > Detener la búsqueda -> C008 | 0 | Que paren la búsqueda. | =g Detuviste la búsqueda sabiendo que la señal salía de un museo. Walker salió sin despedirse.
 > No decir nada -> C014 | 0 | … | =p No dijiste nada, con el teléfono pesándote en el bolsillo. | silencio
 
-## C019 | 14:12 | Sala COBR
+## C019 | 14:30 | Sala COBR
 Callett cuelga después de hablar con GCHQ.
 
 —No es un número real. La señal rebota por medio mundo. Lo único que sabemos es de dónde sale: de una antigua central telefónica. Ahora es un museo. Solo abre de noche.
@@ -1147,7 +1149,7 @@ Abres la boca para contestar y te das cuenta de que no sabes separar lo que te m
 > «Nada que yo no hubiera hecho.» -> C019 | 0 | Dile: nada que no hubieras hecho. | =m «Nada que yo no hubiera hecho», le dijiste a Callett. Ninguno de los dos lo creyó.
 > «Todo.» -> C019 | +0.25 | Dile: todo. | =m «Todo», le dijiste a Callett. Fue la primera vez que lo aceptaste.
 
-## C022 | 14:14 | Sala COBR
+## C022 | 14:32 | Sala COBR
 La respuesta llega antes de que bloquees la pantalla:
 
 «Nosotros también sabemos dónde estás tú».
@@ -1303,7 +1305,7 @@ Te quedas mirando la pantalla mucho rato. Salvaste tu dignidad. A cambio, el pa�
 ## RE04 | 17:10 | Despacho del primer ministro
 @fin La silla vacía
 @titular 17:10 — Hallan muerta a la princesa Susannah después de que el primer ministro se negara
-A las cuatro, todas las cadenas muestran una mesa vacía. A las 16:20 llega un video nuevo. No lo ves. Te lo cuentan.
+A las 16:20 llega un video nuevo. No lo ves. Te lo cuentan.
 
 A las 17:10 encuentran el cuerpo de la princesa Susannah en un almacén de Southwark. Carlton Bloom cuelga de una viga a dos metros de ella.
 
@@ -1317,8 +1319,6 @@ Tu teléfono personal vibra una última vez.
 ## RE05 | 16:45 | Despacho del primer ministro
 @fin Tenía razón
 @titular 16:45 — La princesa aparece viva: el primer ministro se negó y acertó
-A las cuatro, todas las cadenas muestran una mesa vacía.
-
 [si:!anuncio_negativa] A las 16:45 confirman lo que nadie había visto: la princesa estaba sentada en el puente del Milenio desde las 15:30. Descalza. Viva. Las calles estaban vacías porque todo el mundo esperaba delante de una pantalla.
 [si:sabe_plan&!anuncio_negativa] Sabías lo que decía el teléfono de Bloom. Aun así, no respiraste hasta las 16:45.
 [si:anuncio_negativa&sabe_plan] Lo anunciaste en voz alta y alguien cambió el plan. Pero el teléfono de Bloom estaba en una bolsa de pruebas: la orden nueva nunca le llegó. A las 15:30 la soltó en el puente, como decía la orden anterior. A las 16:45 lo confirman.
@@ -1349,7 +1349,7 @@ Tu teléfono personal vibra una última vez.
 
 Tu teléfono personal vibra una última vez.
 
-## RE07 | 15:50 | Puente del Milenio
+## RE07 | 15:50 | Estudio de televisión, Westminster
 @fin La calle
 @titular 15:50 — Ciudadanos encuentran a la princesa minutos antes de la emisión
 Lo cancelas. A las cuatro no hay nada que ver en ninguna pantalla.
@@ -1374,13 +1374,16 @@ Tu teléfono personal vibra una última vez.
 @titular 16:00 — El primer ministro cumple la exigencia aunque la princesa ya estaba libre
 Lo haces. Dura lo que dura.
 
-Al terminar, Cairns te dice lo que el país sabía desde las 15:33, lo que tú viste en la esquina de un monitor: la mujer del puente era ella. Estaba libre desde las 15:30. La policía lo confirmó a las 15:49.
+[si:busqueda&!anuncio_negativa] Al terminar, Cairns te dice lo que el país sabía desde las 15:33, lo que tú viste en la esquina de un monitor: la mujer del puente era ella. Estaba libre desde las 15:30. La policía lo confirmó a las 15:49.
+[si:!busqueda] Al terminar, Cairns te dice lo que el país sabía desde las 15:42, lo que tú viste en la esquina de un monitor: la mujer del puente era ella. Estaba libre desde las 15:30. La policía lo confirmó a las 15:49.
+[si:busqueda&anuncio_negativa] Al terminar, Cairns te dice lo que el país sabía desde las 15:23, lo que tú viste en la esquina de un monitor: la mujer del almacén era ella. Estaba libre desde las 15:20. La policía lo confirmó a las 15:49.
 
 Lo hiciste por si acaso.
 
 [si:miro_camara] Miraste a la cámara mientras lo hacías. Esa noche, millones de personas discuten si en tus ojos había vergüenza o alivio. Ninguna pregunta qué había en los suyos.
 
-Bloom se ahorcó a las cuatro en punto, en un almacén.
+[si:!anuncio_negativa] Bloom se ahorcó a las cuatro en punto, en un almacén.
+[si:anuncio_negativa] A Bloom lo sacó la multitud del almacén a las 15:20. Mientras lo hacías, él estaba en una celda, vivo.
 
 Tu teléfono personal vibra una última vez.
 
@@ -1506,9 +1509,9 @@ A las 23:40 de esa noche, tu teléfono no vibra. Ya no les sirves.
 ## S021B | 13:05 | Despacho del primer ministro
 Walker tiene a alguien: Marek Dudek, mensajero, detenido una vez en una protesta. Su moto pasó por Bloomsbury esa mañana. No hay nada más.
 
-A las 13:40 lo sacan esposado frente a todas las cámaras. Durante tres horas, el país respira.
+A las 13:15 lo sacan esposado frente a todas las cámaras. Durante tres horas, el país respira.
 
-A las 13:50 te vibra el teléfono: «Ese no soy yo. Buen intento».
+A las 13:25 te vibra el teléfono: «Ese no soy yo. Buen intento».
 
 Walker te avisa que en la celda ya se enteraron de quién es. Dice que no puede garantizar nada.
 

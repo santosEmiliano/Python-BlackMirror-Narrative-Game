@@ -25,9 +25,9 @@
    "capitulo": "La llamada",
    "decisiones": 100,
    "opciones": 266,
-   "finales": 21,
+   "finales": 22,
    "fallos": 5,
-   "nodos": 128,
+   "nodos": 129,
    "consecuencias": 266
   },
   {
@@ -1130,7 +1130,7 @@
       },
       {
        "si": [],
-       "texto": "Te mira la mano. Tienes la audioguía agarrada igual que ella, con las dos manos."
+       "texto": "Te mira las manos. Tienes la audioguía agarrada igual que ella, con las dos."
       }
      ],
      "tiempo": null,
@@ -1231,7 +1231,7 @@
        "consecuencia": null
       },
       {
-       "texto": "«Vámonos de aquí. Las dos personas. Ahora.»",
+       "texto": "«Vámonos de aquí. Tú y yo. Ahora.»",
        "destino": "M022B",
        "karma": 0.25,
        "orden": null,
@@ -2826,7 +2826,7 @@
       },
       {
        "si": [],
-       "texto": "—¿Sabes qué medían? —dice el curador—. No si eras bueno. Medían cuánto confiaban en ti."
+       "texto": "—¿Sabes qué medían? —dice el curador—. No si eras buena persona. Medían cuánto confiaban en ti."
       }
      ],
      "tiempo": null,
@@ -3324,16 +3324,6 @@
       },
       {
        "si": [],
-       "texto": "A las 09:00, Chris Gillhaney está en una comisaría contando lo de Tamsin, palabra por palabra."
-      },
-      {
-       "si": [
-        "msg_chris_vacia"
-       ],
-       "texto": "Entregó la pistola vacía."
-      },
-      {
-       "si": [],
        "texto": "A las 08:00, la policía toca a la puerta de Kenny. Su madre abre. Kenny ya está despierto, sentado en la cama, vestido."
       },
       {
@@ -3347,6 +3337,16 @@
         "no_kenny"
        ],
        "texto": "A Kenny no le escribiste. Fue el único que se enteró por la policía."
+      },
+      {
+       "si": [],
+       "texto": "A las 09:00, Chris Gillhaney está en una comisaría contando lo de Tamsin, palabra por palabra."
+      },
+      {
+       "si": [
+        "msg_chris_vacia"
+       ],
+       "texto": "Entregó la pistola vacía."
       },
       {
        "si": [],
@@ -3389,8 +3389,8 @@
     {
      "id": "FX2",
      "capitulo": "museo",
-     "hora": "04:06",
-     "lugar": "La calle",
+     "hora": "04:12",
+     "lugar": "Tu cocina",
      "texto": [
       {
        "si": [],
@@ -3528,7 +3528,7 @@
        "si": [
         "msg_kenny_baila"
        ],
-       "texto": "Kenny lee tu última frase a las 04:11. En el dron de las cinco de la tarde, la tiene escrita en la mano."
+       "texto": "Kenny lee tu última frase a las 04:11. En el video del dron, a las cinco de la tarde, la lleva escrita en la mano."
       },
       {
        "si": [
@@ -3646,7 +3646,7 @@
       },
       {
        "si": [],
-       "texto": "—Ponte cómodo. A partir de ahora, eres él."
+       "texto": "—Acomódate. A partir de ahora, eres él."
       }
      ],
      "tiempo": null,
@@ -7023,7 +7023,7 @@
     {
      "id": "S060",
      "capitulo": "rescate",
-     "hora": "14:55",
+     "hora": "15:00",
      "lugar": "Despacho del primer ministro",
      "texto": [
       {
@@ -7562,7 +7562,7 @@
     {
      "id": "V003",
      "capitulo": "rescate",
-     "hora": "08:00",
+     "hora": "08:50",
      "lugar": "Despacho del primer ministro",
      "texto": [
       {
@@ -8367,8 +8367,16 @@
        "texto": "Nadie la encuentra. Las calles están medio vacías y las pantallas medio apagadas, y ella no aparece en ninguna de las dos mitades."
       },
       {
-       "si": [],
+       "si": [
+        "dijo_no_tv"
+       ],
        "texto": "Dijiste «no» en vivo a la una y cincuenta. Desde entonces el secuestrador no ha vuelto a decir nada."
+      },
+      {
+       "si": [
+        "!dijo_no_tv"
+       ],
+       "texto": "Dijiste «no» en vivo esta mañana. Desde media mañana, el secuestrador no ha vuelto a decir nada."
       },
       {
        "si": [],
@@ -8515,7 +8523,7 @@
        ],
        "marcas": [],
        "peso": "grande",
-       "consecuencia": "Seguiste adelante por si acaso. El video del puente ya estaba en todas partes."
+       "consecuencia": "Seguiste adelante por si acaso. El video ya estaba en todas partes."
       }
      ]
     },
@@ -8724,8 +8732,16 @@
        "texto": "Suena el tono. La luz roja."
       },
       {
-       "si": [],
+       "si": [
+        "!anuncio_negativa"
+       ],
        "texto": "En la esquina del monitor de control, sin sonido, una cadena de noticias repite el video de una mujer descalza en un puente."
+      },
+      {
+       "si": [
+        "anuncio_negativa"
+       ],
+       "texto": "En la esquina del monitor de control, sin sonido, una cadena de noticias repite el video de un almacén de Southwark: una multitud, una cuerda, una mujer atada a una silla."
       }
      ],
      "tiempo": 10,
@@ -8766,7 +8782,7 @@
        "condicion": [],
        "marcas": [],
        "peso": "pequeña",
-       "consecuencia": "Cerraste los ojos. En la esquina del monitor seguía el video del puente."
+       "consecuencia": "Cerraste los ojos. En la esquina del monitor seguía el video."
       }
      ]
     },
@@ -8855,7 +8871,7 @@
     {
      "id": "V018",
      "capitulo": "rescate",
-     "hora": "09:30",
+     "hora": "08:45",
      "lugar": "Set de la BBC",
      "texto": [
       {
@@ -9391,7 +9407,7 @@
        "condicion": [],
        "marcas": [],
        "peso": "mediana",
-       "consecuencia": "Te callaste. El estudio de Bloom tardó varias horas más en aparecer."
+       "consecuencia": "Te callaste. El estudio de Bloom tardó una hora y media más en aparecer."
       }
      ]
     },
@@ -10082,7 +10098,7 @@
        "si": [
         "pista_campanas"
        ],
-       "texto": "Encuentran el estudio de Bloom en veinte minutos: un antiguo taller de Shoreditch, a dos calles de St Leonard's."
+       "texto": "Encontraron el estudio de Bloom a los veinte minutos de tener su nombre: un antiguo taller de Shoreditch, a dos calles de St Leonard's. Desde entonces, Walker prepara la entrada."
       },
       {
        "si": [
@@ -10451,7 +10467,7 @@
     {
      "id": "C019",
      "capitulo": "rescate",
-     "hora": "14:12",
+     "hora": "14:30",
      "lugar": "Sala COBR",
      "texto": [
       {
@@ -10662,7 +10678,7 @@
     {
      "id": "C022",
      "capitulo": "rescate",
-     "hora": "14:14",
+     "hora": "14:32",
      "lugar": "Sala COBR",
      "texto": [
       {
@@ -11439,7 +11455,7 @@
      "texto": [
       {
        "si": [],
-       "texto": "A las cuatro, todas las cadenas muestran una mesa vacía. A las 16:20 llega un video nuevo. No lo ves. Te lo cuentan."
+       "texto": "A las 16:20 llega un video nuevo. No lo ves. Te lo cuentan."
       },
       {
        "si": [],
@@ -11485,10 +11501,6 @@
      "hora": "16:45",
      "lugar": "Despacho del primer ministro",
      "texto": [
-      {
-       "si": [],
-       "texto": "A las cuatro, todas las cadenas muestran una mesa vacía."
-      },
       {
        "si": [
         "!anuncio_negativa"
@@ -11624,7 +11636,7 @@
      "id": "RE07",
      "capitulo": "rescate",
      "hora": "15:50",
-     "lugar": "Puente del Milenio",
+     "lugar": "Estudio de televisión, Westminster",
      "texto": [
       {
        "si": [],
@@ -11719,8 +11731,24 @@
        "texto": "Lo haces. Dura lo que dura."
       },
       {
-       "si": [],
+       "si": [
+        "busqueda",
+        "!anuncio_negativa"
+       ],
        "texto": "Al terminar, Cairns te dice lo que el país sabía desde las 15:33, lo que tú viste en la esquina de un monitor: la mujer del puente era ella. Estaba libre desde las 15:30. La policía lo confirmó a las 15:49."
+      },
+      {
+       "si": [
+        "!busqueda"
+       ],
+       "texto": "Al terminar, Cairns te dice lo que el país sabía desde las 15:42, lo que tú viste en la esquina de un monitor: la mujer del puente era ella. Estaba libre desde las 15:30. La policía lo confirmó a las 15:49."
+      },
+      {
+       "si": [
+        "busqueda",
+        "anuncio_negativa"
+       ],
+       "texto": "Al terminar, Cairns te dice lo que el país sabía desde las 15:23, lo que tú viste en la esquina de un monitor: la mujer del almacén era ella. Estaba libre desde las 15:20. La policía lo confirmó a las 15:49."
       },
       {
        "si": [],
@@ -11733,8 +11761,16 @@
        "texto": "Miraste a la cámara mientras lo hacías. Esa noche, millones de personas discuten si en tus ojos había vergüenza o alivio. Ninguna pregunta qué había en los suyos."
       },
       {
-       "si": [],
+       "si": [
+        "!anuncio_negativa"
+       ],
        "texto": "Bloom se ahorcó a las cuatro en punto, en un almacén."
+      },
+      {
+       "si": [
+        "anuncio_negativa"
+       ],
+       "texto": "A Bloom lo sacó la multitud del almacén a las 15:20. Mientras lo hacías, él estaba en una celda, vivo."
       },
       {
        "si": [],
@@ -12223,11 +12259,11 @@
       },
       {
        "si": [],
-       "texto": "A las 13:40 lo sacan esposado frente a todas las cámaras. Durante tres horas, el país respira."
+       "texto": "A las 13:15 lo sacan esposado frente a todas las cámaras. Durante tres horas, el país respira."
       },
       {
        "si": [],
-       "texto": "A las 13:50 te vibra el teléfono: «Ese no soy yo. Buen intento»."
+       "texto": "A las 13:25 te vibra el teléfono: «Ese no soy yo. Buen intento»."
       },
       {
        "si": [],
@@ -12876,7 +12912,6 @@
        "reintento": false,
        "condicion": [],
        "marcas": [
-        "pistola_vacia",
         "pistola_vacia"
        ],
        "peso": "mediana",
@@ -13419,7 +13454,7 @@
     {
      "id": "L007",
      "capitulo": "llamada",
-     "hora": "11:42",
+     "hora": "11:44",
      "lugar": "Acotamiento de una carretera secundaria",
      "texto": [
       {
@@ -13783,7 +13818,7 @@
      "texto": [
       {
        "si": [],
-       "texto": "Vas a ciento diez por un camino de una sola dirección. Al salir de una curva, dos adolescentes en bicicleta ocupan el carril."
+       "texto": "Vas a ciento diez por un camino de un solo carril. Al salir de una curva, dos adolescentes en bicicleta ocupan el carril."
       }
      ],
      "tiempo": 8,
@@ -13877,7 +13912,7 @@
        "condicion": [],
        "marcas": [],
        "peso": "grande",
-       "consecuencia": "Te bajaste a ayudarla. Su amigo te grabó de rodillas."
+       "consecuencia": "Te bajaste a ayudarla. Su amiga te grabó de rodillas."
       },
       {
        "texto": "Seguir hacia el campo",
@@ -13915,7 +13950,7 @@
      "texto": [
       {
        "si": [],
-       "texto": "Te arrodillas junto a la chica. Respira. Tiene la pierna rota y te mira con más miedo que dolor. Su amigo te graba con el teléfono."
+       "texto": "Te arrodillas junto a la chica. Respira. Tiene la pierna rota y te mira con más miedo que dolor. Su amiga te graba con el teléfono."
       },
       {
        "si": [],
@@ -13958,7 +13993,7 @@
        "condicion": [],
        "marcas": [],
        "peso": "mediana",
-       "consecuencia": "Volviste al auto y la dejaste con su amigo. Las sirenas ya venían."
+       "consecuencia": "Volviste al auto y la dejaste con su amiga. Las sirenas ya venían."
       }
      ]
     },
@@ -15091,7 +15126,7 @@
     {
      "id": "L021B",
      "capitulo": "llamada",
-     "hora": "14:30",
+     "hora": "13:56",
      "lugar": "Auto, en mitad del campo",
      "texto": [
       {
@@ -15205,7 +15240,7 @@
      "texto": [
       {
        "si": [],
-       "texto": "Grace tarda once minutos en permitirlo. Hayley camina por el trigo despacio, con las manos a la vista, y se agacha junto a tu ventanilla."
+       "texto": "Grace tarda ocho minutos en permitirlo. Hayley camina por el trigo despacio, con las manos a la vista, y se agacha junto a tu ventanilla."
       },
       {
        "si": [],
@@ -15849,7 +15884,7 @@
       },
       {
        "si": [],
-       "texto": "Le oyes mentirle a su madre para que no sufra. Lo hace mejor que tú."
+       "texto": "Lo oyes mentirle a su madre para que no sufra. Lo hace mejor que tú."
       }
      ],
      "tiempo": null,
@@ -16163,7 +16198,7 @@
     {
      "id": "L029",
      "capitulo": "llamada",
-     "hora": "16:01",
+     "hora": "15:58",
      "lugar": "Auto, en mitad del campo",
      "texto": [
       {
@@ -16222,7 +16257,7 @@
     {
      "id": "L029B",
      "capitulo": "llamada",
-     "hora": "16:01",
+     "hora": "15:58",
      "lugar": "Auto, en mitad del campo",
      "texto": [
       {
@@ -17241,7 +17276,7 @@
       },
       {
        "texto": "Dejarlo así",
-       "destino": "LX01",
+       "destino": "LX02",
        "karma": 0.0,
        "orden": null,
        "canon": false,
@@ -17590,7 +17625,7 @@
      "texto": [
       {
        "si": [],
-       "texto": "El teléfono de Jaden vibra sobre su rodilla. «ahora. quítale la pistola. perdón»."
+       "texto": "El teléfono de Jaden vuelve a vibrar sobre su rodilla. El mismo mensaje."
       },
       {
        "si": [],
@@ -17791,7 +17826,7 @@
       },
       {
        "texto": "Dejarlo así",
-       "destino": "LX01",
+       "destino": "LX02",
        "karma": 0.0,
        "orden": null,
        "canon": false,
@@ -18072,7 +18107,7 @@
     {
      "id": "L042",
      "capitulo": "llamada",
-     "hora": "12:10",
+     "hora": "12:15",
      "lugar": "Cafetería de una gasolinera, Hillingdon",
      "texto": [
       {
@@ -18164,7 +18199,7 @@
     {
      "id": "L043",
      "capitulo": "llamada",
-     "hora": "12:20",
+     "hora": "12:15",
      "lugar": "Cafetería de una gasolinera, Hillingdon",
      "texto": [
       {
@@ -18540,7 +18575,7 @@
     {
      "id": "L061",
      "capitulo": "llamada",
-     "hora": "12:35",
+     "hora": "12:30",
      "lugar": "Auto, en mitad del campo",
      "texto": [
       {
@@ -18549,7 +18584,7 @@
       },
       {
        "si": [],
-       "texto": "Los comentarios se ablandan. #EscuchenAChris es tendencia a las 12:50. Un millón de espectadores."
+       "texto": "Los comentarios se ablandan. #EscuchenAChris es tendencia a las 12:35. Un millón de espectadores."
       },
       {
        "si": [],
@@ -19275,7 +19310,7 @@
         "madre_tamsin"
        ],
        "peso": "grande",
-       "consecuencia": "Le hablaste a la madre de Tamsin durante once minutos. Nunca le habías dicho nada de eso."
+       "consecuencia": "Le hablaste a la madre de Tamsin durante cinco minutos. Nunca le habías dicho nada de eso."
       },
       {
        "texto": "Apagar el directo",
@@ -19396,7 +19431,7 @@
        "si": [
         "mano_fuera"
        ],
-       "texto": "Una hora antes habías sacado la mano abierta por la ventanilla. Grace lo dirá en la investigación."
+       "texto": "Media hora antes habías sacado la mano abierta por la ventanilla. Grace lo dirá en la investigación."
       },
       {
        "si": [
@@ -19586,11 +19621,11 @@
        "si": [
         "jaden_sabe_tamsin"
        ],
-       "texto": "En la camioneta, Jaden te dice que siente lo de Tamsin. Es el primero que lo dice sin que suene a fórmula."
+       "texto": "Antes de que los separen, Jaden te dice que siente lo de Tamsin. Es el primero que lo dice sin que suene a fórmula."
       },
       {
        "si": [],
-       "texto": "En la camioneta de la policía, Jaden te pregunta si alguien le estaba mirando. Le dices que todo el mundo. Te dice que no se refería a eso."
+       "texto": "En la camioneta de la policía, Jaden te pregunta si alguien lo estaba mirando. Le dices que todo el mundo. Te dice que no se refería a eso."
       }
      ],
      "tiempo": null,
@@ -19810,18 +19845,6 @@
       },
       {
        "si": [
-        "lib_trigo"
-       ],
-       "texto": "Los dos teléfonos se quedan en el trigo. A las cuatro, Jaden y tú salen del auto con las manos en alto y nadie dispara."
-      },
-      {
-       "si": [
-        "lib_billy"
-       ],
-       "texto": "Billy cortó la línea. A las cuatro, Jaden y tú salen del auto con las manos en alto y nadie dispara."
-      },
-      {
-       "si": [
         "lib_casa"
        ],
        "texto": "A Hayley empiezan a escribirle a las 12:10."
@@ -19839,18 +19862,6 @@
        "texto": "A Jaden empiezan a escribirle esa misma tarde. Ahora le piden a él lo que ya no pueden pedirte a ti."
       },
       {
-       "si": [
-        "lib_trigo"
-       ],
-       "texto": "Esa noche, en Utah, a Billy Bauer le vibra un teléfono que no tiene registrado."
-      },
-      {
-       "si": [
-        "lib_billy"
-       ],
-       "texto": "Esa noche, en Utah, a Billy Bauer le vibra un teléfono que no tiene registrado."
-      },
-      {
        "si": [],
        "texto": "A las cuatro en punto, el último mensaje del día sale hacia un teléfono que ya nadie va a leer."
       }
@@ -19863,6 +19874,50 @@
      "liberacion": false,
      "fin": "Nadie llamó a nadie",
      "titular": "Ninguna noticia sobre Chris Gillhaney",
+     "final": null,
+     "mostrar": null,
+     "entrada": null,
+     "opciones": []
+    },
+    {
+     "id": "LX02",
+     "capitulo": "llamada",
+     "hora": "16:05",
+     "lugar": "Campo de trigo",
+     "texto": [
+      {
+       "si": [],
+       "texto": "No reintentas."
+      },
+      {
+       "si": [
+        "lib_trigo"
+       ],
+       "texto": "Los dos teléfonos se quedan en el trigo, vibrando cada vez más lejos."
+      },
+      {
+       "si": [
+        "lib_billy"
+       ],
+       "texto": "Billy cortó la línea. Los dos teléfonos se quedan mudos, uno junto al otro."
+      },
+      {
+       "si": [],
+       "texto": "Poco después de las cuatro, Jaden y tú salen del auto con las manos en alto y nadie dispara. En el cordón, medio mundo tiene un ojo en la pantalla de la camioneta, donde empieza lo del primer ministro."
+      },
+      {
+       "si": [],
+       "texto": "Esa noche, en Utah, a Billy Bauer le vibra un teléfono que no tiene registrado."
+      }
+     ],
+     "tiempo": null,
+     "marcas": [],
+     "ir": [],
+     "fallo": null,
+     "costo": null,
+     "liberacion": false,
+     "fin": "Silencio en el trigo",
+     "titular": "16:05 — Termina sin heridos el secuestro de Hertfordshire",
      "final": null,
      "mostrar": null,
      "entrada": null,
@@ -19940,7 +19995,7 @@
        "si": [
         "madre_tamsin"
        ],
-       "texto": "Le hablas a la madre de Tamsin durante once minutos. No escribe nada. Cuando sales del auto, sigue conectada."
+       "texto": "Le hablas a la madre de Tamsin durante cinco minutos. No escribe nada. Cuando sales del auto, sigue conectada."
       },
       {
        "si": [],
@@ -20055,7 +20110,7 @@
     {
      "id": "LE10",
      "capitulo": "llamada",
-     "hora": "16:10",
+     "hora": "16:14",
      "lugar": "Auto, en mitad del campo",
      "texto": [
       {
@@ -20082,7 +20137,7 @@
      "costo": null,
      "liberacion": false,
      "fin": "Boca abajo",
-     "titular": "16:10 — Secuestrador y rehén salen juntos del auto con las manos en alto",
+     "titular": "16:14 — Secuestrador y rehén salen juntos del auto con las manos en alto",
      "final": null,
      "mostrar": null,
      "entrada": null,
@@ -20143,7 +20198,7 @@
     {
      "id": "LE12",
      "capitulo": "llamada",
-     "hora": "16:05",
+     "hora": "16:12",
      "lugar": "Campo de trigo",
      "texto": [
       {
@@ -20172,7 +20227,7 @@
      "costo": null,
      "liberacion": false,
      "fin": "Era de mentira",
-     "titular": "16:05 — El rehén de Hertfordshire asegura que el secuestro era falso; nadie le cree",
+     "titular": "16:12 — El rehén de Hertfordshire asegura que el secuestro era falso; nadie le cree",
      "final": null,
      "mostrar": null,
      "entrada": null,
@@ -20232,7 +20287,7 @@
       },
       {
        "si": [],
-       "texto": "El video del amigo de la chica da la vuelta al mundo: «el secuestrador que paró a ayudar». En los comentarios no se ponen de acuerdo sobre si eres un monstruo o un héroe."
+       "texto": "El video de la amiga de la chica da la vuelta al mundo: «el secuestrador que paró a ayudar». En los comentarios no se ponen de acuerdo sobre si eres un monstruo o un héroe."
       },
       {
        "si": [],
@@ -20394,7 +20449,7 @@
     {
      "id": "L007C",
      "capitulo": "llamada",
-     "hora": "12:15",
+     "hora": "11:58",
      "lugar": "A40, dirección oeste",
      "texto": [
       {
@@ -20407,7 +20462,7 @@
       },
       {
        "si": [],
-       "texto": "A los veinticinco minutos, los golpes se detienen."
+       "texto": "A los diez minutos, los golpes se detienen."
       }
      ],
      "tiempo": 12,
@@ -20466,7 +20521,7 @@
     {
      "id": "L007D",
      "capitulo": "llamada",
-     "hora": "12:18",
+     "hora": "12:00",
      "lugar": "Acotamiento de la A40",
      "texto": [
       {
@@ -20512,7 +20567,7 @@
       },
       {
        "si": [],
-       "texto": "Ya nadie te pregunta si vas en serio. Smithereen deja de darte largas: Billy llama a la primera."
+       "texto": "Ya nadie te pregunta si vas en serio. Smithereen deja de darte largas: Billy va a llamar en cuanto baje de la montaña."
       }
      ],
      "tiempo": null,
@@ -21399,7 +21454,7 @@
     {
      "id": "NF01",
      "capitulo": "numero",
-     "hora": "13:43",
+     "hora": "13:53",
      "lugar": "Restaurante",
      "texto": [
       {
@@ -21516,7 +21571,7 @@
       },
       {
        "si": [],
-       "texto": "«37 MINUTOS»."
+       "texto": "«35 MINUTOS»."
       },
       {
        "si": [],
@@ -21548,7 +21603,7 @@
         "tarde"
        ],
        "peso": "pequeña",
-       "consecuencia": "Saliste corriendo, con ocho minutos menos."
+       "consecuencia": "Saliste corriendo, con diez minutos menos."
       },
       {
        "texto": "Contestar: «por favor»",
@@ -21927,7 +21982,7 @@
     {
      "id": "N011",
      "capitulo": "numero",
-     "hora": "14:35",
+     "hora": "14:27",
      "lugar": "Explanada junto a un supermercado",
      "texto": [
       {
@@ -22000,14 +22055,14 @@
        "condicion": [],
        "marcas": [],
        "peso": "mediana",
-       "consecuencia": "Abriste la caja. Desde las 14:38 supiste lo que llevabas."
+       "consecuencia": "Abriste la caja. Desde las 14:30 supiste lo que llevabas."
       }
      ]
     },
     {
      "id": "N012",
      "capitulo": "numero",
-     "hora": "14:37",
+     "hora": "14:29",
      "lugar": "Explanada junto a un supermercado",
      "texto": [
       {
@@ -22068,7 +22123,7 @@
     {
      "id": "N012B",
      "capitulo": "numero",
-     "hora": "14:39",
+     "hora": "14:31",
      "lugar": "Explanada junto a un supermercado",
      "texto": [
       {
@@ -22125,7 +22180,7 @@
     {
      "id": "N013",
      "capitulo": "numero",
-     "hora": "14:38",
+     "hora": "14:30",
      "lugar": "Explanada junto a un supermercado",
      "texto": [
       {
@@ -22734,7 +22789,7 @@
       },
       {
        "si": [],
-       "texto": "Hector se puso gris. —Karen —te dice al oído—. Amiga de mi esposa."
+       "texto": "Hector se pone gris. —Karen —te dice al oído—. Amiga de mi esposa."
       }
      ],
      "tiempo": null,
@@ -23290,7 +23345,7 @@
       },
       {
        "si": [],
-       "texto": "Llevas una gorra y unos lentes amarillos. La pistola te pesa en el bolsillo."
+       "texto": "Llevas puestos una gorra y unos lentes amarillos que venían en la caja. La pistola te pesa en el bolsillo."
       }
      ],
      "tiempo": null,
@@ -23547,7 +23602,9 @@
        "canon": false,
        "silencio": false,
        "reintento": false,
-       "condicion": [],
+       "condicion": [
+        "!solo"
+       ],
        "marcas": [],
        "peso": "mediana",
        "consecuencia": "Le pediste perdón a la cajera, con una pistola en la mano."
@@ -23665,9 +23722,17 @@
       },
       {
        "si": [
-        "!karen_sospecha"
+        "!karen_sospecha",
+        "hector_contesto"
        ],
        "texto": "—Penny me escribió —dice—. Dice que por teléfono me oyó raro. Que si estoy bien."
+      },
+      {
+       "si": [
+        "!karen_sospecha",
+        "!hector_contesto"
+       ],
+       "texto": "—Penny me escribió —dice—. Pregunta dónde estoy. Que si estoy bien."
       },
       {
        "si": [],
@@ -24820,7 +24885,7 @@
     {
      "id": "N028B",
      "capitulo": "numero",
-     "hora": "17:13",
+     "hora": "17:12",
      "lugar": "Claro del bosque",
      "texto": [
       {
@@ -24829,7 +24894,7 @@
         "bajo_llamada",
         "k<=1.4"
        ],
-       "texto": "La pistola pesa más que esta tarde. Junto al gatillo hay un cable rojo que no estaba, y un cilindro con una palabra escrita a mano: DETONADOR."
+       "texto": "La pistola pesa más que en el banco. Junto al gatillo hay un cable rojo que no estaba, y un cilindro con una palabra escrita a mano: DETONADOR."
       },
       {
        "si": [],
@@ -24964,7 +25029,7 @@
     {
      "id": "N030",
      "capitulo": "numero",
-     "hora": "17:15",
+     "hora": "17:16",
      "lugar": "Claro del bosque",
      "texto": [
       {
@@ -25339,7 +25404,7 @@
     {
      "id": "N081",
      "capitulo": "numero",
-     "hora": "17:09",
+     "hora": "17:08",
      "lugar": "Claro del bosque",
      "texto": [
       {
@@ -25398,7 +25463,7 @@
     {
      "id": "N082",
      "capitulo": "numero",
-     "hora": "17:14",
+     "hora": "17:16",
      "lugar": "Claro del bosque",
      "texto": [
       {
@@ -25488,7 +25553,7 @@
     {
      "id": "N083B",
      "capitulo": "numero",
-     "hora": "17:17",
+     "hora": "17:16",
      "lugar": "Claro del bosque",
      "texto": [
       {
@@ -25725,7 +25790,7 @@
     {
      "id": "N040",
      "capitulo": "numero",
-     "hora": "15:20",
+     "hora": "15:10",
      "lugar": "Calle junto al hotel",
      "texto": [
       {
@@ -25799,7 +25864,7 @@
     {
      "id": "NF07",
      "capitulo": "numero",
-     "hora": "15:21",
+     "hora": "15:13",
      "lugar": "Calle junto al hotel",
      "texto": [
       {
@@ -25857,7 +25922,7 @@
     {
      "id": "N041B",
      "capitulo": "numero",
-     "hora": "15:30",
+     "hora": "15:15",
      "lugar": "Puerta de la comisaría de Didcot",
      "texto": [
       {
@@ -26003,7 +26068,7 @@
     {
      "id": "N042",
      "capitulo": "numero",
-     "hora": "15:22",
+     "hora": "15:12",
      "lugar": "Calle junto al hotel",
      "texto": [
       {
@@ -26351,7 +26416,7 @@
     {
      "id": "N046",
      "capitulo": "numero",
-     "hora": "15:24",
+     "hora": "15:14",
      "lugar": "Calle junto al hotel",
      "texto": [
       {
@@ -26427,7 +26492,7 @@
     {
      "id": "N047C",
      "capitulo": "numero",
-     "hora": "15:26",
+     "hora": "15:15",
      "lugar": "Calle junto al hotel",
      "texto": [
       {
@@ -26587,7 +26652,7 @@
     {
      "id": "N049",
      "capitulo": "numero",
-     "hora": "15:05",
+     "hora": "14:50",
      "lugar": "Comisaría de Didcot",
      "texto": [
       {
@@ -26600,9 +26665,7 @@
       }
      ],
      "tiempo": null,
-     "marcas": [
-      "sin_hector"
-     ],
+     "marcas": [],
      "ir": [],
      "fallo": null,
      "costo": null,
@@ -26624,7 +26687,8 @@
        "condicion": [],
        "marcas": [
         "secreto_revelado",
-        "confeso_solo"
+        "confeso_solo",
+        "sin_hector"
        ],
        "peso": "grande",
        "consecuencia": "Se lo contaste todo al agente, también lo del video."
@@ -26638,7 +26702,9 @@
        "silencio": false,
        "reintento": false,
        "condicion": [],
-       "marcas": [],
+       "marcas": [
+        "sin_hector"
+       ],
        "peso": "mediana",
        "consecuencia": "Dejaste la caja y dijiste solo que te chantajeaban."
       },
@@ -27802,17 +27868,14 @@
        "texto": "En casa todo es normal. Tu madre hizo pasta. Lindsay hace la tarea en la mesa de la cocina y te roba la mitad del pan. Nadie sabe nada."
       },
       {
-       "si": [],
-       "texto": "A las 21:40 te escribe Leah."
-      },
-      {
        "si": [
         "arrastro_leah"
        ],
-       "texto": "«Kenny, me está escribiendo un número rarísimo. Dice que te conoce. ¿Qué es esto?»."
+       "texto": "A las 21:40 te escribe Leah: «Kenny, me está escribiendo un número rarísimo. Dice que te conoce. ¿Qué es esto?»."
       },
       {
        "si": [
+        "arrastro_leah",
         "leah_noto"
        ],
        "texto": "Hoy al mediodía te preguntó si estabas bien. Fue la única persona que lo hizo."
@@ -27821,7 +27884,7 @@
        "si": [
         "arrastro_karen"
        ],
-       "texto": "«Kenny, ¿tú conoces a una tal Karen? Me escribió preguntando por ti. Dice que le está escribiendo un número que te conoce»."
+       "texto": "A las 21:40 te escribe un número que no tienes guardado: «Soy Karen, la de la gasolinera. Un número me está escribiendo cosas y me pasó el tuyo. Dice que te conoce. ¿Qué es esto?»."
       }
      ],
      "tiempo": null,
@@ -27847,7 +27910,7 @@
        "condicion": [],
        "marcas": [],
        "peso": "mediana",
-       "consecuencia": "«No sé quién es», le contestaste a Leah. Esa noche ella tampoco durmió."
+       "consecuencia": "«No sé quién es», contestaste. Esa noche ella tampoco durmió."
       },
       {
        "texto": "Contarle la verdad",
@@ -27862,7 +27925,7 @@
         "conto_leah"
        ],
        "peso": "grande",
-       "consecuencia": "Le contaste a Leah que diste su nombre. «Ojalá te hubieran publicado», escribió."
+       "consecuencia": "Le contaste la verdad: que diste su nombre. «Ojalá te hubieran publicado», escribió."
       },
       {
        "texto": "No contestar",
@@ -27875,7 +27938,7 @@
        "condicion": [],
        "marcas": [],
        "peso": "pequeña",
-       "consecuencia": "No le contestaste a Leah. Esa noche ella tampoco durmió."
+       "consecuencia": "No contestaste. Esa noche ella tampoco durmió."
       }
      ]
     },
@@ -28225,7 +28288,7 @@
      "texto": [
       {
        "si": [],
-       "texto": "«NO IMPORTA. YA LO TENEMOS. 30 MINUTOS»."
+       "texto": "«NO IMPORTA. YA LO TENEMOS. 19 MINUTOS»."
       },
       {
        "si": [],
@@ -28556,8 +28619,16 @@
      "lugar": "Habitación 412",
      "texto": [
       {
-       "si": [],
+       "si": [
+        "plan_cuatro"
+       ],
        "texto": "Hector se fue. Georgina colgó. Te quedas solo en una habitación de hotel que no es tuya, sentado en una cama que alguien reservó para otra cosa."
+      },
+      {
+       "si": [
+        "!plan_cuatro"
+       ],
+       "texto": "Hector se fue. Te quedas solo en una habitación de hotel que no es tuya, sentado en una cama que alguien reservó para otra cosa."
       },
       {
        "si": [],
@@ -29044,20 +29115,20 @@
     {
      "id": "NE06",
      "capitulo": "numero",
-     "hora": "03:12",
+     "hora": "21:50",
      "lugar": "Habitación de Kenny",
      "texto": [
       {
        "si": [
         "conto_leah"
        ],
-       "texto": "Le cuentas a Leah la verdad: que diste su nombre para salvarte. Ella tarda una hora en contestar. Solo escribe: «Ojalá te hubieran publicado»."
+       "texto": "Le cuentas la verdad: que diste su nombre para salvarte. Ella tarda una hora en contestar. Solo escribe: «Ojalá te hubieran publicado»."
       },
       {
        "si": [
         "!conto_leah"
        ],
-       "texto": "No le cuentas nada a Leah. Esa noche ella tampoco duerme."
+       "texto": "No le cuentas nada. Esa noche ella tampoco duerme."
       },
       {
        "si": [
@@ -29422,7 +29493,7 @@
     {
      "id": "N028C",
      "capitulo": "numero",
-     "hora": "17:13",
+     "hora": "17:12",
      "lugar": "Claro del bosque",
      "texto": [
       {
@@ -29431,7 +29502,7 @@
         "bajo_llamada",
         "k<=1.4"
        ],
-       "texto": "La pistola pesa más que esta tarde. Junto al gatillo hay un cable rojo que no estaba, y un cilindro con una palabra escrita a mano: DETONADOR."
+       "texto": "La pistola pesa más que en el banco. Junto al gatillo hay un cable rojo que no estaba, y un cilindro con una palabra escrita a mano: DETONADOR."
       },
       {
        "si": [],
@@ -29570,7 +29641,7 @@
       },
       {
        "si": [],
-       "texto": "En el bolsillo de tu delantal, el teléfono vibra: una cara sonriente, amarilla, burlona."
+       "texto": "En tu bolsillo, el teléfono vibra: una cara sonriente, amarilla, burlona."
       },
       {
        "si": [],
@@ -29748,7 +29819,7 @@
     {
      "id": "NF11",
      "capitulo": "numero",
-     "hora": "14:10",
+     "hora": "14:27",
      "lugar": "Restaurante",
      "texto": [
       {
@@ -29757,7 +29828,7 @@
       },
       {
        "si": [],
-       "texto": "Limpias tres mesas más. A las 14:10 el teléfono deja de contar minutos."
+       "texto": "Limpias tres mesas más. A las 14:27 el teléfono deja de contar minutos."
       },
       {
        "si": [],
@@ -29765,7 +29836,7 @@
       },
       {
        "si": [],
-       "texto": "A las 14:12, tu madre te llama. Lindsay salió de la escuela sin avisarle a nadie. No está contestando."
+       "texto": "A las 14:29, tu madre te llama. Lindsay salió de la escuela sin avisarle a nadie. No está contestando."
       }
      ],
      "tiempo": null,
