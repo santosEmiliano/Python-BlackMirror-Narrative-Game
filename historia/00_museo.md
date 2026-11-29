@@ -169,6 +169,23 @@ Tres puertas negras. Sobre cada una, una placa iluminada.
 > «El rescate». ¿Cedes a una exigencia humillante o arriesgas la vida de la princesa? -> R000 | 0 | — | si:!fin_rescate
 > «La llamada». ¿Liberas a tu rehén, sigues adelante o cuentas tu verdad? -> L000 | 0 | — | si:!fin_llamada
 > «Número desconocido». ¿Obedeces, confiesas tu secreto o arrastras a otra persona? -> N000 | 0 | — | si:!fin_numero&fin_rescate&fin_llamada
+> Empujar la tercera puerta -> M010B | 0 | — | si:!fin_rescate
+> Empujar la tercera puerta -> M010B | 0 | — | si:fin_rescate&!fin_llamada
+> Acercar el oído a la tercera puerta antes de entrar -> M010C | 0 | — | si:fin_rescate&fin_llamada&!fin_numero
+
+## M010B | | Vestíbulo
+@ir M010
+Empujas. No cede. No hay manija, ni cerradura, ni bisagras a la vista.
+
+La placa deja de parpadear un segundo y vuelve: SIN SEÑAL.
+
+—Todavía no —dice el curador—. Esa puerta se abre sola cuando sea su turno.
+
+## M010C | | Vestíbulo
+@ir M010
+Pegas la oreja a la madera. Del otro lado, un teléfono vibra sobre una mesa. Una vez. Dos. Nadie contesta.
+
+Luego, muy bajo, alguien teclea.
 
 <!-- ============================ ENTRE SALAS ============================ -->
 

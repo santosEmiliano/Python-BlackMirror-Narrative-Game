@@ -13,6 +13,8 @@ CAPITULOS = ("rescate", "llamada", "numero", "museo")
 
 
 class Menu:
+    """Pantallas fuera de la partida: inicio, finales descubiertos y opciones."""
+
     def __init__(self, ventana, historia, progreso, opciones):
         self.v = ventana
         self.historia = historia

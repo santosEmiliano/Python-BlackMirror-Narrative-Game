@@ -75,6 +75,8 @@ def _lineas_de_documento(texto):
 
 
 class InterfazGrafica(Interfaz):
+    """La misma interfaz que la terminal, pero dibujada en la ventana de pygame."""
+
     def __init__(self, ventana, opciones):
         self.v = ventana
         self.opciones = opciones

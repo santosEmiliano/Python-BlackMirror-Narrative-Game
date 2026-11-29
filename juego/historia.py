@@ -17,6 +17,7 @@ class ErrorHistoria(Exception):
 
 def cumple(condicion, marcas, karma):
     """Indica si se cumplen todos los términos de una condición, como ['dedo', '!jane', 'k>=3.5']."""
+    # Todos los términos tienen que cumplirse (es un AND).
     for termino in condicion:
         comparacion = _TERMINO_KARMA.match(termino)
         if comparacion:

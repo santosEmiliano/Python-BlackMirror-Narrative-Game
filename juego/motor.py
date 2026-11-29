@@ -21,6 +21,8 @@ def normalizar(texto):
 
 
 class Motor:
+    """Lleva la partida: muestra cada nodo, pide la decisión y aplica lo que provoca."""
+
     def __init__(self, historia, interfaz, progreso, con_tiempo=True, hoy=None):
         self.historia = historia
         self.interfaz = interfaz
@@ -29,6 +31,7 @@ class Motor:
         self.hoy = hoy or datetime.date.today()
         self.segunda_partida = progreso.partidas_terminadas > 0
         self.partida = Partida(nodo=historia.inicio, karma=historia.karma_inicial)
+        # Si ya se terminó el juego antes, la historia cambia algunas cosas (pistas, SMS de Kenny).
         if self.segunda_partida:
             self.partida.marcas.add("segunda_partida")
 
@@ -45,6 +48,7 @@ class Motor:
 
     def _procesar(self, nodo):
         partida = self.partida
+        # Foto del estado por si luego hay que reintentar desde aquí.
         if nodo["opciones"]:
             partida.guardar_foto(nodo["id"])
         partida.marcas.update(nodo["marcas"])
@@ -56,6 +60,7 @@ class Motor:
         if nodo["entrada"]:
             self._pedir_entrada(nodo["entrada"])
 
+        # Fallo: se pierde al sujeto y se vuelve al último punto de control.
         if nodo["fallo"]:
             partida.registrar_perdido(nodo["costo"])
             if nodo["liberacion"]:
@@ -69,10 +74,12 @@ class Motor:
         if nodo["fin"]:
             return self._cerrar(nodo)
 
+        # Solo salen las opciones cuya condición se cumple (marcas y karma de decisiones anteriores).
         disponibles = [opcion for opcion in nodo["opciones"] if self._se_cumple(opcion["condicion"])]
         if disponibles:
             return self._decidir(nodo, disponibles)
 
+        # Nodo sin opciones: se brinca al primer destino que cumpla su condición.
         for salto in nodo["ir"]:
             if self._se_cumple(salto["condicion"]):
                 if nodo["texto"] and not nodo["entrada"]:
@@ -135,16 +142,18 @@ class Motor:
     # ----------------------------------------------------------------------- entradas de texto
 
     def _pedir_entrada(self, tipo):
-        if tipo == "nombre":
-            self.partida.nombre = self._pedir_no_vacio("Tu nombre")
-        elif tipo == "invitado":
-            self.partida.invitado = self._pedir_no_vacio("Su nombre")
-        elif tipo == "contrasena":
-            self._pedir_contrasena()
-        else:
-            raise ErrorHistoria(f"Entrada desconocida: {tipo}")
+        match tipo:
+            case "nombre":
+                self.partida.nombre = self._pedir_no_vacio("Tu nombre")
+            case "invitado":
+                self.partida.invitado = self._pedir_no_vacio("Su nombre")
+            case "contrasena":
+                self._pedir_contrasena()
+            case _:
+                raise ErrorHistoria(f"Entrada desconocida: {tipo}")
 
     def _pedir_no_vacio(self, indicacion):
+        # No deja avanzar con el nombre vacío.
         while True:
             texto = self.interfaz.pedir_texto(indicacion).strip()
             if texto:
@@ -154,6 +163,7 @@ class Motor:
         intentos = 0
         while normalizar(self.interfaz.pedir_texto("Las tres palabras")) != CONTRASENA:
             intentos += 1
+            # A los tres intentos fallidos se le da una pista con las tres palabras.
             mensaje = "Las casillas se apagan."
             if intentos >= 3:
                 palabras = (self.historia.capitulos[c]["meta"]["palabra"] for c in CAPITULOS_JUGABLES)
@@ -168,6 +178,7 @@ class Motor:
         indice = self.interfaz.elegir([opcion["texto"] for opcion in disponibles], limite)
         segundos = self.interfaz.reloj() - inicio
         por_tiempo = indice is None
+        # Si se acabó el tiempo, cuenta como si hubiera elegido quedarse callado.
         if por_tiempo:
             opcion = next(opcion for opcion in disponibles if opcion["silencio"])
         else:
@@ -184,6 +195,7 @@ class Motor:
     def _aplicar(self, nodo, opcion, segundos, por_tiempo):
         partida = self.partida
         capitulo = self.historia.capitulo_de(nodo)
+        # Aquí es donde la decisión deja huella: karma, marcas y el registro para los informes.
         if opcion["reintento"]:
             partida.restaurar_foto(opcion["destino"])
             if nodo["liberacion"]:
@@ -214,6 +226,7 @@ class Motor:
 
     def _cerrar(self, nodo):
         self.progreso.finales.add(nodo["fin"])
+        # "final" = final del juego completo; si no, solo termina el capítulo y se regresa al museo.
         if nodo["final"]:
             self.progreso.partidas_terminadas += 1
             self.progreso.guardar()

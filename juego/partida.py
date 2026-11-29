@@ -29,6 +29,8 @@ class Decision:
 
 @dataclass
 class FinDeCapitulo:
+    """Cómo terminó un capítulo, para la sala final y las noticias."""
+
     capitulo: str
     titulo: str
     titular: str | None
@@ -46,17 +48,20 @@ class Foto:
 
 @dataclass
 class Partida:
+    """Todo lo que el jugador lleva acumulado en la partida actual."""
+
     nodo: str
     karma: float
     nombre: str = ""
     invitado: str = ""
-    marcas: set = field(default_factory=set)
+    marcas: set = field(default_factory=set)       # Decisiones previas que la historia revisa después.
     decisiones: list = field(default_factory=list)
     perdidos: list = field(default_factory=list)
     fines: list = field(default_factory=list)
-    fotos: dict = field(default_factory=dict)
+    fotos: dict = field(default_factory=dict)      # Puntos de control para reintentar.
 
     def sumar_karma(self, cambio):
+        # El karma siempre se queda entre 0 y 5.
         self.karma = max(KARMA_MINIMO, min(KARMA_MAXIMO, self.karma + cambio))
 
     def guardar_foto(self, nodo):

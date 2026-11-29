@@ -188,6 +188,7 @@ def leer_archivo(ruta):
 # --------------------------------------------------------------------------- validación
 
 def cumple(condicion, marcas, karma):
+    """Igual que juego.historia.cumple, copiada para que esta herramienta no dependa del juego."""
     for termino in condicion:
         coincidencia = re.match(r"^k(>=|<=|>|<)([0-9.]+)$", termino)
         if coincidencia:
@@ -247,6 +248,7 @@ def recorrer_linea_original(capitulo, todos):
 
 
 def validar(capitulos):
+    """Revisa que el árbol no tenga destinos rotos, nodos sin salida ni nodos imposibles de alcanzar."""
     todos = {}
     for capitulo in capitulos:
         todos.update(capitulo["nodos"])
@@ -275,6 +277,7 @@ def validar(capitulos):
                 if not opcion["consecuencia"]:
                     avisos.append(f"{identificador}: opción sin consecuencia para el informe: {opcion['texto']}")
 
+    # Recorrido en anchura desde el inicio: lo que no se alcance es un nodo huérfano.
     alcanzados, cola = {NODO_INICIO_JUEGO}, deque([NODO_INICIO_JUEGO])
     while cola:
         actual = cola.popleft()

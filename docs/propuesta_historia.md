@@ -217,11 +217,11 @@ Una decisión es un momento en que el jugador elige entre dos o más opciones. L
 
 | Parte | Decisiones | Opciones | Finales | Fallos |
 |---|---|---|---|---|
-| Museo y sala final | 34 | 98 | 3 | 0 |
+| Museo y sala final | 34 | 101 | 3 | 0 |
 | El rescate | 98 | 271 | 15 | 9 |
 | La llamada | 100 | 266 | 22 | 5 |
 | Número desconocido | 108 | 297 | 19 | 11 |
-| **Total** | **340** | **932** | **59** | **25** |
+| **Total** | **340** | **935** | **59** | **25** |
 
 El PDF pide 300 (90 por capítulo y 30 entre museo y sala final). Las tres líneas originales están completas y el validador comprueba que cada una llega a su final canónico.
 

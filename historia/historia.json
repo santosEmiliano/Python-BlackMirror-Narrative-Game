@@ -6,10 +6,10 @@
   {
    "capitulo": "Black Museum",
    "decisiones": 34,
-   "opciones": 98,
+   "opciones": 101,
    "finales": 3,
    "fallos": 0,
-   "nodos": 53,
+   "nodos": 55,
    "consecuencias": 0
   },
   {
@@ -977,8 +977,126 @@
        "marcas": [],
        "peso": null,
        "consecuencia": null
+      },
+      {
+       "texto": "Empujar la tercera puerta",
+       "destino": "M010B",
+       "karma": 0.0,
+       "orden": null,
+       "canon": false,
+       "silencio": false,
+       "reintento": false,
+       "condicion": [
+        "!fin_rescate"
+       ],
+       "marcas": [],
+       "peso": null,
+       "consecuencia": null
+      },
+      {
+       "texto": "Empujar la tercera puerta",
+       "destino": "M010B",
+       "karma": 0.0,
+       "orden": null,
+       "canon": false,
+       "silencio": false,
+       "reintento": false,
+       "condicion": [
+        "fin_rescate",
+        "!fin_llamada"
+       ],
+       "marcas": [],
+       "peso": null,
+       "consecuencia": null
+      },
+      {
+       "texto": "Acercar el oído a la tercera puerta antes de entrar",
+       "destino": "M010C",
+       "karma": 0.0,
+       "orden": null,
+       "canon": false,
+       "silencio": false,
+       "reintento": false,
+       "condicion": [
+        "fin_rescate",
+        "fin_llamada",
+        "!fin_numero"
+       ],
+       "marcas": [],
+       "peso": null,
+       "consecuencia": null
       }
      ]
+    },
+    {
+     "id": "M010B",
+     "capitulo": "museo",
+     "hora": null,
+     "lugar": "Vestíbulo",
+     "texto": [
+      {
+       "si": [],
+       "texto": "Empujas. No cede. No hay manija, ni cerradura, ni bisagras a la vista."
+      },
+      {
+       "si": [],
+       "texto": "La placa deja de parpadear un segundo y vuelve: SIN SEÑAL."
+      },
+      {
+       "si": [],
+       "texto": "—Todavía no —dice el curador—. Esa puerta se abre sola cuando sea su turno."
+      }
+     ],
+     "tiempo": null,
+     "marcas": [],
+     "ir": [
+      {
+       "destino": "M010",
+       "condicion": []
+      }
+     ],
+     "fallo": null,
+     "costo": null,
+     "liberacion": false,
+     "fin": null,
+     "titular": null,
+     "final": null,
+     "mostrar": null,
+     "entrada": null,
+     "opciones": []
+    },
+    {
+     "id": "M010C",
+     "capitulo": "museo",
+     "hora": null,
+     "lugar": "Vestíbulo",
+     "texto": [
+      {
+       "si": [],
+       "texto": "Pegas la oreja a la madera. Del otro lado, un teléfono vibra sobre una mesa. Una vez. Dos. Nadie contesta."
+      },
+      {
+       "si": [],
+       "texto": "Luego, muy bajo, alguien teclea."
+      }
+     ],
+     "tiempo": null,
+     "marcas": [],
+     "ir": [
+      {
+       "destino": "M010",
+       "condicion": []
+      }
+     ],
+     "fallo": null,
+     "costo": null,
+     "liberacion": false,
+     "fin": null,
+     "titular": null,
+     "final": null,
+     "mostrar": null,
+     "entrada": null,
+     "opciones": []
     },
     {
      "id": "M020",

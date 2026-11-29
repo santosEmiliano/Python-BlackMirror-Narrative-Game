@@ -69,6 +69,8 @@ def crear_teclado():
 
 
 class InterfazTerminal(Interfaz):
+    """La versión del juego que corre en la consola, sin pygame."""
+
     def __init__(self, entrada=None, salida=None, teclado=crear_teclado):
         self._entrada = entrada or sys.stdin
         self._salida = salida or sys.stdout
@@ -152,6 +154,7 @@ class InterfazTerminal(Interfaz):
         return self._elegir_con_tiempo(opciones, segundos)
 
     def _indice_valido(self, respuesta, opciones):
+        # Solo acepta un número dentro del rango; letras, vacío o fuera de rango dan None.
         if respuesta.isdigit() and 1 <= int(respuesta) <= len(opciones):
             return int(respuesta) - 1
         return None
@@ -161,8 +164,10 @@ class InterfazTerminal(Interfaz):
             indice = self._indice_valido(self._leer_linea("> "), opciones)
             if indice is not None:
                 return indice
+            self._escribir(self._color(f"Opción no válida. Escribe un número del 1 al {len(opciones)}.", "2"))
 
     def _elegir_con_tiempo(self, opciones, segundos):
+        # Lee tecla por tecla para poder mostrar la cuenta regresiva mientras el jugador escribe.
         limite = time.monotonic() + segundos
         escrito, mostrado = "", None
         with self._crear_teclado() as teclado:
