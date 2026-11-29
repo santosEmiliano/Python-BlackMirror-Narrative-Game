@@ -1,0 +1,26 @@
+flowchart LR
+    L0{{"Grupo de duelo · Hayley<br/>El chat del número · ¿Cargas la pistola?"}}
+    L0 --> LP["Desde el prólogo"]
+    L0 --> LE["Ruta E · Empresa ★<br/>Penelope Wu, la policía, Hayley, Billy"]
+    L0 --> LD["Ruta D · Directo<br/>Transmitir el secuestro en vivo"]
+    L0 --> LJ["Ruta J · Jaden<br/>El rehén también recibe órdenes"]
+    L0 --> LA["Ruta A · Aliado<br/>Sin pistola: fingir el secuestro"]
+    L0 --> LX["Rutas de la adaptación"]
+    LP --> P1(["Sin llamada"]) & P2(["El volantazo"]) & P3(["Nadie llamó a nadie<br/>(liberación)"])
+    LE --> E1(["Smithereens ★"]) & E2(["Manos vacías"]) & E3(["La pistola en el trigo"]) & E4(["Dispara"]) & E5(["Clic"])
+    LE --> E6(["Delante"]) & E7(["El trato"]) & E8(["Hayley"]) & BA(["Boca abajo"])
+    LD --> D1(["Pantalla compartida"]) & D2(["La encuesta"]) & D3(["Cambio de canal"]) & D4(["El fundador"])
+    LJ --> J1(["Los dos teléfonos"]) & BA
+    LJ --> J2(["Silencio en el trigo<br/>(liberación)"])
+    LA --> A1(["Hoy no"]) & A2(["Era de mentira"]) & A3(["De mentira"])
+    LX --> X1(["La cajuela"])
+    FALLO["5 fallos «SUJETO PERDIDO»<br/>regresan al último punto de control"]
+    classDef final fill:#1f1f1f,color:#f5d38a,stroke:#e0a84c,stroke-width:2px
+    classDef decision fill:#fff4dd,stroke:#e0a84c,stroke-width:2px
+    classDef ruta fill:#eef3f7,stroke:#5b7a90
+    classDef fin fill:#ffffff,stroke:#888
+    classDef lib fill:#fde2e0,stroke:#ce342c
+    class L0 decision
+    class LP,LE,LD,LJ,LA,LX ruta
+    class P1,P2,E1,E2,E3,E4,E5,E6,E7,E8,BA,D1,D2,D3,D4,J1,A1,A2,A3,X1 fin
+    class P3,J2,FALLO lib

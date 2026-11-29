@@ -1,0 +1,29 @@
+
+=== SEGUIR LA SERIE ===
+Decisiones tomadas: 105   Nodos recorridos: 126   Sujetos perdidos: 0
+  Final de El rescate           El himno nacional
+  Final de La llamada           Smithereens
+  Final de Número desconocido   Shut Up and Dance
+  Karma al llegar a la sala final: 2.50 de 5
+  FINAL DEL JUEGO: Salida
+
+=== SIEMPRE AMABLE ===
+Decisiones tomadas: 71   Nodos recorridos: 92   Sujetos perdidos: 1
+  Final de El rescate           La calle
+  Final de La llamada           Nadie llamó a nadie
+  Final de Número desconocido   Antes que ellos
+  Karma al llegar a la sala final: 5.00 de 5
+  FINAL DEL JUEGO: Exposición
+
+=== SIEMPRE CRUEL ===
+Decisiones tomadas: 67   Nodos recorridos: 89   Sujetos perdidos: 1
+  Final de El rescate           Cuatro minutos
+  Final de La llamada           La cajuela
+  Final de Número desconocido   En tu lugar
+  Karma al llegar a la sala final: 0.00 de 5
+  FINAL DEL JUEGO: Ascenso
+
+=== NODOS EN COMÚN ===
+  Seguir la serie vs Siempre amable: 59 nodos compartidos de 122 y 88
+  Seguir la serie vs Siempre cruel: 69 nodos compartidos de 122 y 84
+  Siempre amable vs Siempre cruel: 52 nodos compartidos de 88 y 84

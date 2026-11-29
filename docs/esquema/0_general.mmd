@@ -1,0 +1,23 @@
+flowchart TD
+    INI(["INICIO · M000<br/>La invitación: ¿Cómo te llamas?"]) --> ENT["Puerta del museo → Taquilla (Vera)<br/>Términos · Pregunta del curador · Inés<br/><i>34 decisiones en el museo</i>"]
+    ENT --> VES{{"VESTÍBULO · M020<br/>¿Qué puerta abres?"}}
+    VES -->|Puerta 1| C1["CAPÍTULO 1 · EL RESCATE<br/>98 decisiones · 15 finales"]
+    VES -->|Puerta 2| C2["CAPÍTULO 2 · LA LLAMADA<br/>100 decisiones · 22 finales"]
+    C1 -->|"Informe · Mensaje enviado: CÁLLATE"| VES
+    C2 -->|"Informe · Mensaje enviado: Y"| VES
+    VES -->|"Puerta 3<br/>(solo tras terminar 1 y 2)"| C3["CAPÍTULO 3 · NÚMERO DESCONOCIDO<br/>108 decisiones · 19 finales"]
+    C3 -->|"Informe · Mensaje enviado: BAILA"| PASS{{"Cuarta puerta<br/>Escribir la contraseña: cállate y baila"}}
+    PASS --> SALA["SALA DE CONMUTACIÓN<br/>Revelaciones · registro de órdenes · % de guion<br/>Dos últimos mensajes"]
+    SALA --> KAR{"Karma acumulado<br/>de 0 a 5 estrellas"}
+    KAR -->|"★ 3.5 – 5"| FX1(["FINAL · EXPOSICIÓN"])
+    KAR -->|"★ 1.5 – 3.4"| FX2(["FINAL · SALIDA"])
+    KAR -->|"★ 0 – 1.4"| FX3(["FINAL · ASCENSO"])
+    KAR -. "con karma alto también<br/>se puede caer a un final peor" .-> FX2
+    classDef final fill:#1f1f1f,color:#f5d38a,stroke:#e0a84c,stroke-width:2px
+    classDef decision fill:#fff4dd,stroke:#e0a84c,stroke-width:2px
+    classDef ruta fill:#eef3f7,stroke:#5b7a90
+    classDef fin fill:#ffffff,stroke:#888
+    classDef lib fill:#fde2e0,stroke:#ce342c
+    class FX1,FX2,FX3 final
+    class VES,PASS,KAR decision
+    class C1,C2,C3 ruta

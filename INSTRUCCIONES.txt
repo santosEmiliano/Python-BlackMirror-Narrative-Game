@@ -1,0 +1,71 @@
+BLACK MUSEUM - Juego de decisiones en Python
+=============================================
+
+Repositorio: https://github.com/santosEmiliano/Python-BlackMirror-Narrative-Game
+
+
+1. REQUISITOS
+-------------
+- Python 3.10 o más nuevo (probado con 3.12 en macOS y 3.13 en Windows).
+  Para revisar la versión:  python --version
+- Opcional: pygame-ce, para jugar en ventana con imágenes, sonido y cinemáticas.
+  Sin pygame el juego corre completo en la terminal.
+
+
+2. CÓMO JUGAR
+-------------
+a) Descomprimir el ZIP (o clonar el repositorio) y abrir una terminal en la carpeta
+   del proyecto, donde está el archivo jugar.py.
+
+b) Instalar la parte gráfica (solo la primera vez):
+       pip install -r requirements.txt
+
+c) Iniciar el juego:
+       python jugar.py
+
+   En macOS o Linux puede ser "python3" en lugar de "python".
+
+
+3. CONTROLES
+------------
+Ventana:
+- Clic, Espacio o Enter: avanzar el texto.
+- Clic o teclas 1 a 9: elegir una opción (también flechas + Enter).
+- Esc: pausa (continuar, volver al menú o salir).
+- F11: pantalla completa.
+
+Terminal:
+- Escribir el número de la opción y presionar Enter.
+- Si se escribe algo inválido (letras, vacío o un número fuera de rango),
+  el juego avisa y vuelve a pedir la opción.
+
+
+4. OPCIONES AL INICIAR
+----------------------
+    python jugar.py --terminal          juega en la terminal aunque haya pygame
+    python jugar.py --sin-tiempo        quita las cuentas regresivas
+    python jugar.py --borrar-progreso   olvida los finales descubiertos
+
+
+5. PARA REVISAR EL PROYECTO
+---------------------------
+- arbol_de_decisiones.html      Árbol completo, nodo por nodo. Se abre con doble clic
+                                en el navegador y funciona sin internet.
+- docs/esquema/                 Esquema de rutas y finales en imágenes (PNG).
+- docs/reporte_tecnico.md       Explicación técnica y evidencia de la lista de cotejo.
+- docs/demostracion_rutas.txt   Tres partidas completas con resultados distintos.
+
+Comandos de verificación:
+    python -m unittest                  ejecuta las 34 pruebas del motor
+    python herramientas/arbol.py        valida el árbol y cuenta decisiones (340)
+    python herramientas/demo_rutas.py   juega 3 partidas solas y compara sus finales
+
+
+6. PROBLEMAS COMUNES
+--------------------
+- "python no se reconoce como comando": instalar Python desde python.org y marcar
+  "Add Python to PATH", o usar "py jugar.py" en Windows.
+- "No module named pygame": no pasa nada, el juego abre en la terminal.
+  Para la ventana:  pip install pygame-ce
+- Se ven caracteres raros en la terminal de Windows: usar Windows Terminal o
+  PowerShell en lugar del cmd antiguo.

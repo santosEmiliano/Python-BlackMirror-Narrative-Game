@@ -1,0 +1,30 @@
+flowchart LR
+    N0{{"TE HEMOS VISTO. ANOCHE.<br/>La laptop · ¿Le prestas la laptop a Lindsay?<br/>El restaurante"}}
+    N0 --> NPR["Desde el prólogo"]
+    N0 --> NO["Ruta O · Obedecer ★<br/>El auto, Karen, el banco, el bosque"]
+    N0 --> NB["Ruta B · Bosque<br/>Negarse a pelear, el dron"]
+    N0 --> NP["Ruta P · Policía<br/>Confesar antes que ellos"]
+    N0 --> NA["Ruta A · Alianza<br/>Todos confiesan a las 16:00"]
+    N0 --> NR["Ruta R · Arrastrar<br/>Dar el nombre de otra persona"]
+    N0 --> NK["Ruta K · Karen"]
+    N0 --> NC["Ruta C · Casa<br/>Borrar la laptop; conecta con las demás"]
+    N0 --> NJ["Rutas de la adaptación"]
+    NPR --> Q1(["En tu lugar"])
+    NO --> O1(["Shut Up and Dance ★"]) & O2(["Ganar"]) & O3(["La pistola en el mostrador"]) & OG(["El otro gana"]) & VK(["La versión de Kenny"])
+    NB --> B1(["Dos que no"]) & B2(["El dron"]) & OG
+    NP --> P1(["Antes que ellos"]) & P2(["En una parada de autobús"]) & VK
+    NA --> A1(["Todos a la vez"]) & A2(["La mentira"]) & A3(["La habitación 412"])
+    NR --> R1(["Invitación"])
+    NK --> K1(["Karen"])
+    NJ --> J1(["Confeti<br/>(secreto, 2 variantes)"]) & J2(["Arrastrar"])
+    NO & NP & NA --> LIB(["Nadie al otro lado<br/>(liberación)"])
+    FALLO["11 fallos «SUJETO PERDIDO»<br/>regresan al último punto de control"]
+    classDef final fill:#1f1f1f,color:#f5d38a,stroke:#e0a84c,stroke-width:2px
+    classDef decision fill:#fff4dd,stroke:#e0a84c,stroke-width:2px
+    classDef ruta fill:#eef3f7,stroke:#5b7a90
+    classDef fin fill:#ffffff,stroke:#888
+    classDef lib fill:#fde2e0,stroke:#ce342c
+    class N0 decision
+    class NPR,NO,NB,NP,NA,NR,NK,NC,NJ ruta
+    class Q1,O1,O2,O3,OG,VK,B1,B2,P1,P2,A1,A2,A3,R1,K1,J1,J2 fin
+    class LIB,FALLO lib

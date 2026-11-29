@@ -1,0 +1,22 @@
+flowchart LR
+    R0{{"04:12 · Sala COBR · Prólogo<br/>¿Qué sabe Jane? ¿Se confiscan los teléfonos?<br/>¿Guardas la prueba de vida?"}}
+    R0 --> RS["Ruta S · Silencio ★<br/>Aviso D, el montaje, el dedo, el ultimátum"]
+    R0 --> RV["Ruta V · Verdad<br/>Hablarle al país, #ApagaLaTele"]
+    R0 --> RC["Ruta C · Caza<br/>Encontrar al secuestrador"]
+    R0 --> RJ["Rutas de la adaptación"]
+    RS --> F1(["El himno nacional ★"]) & F2(["Cuatro minutos"]) & F3(["El doble"]) & F4(["La silla vacía"])
+    RS --> F5(["Tenía razón"]) & F6(["La primera ministra"]) & F7(["Semanas después"])
+    RV --> F8(["La calle"]) & F9(["Por si acaso"])
+    RC --> F10(["El artista"]) & F11(["La ventana"]) & F12(["Un disparo"]) & F13(["El hombre que obedecía"])
+    RC --> X1(["Silencio en el bolsillo<br/>(liberación)"])
+    RJ --> F14(["La tercera amenaza"])
+    FALLO["9 fallos «SUJETO PERDIDO»<br/>regresan al último punto de control"]
+    classDef final fill:#1f1f1f,color:#f5d38a,stroke:#e0a84c,stroke-width:2px
+    classDef decision fill:#fff4dd,stroke:#e0a84c,stroke-width:2px
+    classDef ruta fill:#eef3f7,stroke:#5b7a90
+    classDef fin fill:#ffffff,stroke:#888
+    classDef lib fill:#fde2e0,stroke:#ce342c
+    class R0 decision
+    class RS,RV,RC,RJ ruta
+    class F1,F2,F3,F4,F5,F6,F7,F8,F9,F10,F11,F12,F13,F14 fin
+    class X1,FALLO lib
